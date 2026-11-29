@@ -6,7 +6,17 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { OUT } from './lib/config.mjs';
 import { loadPlayers, calibRows, buildCalib, buildPicks, valueLines, normName, STATS, MIN_EDGE, MAX_EDGE, betInfo, BET_EV, LEAN_EV } from './lib/picks.mjs';
-import { CACHE, isTdGame, TD_EXTRA_GAMES } from './lib/config.mjs';
+import { CACHE, ROOT, isTdGame, TD_EXTRA_GAMES } from './lib/config.mjs';
+
+// Player sheet for a game, with data/overrides.json applied: players listed there are Out for that game.
+const OVERRIDES = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'overrides.json'), 'utf8')).out || []; } catch { return []; } })();
+function loadSheet(g) {
+  let sheet = [];
+  try { sheet = JSON.parse(fs.readFileSync(path.join(OUT, 'games', `${g.game_id}.json`), 'utf8')); } catch {}
+  if (!g.done) for (const o of OVERRIDES) if (o.game_id === g.game_id)
+    for (const r of sheet) if (normName(r.name) === normName(o.name)) r.injury = `Out (${o.reason || 'not playing'})`;
+  return sheet;
+}
 
 const meta = JSON.parse(fs.readFileSync(path.join(OUT, 'meta.json'), 'utf8'));
 const season = +(process.argv[2] || meta.next_week.season);
@@ -49,7 +59,7 @@ for (const g of allGames) {
   if (!fs.existsSync(f)) continue;
   const props = JSON.parse(fs.readFileSync(f, 'utf8'));
   let sheet = [];
-  try { sheet = JSON.parse(fs.readFileSync(path.join(OUT, 'games', `${g.game_id}.json`), 'utf8')); } catch {}
+  sheet = loadSheet(g);
   const all = valueLines(props, sheet, liveCalib, r => playedLast(r.gsis, r.team, g.gameday)).map(x => ({ ...betInfo(x), gid: g.game_id }));
   // Props in one game move together (a low-scoring game sinks every over), so at most PER_GAME bets/leans per game
   // and CHECKS_PER_GAME checks are shown and counted in the record.
@@ -89,7 +99,7 @@ function keyLine(p, actual = false) {
 function teamBlock(g, side) {
   const team = g[side];
   let sheet = [];
-  try { sheet = JSON.parse(fs.readFileSync(path.join(OUT, 'games', `${g.game_id}.json`), 'utf8')); } catch {}
+  sheet = loadSheet(g);
   const done = g.done;
   const val = r => (done ? r.stats?.fantasy_points_ppr : r.proj?.fantasy_points_ppr) ?? 0;
   const rows = sheet.filter(r => r.team === team).sort((a, b) => val(b) - val(a));
@@ -183,7 +193,7 @@ function tdBlock(w) {
   const rows = [];
   for (const g of games) {
     let sheet = [];
-    try { sheet = JSON.parse(fs.readFileSync(path.join(OUT, 'games', `${g.game_id}.json`), 'utf8')); } catch {}
+    sheet = loadSheet(g);
     const f = path.join(CACHE, 'props', `${g.game_id}.json`);
     const td = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).td || [] : [];
     for (const r of sheet) {
@@ -218,7 +228,7 @@ function gameCard(g) {
   const lean = p.total != null && g.total_line != null && Math.abs(p.total - g.total_line) >= 3 ? `<span class="lean">Model leans ${p.total > g.total_line ? 'over' : 'under'}</span>` : '';
   if (g.done) { // who actually took the snaps, from the box score
     let sheet = [];
-    try { sheet = JSON.parse(fs.readFileSync(path.join(OUT, 'games', `${g.game_id}.json`), 'utf8')); } catch {}
+    sheet = loadSheet(g);
     for (const side of ['home', 'away']) {
       const qb = sheet.filter(r => r.team === g[side] && r.pos === 'QB').sort((a, b) => (b.stats?.attempts ?? 0) - (a.stats?.attempts ?? 0))[0];
       if (qb?.stats?.attempts) g[`${side}_qb`] = qb.name;

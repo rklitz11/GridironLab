@@ -1,0 +1,6 @@
+{
+  "_about": "Players known to be out who aren't on the official injury report yet. Each entry marks the player Out for that one game: dropped from bets, trends and Best TD chances, and listed under Out on the game card.",
+  "out": [
+    { "game_id": "2026_12_TEN_JAX", "name": "Bhayshul Tuten", "reason": "not playing" }
+  ]
+}
