@@ -1,0 +1,450 @@
+{
+ "game_id": "2026_12_WAS_ARI",
+ "event_id": "69a1dbe9de3d3212c3a7a55be5d204ab",
+ "book": "hardrockbet",
+ "fetched_at": "2026-11-29T20:17:06.003Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Jayden Daniels",
+   "line": 28.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Josh Johnson",
+   "line": 30.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Jayden Daniels",
+   "line": 19.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Josh Johnson",
+   "line": 19.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Jayden Daniels",
+   "line": 234.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Josh Johnson",
+   "line": 180.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Stefon Diggs",
+   "line": 44.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Treylon Burks",
+   "line": 26.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chig Okonkwo",
+   "line": 37.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Antonio Williams",
+   "line": 46.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Trey McBride",
+   "line": 62.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Simi Fehoko",
+   "line": 19.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Bam Knight",
+   "line": 6.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Harrison Wallace III",
+   "line": 26.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Austin Ekeler",
+   "line": 9.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jacory Croskey-Merritt",
+   "line": 5.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Elijah Higgins",
+   "line": 9.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tyler Allgeier",
+   "line": 6.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Zay Jones",
+   "line": 12.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Antonio Williams",
+   "line": 3.5,
+   "over": -160,
+   "under": 125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Stefon Diggs",
+   "line": 4.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chig Okonkwo",
+   "line": 3.5,
+   "over": -150,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Simi Fehoko",
+   "line": 1.5,
+   "over": -155,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Treylon Burks",
+   "line": 1.5,
+   "over": -155,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Trey McBride",
+   "line": 7.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Harrison Wallace III",
+   "line": 2.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Bam Knight",
+   "line": 1.5,
+   "over": 125,
+   "under": -170
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Austin Ekeler",
+   "line": 1.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jacory Croskey-Merritt",
+   "line": 0.5,
+   "over": -230,
+   "under": 165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Elijah Higgins",
+   "line": 1.5,
+   "over": 130,
+   "under": -170
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tyler Allgeier",
+   "line": 1.5,
+   "over": 130,
+   "under": -170
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Zay Jones",
+   "line": 1.5,
+   "over": 130,
+   "under": -175
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jacory Croskey-Merritt",
+   "line": 13.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Bam Knight",
+   "line": 8.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Tyler Allgeier",
+   "line": 9.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jacory Croskey-Merritt",
+   "line": 55.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Austin Ekeler",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Tyler Allgeier",
+   "line": 27.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jayden Daniels",
+   "line": 31.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Bam Knight",
+   "line": 29.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Josh Johnson",
+   "line": 12.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Rachaad White",
+   "line": 10.5,
+   "over": -110,
+   "under": -120
+  }
+ ],
+ "td": [
+  {
+   "player": "Jayden Daniels",
+   "price": 275
+  },
+  {
+   "player": "Stefon Diggs",
+   "price": 155
+  },
+  {
+   "player": "Antonio Williams",
+   "price": 250
+  },
+  {
+   "player": "Treylon Burks",
+   "price": 300
+  },
+  {
+   "player": "Luke McCaffrey",
+   "price": 1100
+  },
+  {
+   "player": "Jacory Croskey-Merritt",
+   "price": 125
+  },
+  {
+   "player": "John Bates",
+   "price": 1400
+  },
+  {
+   "player": "Colson Yankoff",
+   "price": 1400
+  },
+  {
+   "player": "Austin Ekeler",
+   "price": 350
+  },
+  {
+   "player": "Chig Okonkwo",
+   "price": 240
+  },
+  {
+   "player": "Van Jefferson",
+   "price": 700
+  },
+  {
+   "player": "Ben Sinnott",
+   "price": 800
+  },
+  {
+   "player": "Rachaad White",
+   "price": 375
+  },
+  {
+   "player": "Evan Hull",
+   "price": 2250
+  },
+  {
+   "player": "Tyler Allgeier",
+   "price": 210
+  },
+  {
+   "player": "Bam Knight",
+   "price": 240
+  },
+  {
+   "player": "Elijah Higgins",
+   "price": 750
+  },
+  {
+   "player": "Teagan Quitoriano",
+   "price": 4000
+  },
+  {
+   "player": "Harrison Wallace III",
+   "price": 475
+  },
+  {
+   "player": "Simi Fehoko",
+   "price": 525
+  },
+  {
+   "player": "Reggie Virgil",
+   "price": 2250
+  },
+  {
+   "player": "Hunter Long",
+   "price": 1750
+  },
+  {
+   "player": "Devin Duvernay",
+   "price": 2250
+  },
+  {
+   "player": "Trey McBride",
+   "price": 190
+  },
+  {
+   "player": "Josh Johnson",
+   "price": 500
+  },
+  {
+   "player": "Zay Jones",
+   "price": 850
+  }
+ ]
+}

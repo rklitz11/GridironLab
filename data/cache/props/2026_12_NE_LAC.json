@@ -1,0 +1,418 @@
+{
+ "game_id": "2026_12_NE_LAC",
+ "event_id": "c64ceba13ede564e8658693e3171e7f9",
+ "book": "hardrockbet",
+ "fetched_at": "2026-11-29T20:17:05.704Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Tommy DeVito",
+   "line": 27.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "DJ Uiagalelei",
+   "line": 25.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Tommy DeVito",
+   "line": 17.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "DJ Uiagalelei",
+   "line": 14.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Tommy DeVito",
+   "line": 171.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "DJ Uiagalelei",
+   "line": 153.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Mack Hollins",
+   "line": 31.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Eli Raridon",
+   "line": 14.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Hunter Henry",
+   "line": 24.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "DeMario Douglas",
+   "line": 25.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Rhamondre Stevenson",
+   "line": 13.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Efton Chism III",
+   "line": 13.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Omarion Hampton",
+   "line": 6.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kimani Vidal",
+   "line": 9.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ladd McConkey",
+   "line": 36.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tre Harris",
+   "line": 25.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Quentin Johnston",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kyle Williams",
+   "line": 10.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Hunter Henry",
+   "line": 2.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Rhamondre Stevenson",
+   "line": 2.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "DeMario Douglas",
+   "line": 2.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Mack Hollins",
+   "line": 2.5,
+   "over": -140,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Eli Raridon",
+   "line": 1.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kimani Vidal",
+   "line": 1.5,
+   "over": -145,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Omarion Hampton",
+   "line": 1.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Efton Chism III",
+   "line": 1.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kyle Williams",
+   "line": 0.5,
+   "over": -200,
+   "under": 145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ladd McConkey",
+   "line": 3.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tre Harris",
+   "line": 2.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Quentin Johnston",
+   "line": 1.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Rhamondre Stevenson",
+   "line": 13.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Omarion Hampton",
+   "line": 16.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Corey Kiner",
+   "line": 7.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Corey Kiner",
+   "line": 28.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Kimani Vidal",
+   "line": 22.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Rhamondre Stevenson",
+   "line": 49.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Omarion Hampton",
+   "line": 63.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Tommy DeVito",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "DJ Uiagalelei",
+   "line": 12.5,
+   "over": -120,
+   "under": -110
+  }
+ ],
+ "td": [
+  {
+   "player": "Efton Chism III",
+   "price": 600
+  },
+  {
+   "player": "DeMario Douglas",
+   "price": 425
+  },
+  {
+   "player": "Tommy DeVito",
+   "price": 450
+  },
+  {
+   "player": "Scott Matlock",
+   "price": 7500
+  },
+  {
+   "player": "Eli Raridon",
+   "price": 450
+  },
+  {
+   "player": "Corey Kiner",
+   "price": 325
+  },
+  {
+   "player": "Charlie Kolar",
+   "price": 700
+  },
+  {
+   "player": "Kimani Vidal",
+   "price": 400
+  },
+  {
+   "player": "Derius Davis",
+   "price": 1750
+  },
+  {
+   "player": "Oronde Gadsden II",
+   "price": 900
+  },
+  {
+   "player": "Kyle Williams",
+   "price": 700
+  },
+  {
+   "player": "Tre Harris",
+   "price": 525
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "price": 105
+  },
+  {
+   "player": "Hunter Henry",
+   "price": 350
+  },
+  {
+   "player": "David Njoku",
+   "price": 900
+  },
+  {
+   "player": "Mack Hollins",
+   "price": 400
+  },
+  {
+   "player": "Omarion Hampton",
+   "price": 140
+  },
+  {
+   "player": "Quentin Johnston",
+   "price": 750
+  },
+  {
+   "player": "Cameron Latu",
+   "price": 4000
+  },
+  {
+   "player": "KeAndre Lambert-Smith",
+   "price": 3000
+  },
+  {
+   "player": "Lan Larison",
+   "price": 1100
+  },
+  {
+   "player": "Reggie Gilliam",
+   "price": 5000
+  },
+  {
+   "player": "Ladd McConkey",
+   "price": 400
+  },
+  {
+   "player": "DJ Uiagalelei",
+   "price": 425
+  }
+ ]
+}
