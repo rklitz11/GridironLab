@@ -1,0 +1,458 @@
+{
+ "game_id": "2026_12_BAL_HOU",
+ "event_id": "60d0c074801985c1062795362a24200e",
+ "book": "hardrockbet",
+ "fetched_at": "2026-11-29T17:11:54.223Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "C.J. Stroud",
+   "line": 32.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Jacoby Brissett",
+   "line": 35.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "C.J. Stroud",
+   "line": 21.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Jacoby Brissett",
+   "line": 22.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Jacoby Brissett",
+   "line": 235.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "C.J. Stroud",
+   "line": 260.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tank Dell",
+   "line": 34.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Xavier Hutchinson",
+   "line": 31.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Rashod Bateman",
+   "line": 32.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "David Montgomery",
+   "line": 7.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Woody Marks",
+   "line": 7.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Nico Collins",
+   "line": 62.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Mark Andrews",
+   "line": 24.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Dalton Schultz",
+   "line": 24.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Marvin Harrison Jr.",
+   "line": 25.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Josh Cuevas",
+   "line": 10.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Zay Flowers",
+   "line": 73.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Derrick Henry",
+   "line": 9.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ja'Kobi Lane",
+   "line": 22.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Justice Hill",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Mark Andrews",
+   "line": 3.5,
+   "over": 130,
+   "under": -170
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tank Dell",
+   "line": 2.5,
+   "over": -145,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Josh Cuevas",
+   "line": 1.5,
+   "over": 135,
+   "under": -185
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Zay Flowers",
+   "line": 6.5,
+   "over": 110,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Nico Collins",
+   "line": 4.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Dalton Schultz",
+   "line": 2.5,
+   "over": -155,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Xavier Hutchinson",
+   "line": 3.5,
+   "over": 130,
+   "under": -175
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Rashod Bateman",
+   "line": 2.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ja'Kobi Lane",
+   "line": 1.5,
+   "over": -190,
+   "under": 140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "David Montgomery",
+   "line": 1.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Marvin Harrison Jr.",
+   "line": 2.5,
+   "over": 130,
+   "under": -175
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Woody Marks",
+   "line": 1.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Derrick Henry",
+   "line": 2.5,
+   "over": 135,
+   "under": -185
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Justice Hill",
+   "line": 3.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Woody Marks",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Derrick Henry",
+   "line": 14.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "David Montgomery",
+   "line": 12.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Justice Hill",
+   "line": 3.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "C.J. Stroud",
+   "line": 11.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Woody Marks",
+   "line": 27.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "David Montgomery",
+   "line": 44.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Derrick Henry",
+   "line": 54.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jacoby Brissett",
+   "line": 4.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Justice Hill",
+   "line": 12.5,
+   "over": -120,
+   "under": -110
+  }
+ ],
+ "td": [
+  {
+   "player": "Marlin Klein",
+   "price": 500
+  },
+  {
+   "player": "Dalton Schultz",
+   "price": 300
+  },
+  {
+   "player": "Ja'Kobi Lane",
+   "price": 475
+  },
+  {
+   "player": "Rashod Bateman",
+   "price": 500
+  },
+  {
+   "player": "David Montgomery",
+   "price": 100
+  },
+  {
+   "player": "Mark Andrews",
+   "price": 400
+  },
+  {
+   "player": "Nikko Remigio",
+   "price": 2250
+  },
+  {
+   "player": "Devontez Walker",
+   "price": 1750
+  },
+  {
+   "player": "Josh Cuevas",
+   "price": 900
+  },
+  {
+   "player": "Derrick Henry",
+   "price": -165
+  },
+  {
+   "player": "Foster Moreau",
+   "price": 800
+  },
+  {
+   "player": "Zay Flowers",
+   "price": 210
+  },
+  {
+   "player": "Nico Collins",
+   "price": 115
+  },
+  {
+   "player": "C.J. Stroud",
+   "price": 525
+  },
+  {
+   "player": "Xavier Hutchinson",
+   "price": 250
+  },
+  {
+   "player": "Jacoby Brissett",
+   "price": 650
+  },
+  {
+   "player": "Tank Dell",
+   "price": 250
+  },
+  {
+   "player": "Justice Hill",
+   "price": 350
+  },
+  {
+   "player": "Rasheen Ali",
+   "price": 2250
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "price": 300
+  },
+  {
+   "player": "Woody Marks",
+   "price": 220
+  },
+  {
+   "player": "Emari Demercado",
+   "price": 1400
+  },
+  {
+   "player": "Nick Vannett",
+   "price": 4000
+  },
+  {
+   "player": "Gage Larvadain",
+   "price": 4000
+  }
+ ]
+}

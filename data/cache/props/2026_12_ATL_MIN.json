@@ -1,0 +1,390 @@
+{
+ "game_id": "2026_12_ATL_MIN",
+ "event_id": "6a05021bdb6bab24b9bb381ffff10f0c",
+ "book": "hardrockbet",
+ "fetched_at": "2026-11-29T17:11:54.077Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Kirk Cousins",
+   "line": 33.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Michael Penix Jr.",
+   "line": 30.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Kirk Cousins",
+   "line": 21.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Michael Penix Jr.",
+   "line": 16.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Michael Penix Jr.",
+   "line": 187.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Kirk Cousins",
+   "line": 248.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Aaron Jones",
+   "line": 7.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "T.J. Hockenson",
+   "line": 45.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Justin Jefferson",
+   "line": 88.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jauan Jennings",
+   "line": 24.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tai Felton",
+   "line": 21.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kyle Pitts",
+   "line": 26.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Bijan Robinson",
+   "line": 21.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Drake London",
+   "line": 67.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Olamide Zaccheaus",
+   "line": 13.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Beaux Collins",
+   "line": 9.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "T.J. Hockenson",
+   "line": 4.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Aaron Jones",
+   "line": 1.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kyle Pitts",
+   "line": 3.5,
+   "over": 125,
+   "under": -165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Drake London",
+   "line": 5.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jauan Jennings",
+   "line": 2.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Justin Jefferson",
+   "line": 6.5,
+   "over": -145,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tai Felton",
+   "line": 2.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Bijan Robinson",
+   "line": 3.5,
+   "over": 125,
+   "under": -165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Olamide Zaccheaus",
+   "line": 1.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Beaux Collins",
+   "line": 0.5,
+   "over": -180,
+   "under": 135
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Aaron Jones",
+   "line": 8.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jordan Mason",
+   "line": 13.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Bijan Robinson",
+   "line": 18.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Kirk Cousins",
+   "line": 0.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Michael Penix Jr.",
+   "line": 7.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jordan Mason",
+   "line": 54.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Aaron Jones",
+   "line": 36.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Bijan Robinson",
+   "line": 78.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Khalil Herbert",
+   "line": 6.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Kyle Pitts",
+   "price": 350
+  },
+  {
+   "player": "Justin Jefferson",
+   "price": -110
+  },
+  {
+   "player": "Michael Penix Jr.",
+   "price": 1000
+  },
+  {
+   "player": "Ben Yurosek",
+   "price": 1100
+  },
+  {
+   "player": "Kirk Cousins",
+   "price": 1300
+  },
+  {
+   "player": "Beaux Collins",
+   "price": 900
+  },
+  {
+   "player": "Gavin Bartholomew",
+   "price": 1400
+  },
+  {
+   "player": "Nick Muse",
+   "price": 3000
+  },
+  {
+   "player": "T.J. Hockenson",
+   "price": 175
+  },
+  {
+   "player": "Myles Price",
+   "price": 450
+  },
+  {
+   "player": "Charlie Woerner",
+   "price": 1400
+  },
+  {
+   "player": "DeeJay Dallas",
+   "price": 2250
+  },
+  {
+   "player": "Max Bredeson",
+   "price": 3000
+  },
+  {
+   "player": "Bijan Robinson",
+   "price": -130
+  },
+  {
+   "player": "Austin Hooper",
+   "price": 1750
+  },
+  {
+   "player": "Olamide Zaccheaus",
+   "price": 700
+  },
+  {
+   "player": "Jeshaun Jones",
+   "price": 2250
+  },
+  {
+   "player": "Tai Felton",
+   "price": 400
+  },
+  {
+   "player": "Drake London",
+   "price": 210
+  },
+  {
+   "player": "Chris Blair",
+   "price": 1100
+  },
+  {
+   "player": "Jauan Jennings",
+   "price": 375
+  },
+  {
+   "player": "Aaron Jones",
+   "price": 170
+  },
+  {
+   "player": "Khalil Herbert",
+   "price": 1000
+  },
+  {
+   "player": "Jordan Mason",
+   "price": 195
+  },
+  {
+   "player": "Jam Miller",
+   "price": 4000
+  }
+ ]
+}

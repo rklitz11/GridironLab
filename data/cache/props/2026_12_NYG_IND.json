@@ -1,0 +1,410 @@
+{
+ "game_id": "2026_12_NYG_IND",
+ "event_id": "e9da808e36e1b7475698a57465ad4519",
+ "book": "hardrockbet",
+ "fetched_at": "2026-11-29T17:11:54.536Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "J.J. McCarthy",
+   "line": 30.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Anthony Richardson",
+   "line": 28.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "J.J. McCarthy",
+   "line": 18.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Anthony Richardson",
+   "line": 14.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "J.J. McCarthy",
+   "line": 217.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Anthony Richardson",
+   "line": 166.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Isaiah Likely",
+   "line": 50.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Malik Nabers",
+   "line": 67.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jonathan Taylor",
+   "line": 14.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tyler Warren",
+   "line": 29.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Darnell Mooney",
+   "line": 17.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Anthony Gould",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Cam Skattebo",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Malachi Fields",
+   "line": 29.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Deion Burks",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Laquon Treadwell",
+   "line": 19.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ashton Dulin",
+   "line": 17.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Darnell Mooney",
+   "line": 1.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tyler Warren",
+   "line": 3.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Cam Skattebo",
+   "line": 2.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Malik Nabers",
+   "line": 5.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Malachi Fields",
+   "line": 2.5,
+   "over": 120,
+   "under": -160
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Deion Burks",
+   "line": 1.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Isaiah Likely",
+   "line": 4.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ashton Dulin",
+   "line": 1.5,
+   "over": 105,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Laquon Treadwell",
+   "line": 1.5,
+   "over": -140,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Anthony Gould",
+   "line": 1.5,
+   "over": -180,
+   "under": 140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jonathan Taylor",
+   "line": 2.5,
+   "over": 115,
+   "under": -150
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Cam Skattebo",
+   "line": 17.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "J.J. McCarthy",
+   "line": 3.5,
+   "over": -145,
+   "under": 115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jonathan Taylor",
+   "line": 16.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Anthony Richardson",
+   "line": 7.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Devin Singletary",
+   "line": 11.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jonathan Taylor",
+   "line": 71.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Cam Skattebo",
+   "line": 77.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "J.J. McCarthy",
+   "line": 17.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Anthony Richardson",
+   "line": 40.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Ashton Dulin",
+   "price": 650
+  },
+  {
+   "player": "Malik Nabers",
+   "price": 140
+  },
+  {
+   "player": "Patrick Ricard",
+   "price": 3000
+  },
+  {
+   "player": "Chris Manhertz",
+   "price": 2500
+  },
+  {
+   "player": "Jalin Hyatt",
+   "price": 2250
+  },
+  {
+   "player": "Tyler Warren",
+   "price": 300
+  },
+  {
+   "player": "Anthony Richardson",
+   "price": 260
+  },
+  {
+   "player": "Isaiah Likely",
+   "price": 175
+  },
+  {
+   "player": "Thomas Fidone",
+   "price": 700
+  },
+  {
+   "player": "Laquon Treadwell",
+   "price": 475
+  },
+  {
+   "player": "Malachi Fields",
+   "price": 400
+  },
+  {
+   "player": "Cam Skattebo",
+   "price": -140
+  },
+  {
+   "player": "Pharaoh Brown",
+   "price": 4000
+  },
+  {
+   "player": "Darnell Mooney",
+   "price": 500
+  },
+  {
+   "player": "Quez Watkins",
+   "price": 1750
+  },
+  {
+   "player": "Deion Burks",
+   "price": 700
+  },
+  {
+   "player": "J.J. McCarthy",
+   "price": 525
+  },
+  {
+   "player": "Greg Desrosiers Jr.",
+   "price": 2250
+  },
+  {
+   "player": "Drew Ogletree",
+   "price": 1750
+  },
+  {
+   "player": "Anthony Gould",
+   "price": 650
+  },
+  {
+   "player": "Jonathan Taylor",
+   "price": -115
+  },
+  {
+   "player": "Nick Westbrook-Ikhine",
+   "price": 4000
+  },
+  {
+   "player": "Xavier Gipson",
+   "price": 1750
+  },
+  {
+   "player": "Devin Singletary",
+   "price": 575
+  },
+  {
+   "player": "DJ Giddens",
+   "price": 800
+  },
+  {
+   "player": "Davon Booth",
+   "price": 2250
+  }
+ ]
+}

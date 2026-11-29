@@ -1,0 +1,426 @@
+{
+ "game_id": "2026_12_NYJ_MIA",
+ "event_id": "5ea0e3ea5944b0ad5169f21c0787b331",
+ "book": "hardrockbet",
+ "fetched_at": "2026-11-29T17:11:54.689Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Kyle McCord",
+   "line": 30.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Geno Smith",
+   "line": 28.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Kyle McCord",
+   "line": 15.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Geno Smith",
+   "line": 19.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Kyle McCord",
+   "line": 167.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Geno Smith",
+   "line": 205.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Malik Washington",
+   "line": 27.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ollie Gordon II",
+   "line": 10.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Greg Dulcich",
+   "line": 21.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Caleb Douglas",
+   "line": 43.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kenyon Sadiq",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Garrett Wilson",
+   "line": 58.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Breece Hall",
+   "line": 19.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Mason Taylor",
+   "line": 16.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chris Bell",
+   "line": 14.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Adonai Mitchell",
+   "line": 38.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Braelon Allen",
+   "line": 2.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Isaiah Williams",
+   "line": 10.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Malik Washington",
+   "line": 3.5,
+   "over": 115,
+   "under": -150
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Greg Dulcich",
+   "line": 2.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Caleb Douglas",
+   "line": 3.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ollie Gordon II",
+   "line": 2.5,
+   "over": 125,
+   "under": -160
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Garrett Wilson",
+   "line": 4.5,
+   "over": -160,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Breece Hall",
+   "line": 2.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kenyon Sadiq",
+   "line": 2.5,
+   "over": 140,
+   "under": -185
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Mason Taylor",
+   "line": 2.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Adonai Mitchell",
+   "line": 2.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chris Bell",
+   "line": 1.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Isaiah Williams",
+   "line": 1.5,
+   "over": 125,
+   "under": -165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Braelon Allen",
+   "line": 0.5,
+   "over": -195,
+   "under": 140
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Braelon Allen",
+   "line": 10.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Ollie Gordon II",
+   "line": 16.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Breece Hall",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Kyle McCord",
+   "line": 8.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Ollie Gordon II",
+   "line": 71.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Breece Hall",
+   "line": 62.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Braelon Allen",
+   "line": 45.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Geno Smith",
+   "line": 3.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jaylen Wright",
+   "line": 11.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Isaiah Williams",
+   "price": 650
+  },
+  {
+   "player": "Adonai Mitchell",
+   "price": 240
+  },
+  {
+   "player": "Garrett Wilson",
+   "price": 165
+  },
+  {
+   "player": "Breece Hall",
+   "price": 110
+  },
+  {
+   "player": "Braelon Allen",
+   "price": 190
+  },
+  {
+   "player": "Malik McClain",
+   "price": 4000
+  },
+  {
+   "player": "Kaytron Allen",
+   "price": 3000
+  },
+  {
+   "player": "Malik Washington",
+   "price": 375
+  },
+  {
+   "player": "Tim Patrick",
+   "price": 1100
+  },
+  {
+   "player": "Jalen Tolbert",
+   "price": 1750
+  },
+  {
+   "player": "Kyle McCord",
+   "price": 750
+  },
+  {
+   "player": "Chris Bell",
+   "price": 600
+  },
+  {
+   "player": "DJ Herman",
+   "price": 3000
+  },
+  {
+   "player": "Kenyon Sadiq",
+   "price": 400
+  },
+  {
+   "player": "Seydou Traore",
+   "price": 4000
+  },
+  {
+   "player": "Mason Taylor",
+   "price": 350
+  },
+  {
+   "player": "Kevin Coleman Jr.",
+   "price": 1750
+  },
+  {
+   "player": "Isaiah Davis",
+   "price": 2250
+  },
+  {
+   "player": "Caleb Douglas",
+   "price": 300
+  },
+  {
+   "player": "Ollie Gordon II",
+   "price": 105
+  },
+  {
+   "player": "Jaylen Wright",
+   "price": 700
+  },
+  {
+   "player": "Greg Dulcich",
+   "price": 425
+  },
+  {
+   "player": "Geno Smith",
+   "price": 850
+  },
+  {
+   "player": "Will Kacmarek",
+   "price": 1400
+  },
+  {
+   "player": "Jeremy Ruckert",
+   "price": 1400
+  },
+  {
+   "player": "Kene Nwangwu",
+   "price": 2250
+  }
+ ]
+}

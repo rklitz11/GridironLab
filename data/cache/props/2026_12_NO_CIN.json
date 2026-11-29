@@ -1,0 +1,430 @@
+{
+ "game_id": "2026_12_NO_CIN",
+ "event_id": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
+ "book": "hardrockbet",
+ "fetched_at": "2026-11-29T17:11:54.381Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Joe Burrow",
+   "line": 36.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Tyler Shough",
+   "line": 36.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Tyler Shough",
+   "line": 21.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Joe Burrow",
+   "line": 25.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Tyler Shough",
+   "line": 223.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Joe Burrow",
+   "line": 275.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ja'Marr Chase",
+   "line": 99.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chase Brown",
+   "line": 25.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Mike Gesicki",
+   "line": 37.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jordyn Tyson",
+   "line": 45.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Travis Etienne Jr.",
+   "line": 11.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Devaughn Vele",
+   "line": 24.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chris Olave",
+   "line": 61.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Samaje Perine",
+   "line": 9.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jack Endries",
+   "line": 10.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Noah Fant",
+   "line": 18.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Alvin Kamara",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Dohnte Meyers",
+   "line": 25.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Andrei Iosivas",
+   "line": 16.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chase Brown",
+   "line": 4.5,
+   "over": 115,
+   "under": -150
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ja'Marr Chase",
+   "line": 7.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Mike Gesicki",
+   "line": 3.5,
+   "over": 110,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chris Olave",
+   "line": 5.5,
+   "over": 100,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jordyn Tyson",
+   "line": 4.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Travis Etienne Jr.",
+   "line": 2.5,
+   "over": 135,
+   "under": -180
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Devaughn Vele",
+   "line": 2.5,
+   "over": -145,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jack Endries",
+   "line": 1.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Samaje Perine",
+   "line": 1.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Noah Fant",
+   "line": 2.5,
+   "over": 130,
+   "under": -175
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Alvin Kamara",
+   "line": 1.5,
+   "over": -145,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Dohnte Meyers",
+   "line": 2.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Andrei Iosivas",
+   "line": 1.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Chase Brown",
+   "line": 11.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Samaje Perine",
+   "line": 7.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Travis Etienne Jr.",
+   "line": 11.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Chase Brown",
+   "line": 42.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Samaje Perine",
+   "line": 28.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Travis Etienne Jr.",
+   "line": 42.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Tyler Shough",
+   "line": 22.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Joe Burrow",
+   "line": 6.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Jack Endries",
+   "price": 475
+  },
+  {
+   "player": "Tahj Brooks",
+   "price": 3000
+  },
+  {
+   "player": "Colbie Young",
+   "price": 575
+  },
+  {
+   "player": "Devaughn Vele",
+   "price": 450
+  },
+  {
+   "player": "Joe Burrow",
+   "price": 400
+  },
+  {
+   "player": "Mike Gesicki",
+   "price": 155
+  },
+  {
+   "player": "Drew Sample",
+   "price": 700
+  },
+  {
+   "player": "Chris Olave",
+   "price": 220
+  },
+  {
+   "player": "Dohnte Meyers",
+   "price": 250
+  },
+  {
+   "player": "Tyler Shough",
+   "price": 425
+  },
+  {
+   "player": "Travis Etienne Jr.",
+   "price": 185
+  },
+  {
+   "player": "Samaje Perine",
+   "price": 210
+  },
+  {
+   "player": "Jordyn Tyson",
+   "price": 275
+  },
+  {
+   "player": "Bryce Lance",
+   "price": 1750
+  },
+  {
+   "player": "Cam Grandy",
+   "price": 2250
+  },
+  {
+   "player": "Barion Brown",
+   "price": 1400
+  },
+  {
+   "player": "Alvin Kamara",
+   "price": 400
+  },
+  {
+   "player": "Oscar Delp",
+   "price": 650
+  },
+  {
+   "player": "Ja'Marr Chase",
+   "price": -155
+  },
+  {
+   "player": "Chase Brown",
+   "price": -105
+  },
+  {
+   "player": "Noah Fant",
+   "price": 475
+  },
+  {
+   "player": "Audric Estime",
+   "price": 500
+  },
+  {
+   "player": "Mitchell Tinsley",
+   "price": 1750
+  },
+  {
+   "player": "Treyton Welch",
+   "price": 4000
+  },
+  {
+   "player": "Andrei Iosivas",
+   "price": 375
+  }
+ ]
+}

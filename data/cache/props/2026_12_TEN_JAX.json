@@ -1,0 +1,470 @@
+{
+ "game_id": "2026_12_TEN_JAX",
+ "event_id": "81a8fee5b649a3ad5ad59e9528f2f376",
+ "book": "hardrockbet",
+ "fetched_at": "2026-11-29T17:11:54.840Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Cam Ward",
+   "line": 36.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Trevor Lawrence",
+   "line": 30.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Trevor Lawrence",
+   "line": 21.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Cam Ward",
+   "line": 21.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Trevor Lawrence",
+   "line": 255.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Cam Ward",
+   "line": 213.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Gunnar Helm",
+   "line": 20.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chimere Dike",
+   "line": 28.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tony Pollard",
+   "line": 16.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jakobi Meyers",
+   "line": 68.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Elic Ayomanor",
+   "line": 28.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Brian Thomas Jr",
+   "line": 30.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Josh Cameron",
+   "line": 43.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Brenton Strange",
+   "line": 39.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Carnell Tate",
+   "line": 56.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Xavier Restrepo",
+   "line": 2.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Travis Hunter",
+   "line": 11.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Calvin Ridley",
+   "line": 10.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Daniel Bellinger",
+   "line": 4.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Nate Boerkircher",
+   "line": 7.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chris Rodriguez Jr.",
+   "line": 6.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "LeQuint Allen Jr.",
+   "line": 4.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Carnell Tate",
+   "line": 4.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jakobi Meyers",
+   "line": 4.5,
+   "over": -135,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chimere Dike",
+   "line": 2.5,
+   "over": -165,
+   "under": 125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Brenton Strange",
+   "line": 3.5,
+   "over": -145,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tony Pollard",
+   "line": 3.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Gunnar Helm",
+   "line": 2.5,
+   "over": -155,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Brian Thomas Jr",
+   "line": 2.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Elic Ayomanor",
+   "line": 2.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Josh Cameron",
+   "line": 3.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Calvin Ridley",
+   "line": 0.5,
+   "over": -230,
+   "under": 165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Travis Hunter",
+   "line": 1.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Xavier Restrepo",
+   "line": 0.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Daniel Bellinger",
+   "line": 1.5,
+   "over": 140,
+   "under": -190
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Nate Boerkircher",
+   "line": 1.5,
+   "over": 160,
+   "under": -220
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chris Rodriguez Jr.",
+   "line": 1.5,
+   "over": 120,
+   "under": -160
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Tony Pollard",
+   "line": 14.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Chris Rodriguez Jr.",
+   "line": 18.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Trevor Lawrence",
+   "line": 8.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Tony Pollard",
+   "line": 51.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Cam Ward",
+   "line": 9.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Chris Rodriguez Jr.",
+   "line": 76.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Ameer Abdullah",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Quintin Morris",
+   "price": 900
+  },
+  {
+   "player": "Brian Thomas Jr",
+   "price": 240
+  },
+  {
+   "player": "Nate Boerkircher",
+   "price": 450
+  },
+  {
+   "player": "Kylen Granson",
+   "price": 4000
+  },
+  {
+   "player": "Julius Chestnut",
+   "price": 4000
+  },
+  {
+   "player": "Carnell Tate",
+   "price": 275
+  },
+  {
+   "player": "Calvin Ridley",
+   "price": 800
+  },
+  {
+   "player": "Tanner Koziol",
+   "price": 650
+  },
+  {
+   "player": "Gunnar Helm",
+   "price": 425
+  },
+  {
+   "player": "Xavier Restrepo",
+   "price": 1500
+  },
+  {
+   "player": "Nicholas Singleton",
+   "price": 1750
+  },
+  {
+   "player": "Trevor Lawrence",
+   "price": 350
+  },
+  {
+   "player": "Josh Cameron",
+   "price": 195
+  },
+  {
+   "player": "Jakobi Meyers",
+   "price": 120
+  },
+  {
+   "player": "Tony Pollard",
+   "price": 120
+  },
+  {
+   "player": "Daniel Bellinger",
+   "price": 700
+  },
+  {
+   "player": "Brenton Strange",
+   "price": 200
+  },
+  {
+   "player": "David Martin-Robinson",
+   "price": 4000
+  },
+  {
+   "player": "Travis Hunter",
+   "price": 375
+  },
+  {
+   "player": "Chimere Dike",
+   "price": 475
+  },
+  {
+   "player": "Cam Ward",
+   "price": 650
+  },
+  {
+   "player": "Elic Ayomanor",
+   "price": 425
+  },
+  {
+   "player": "LeQuint Allen Jr.",
+   "price": 575
+  },
+  {
+   "player": "Chris Rodriguez Jr.",
+   "price": -165
+  },
+  {
+   "player": "Ameer Abdullah",
+   "price": 400
+  },
+  {
+   "player": "CJ Williams",
+   "price": 1750
+  },
+  {
+   "player": "Austin Trammell",
+   "price": 2250
+  }
+ ]
+}
