@@ -1,0 +1,418 @@
+{
+ "game_id": "2026_12_LV_CLE",
+ "event_id": "eaa993c3d62d6b5aeb6142cdd7862fd5",
+ "book": "hardrockbet",
+ "fetched_at": "2026-11-30T00:27:27.961Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Deshaun Watson",
+   "line": 29.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Fernando Mendoza",
+   "line": 30.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Deshaun Watson",
+   "line": 17.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Fernando Mendoza",
+   "line": 16.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Deshaun Watson",
+   "line": 207.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Fernando Mendoza",
+   "line": 183.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Quinshon Judkins",
+   "line": 7.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "KC Concepcion",
+   "line": 47.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Dylan Sampson",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jerry Jeudy",
+   "line": 29.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ashton Jeanty",
+   "line": 31.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Harold Fannin Jr.",
+   "line": 50.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tre Tucker",
+   "line": 32.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jalen Nailor",
+   "line": 14.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jack Bech",
+   "line": 25.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Michael Mayer",
+   "line": 27.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ashton Jeanty",
+   "line": 3.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jerry Jeudy",
+   "line": 2.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "KC Concepcion",
+   "line": 3.5,
+   "over": -165,
+   "under": 125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Dylan Sampson",
+   "line": 2.5,
+   "over": -170,
+   "under": 130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Harold Fannin Jr.",
+   "line": 4.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Quinshon Judkins",
+   "line": 1.5,
+   "over": 115,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tre Tucker",
+   "line": 2.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jack Bech",
+   "line": 2.5,
+   "over": -150,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jalen Nailor",
+   "line": 1.5,
+   "over": 120,
+   "under": -165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Michael Mayer",
+   "line": 3.5,
+   "over": 130,
+   "under": -175
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Deshaun Watson",
+   "line": 5.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Dylan Sampson",
+   "line": 5.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Mike Washington Jr.",
+   "line": 9.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Quinshon Judkins",
+   "line": 16.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Ashton Jeanty",
+   "line": 12.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Deshaun Watson",
+   "line": 26.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Ashton Jeanty",
+   "line": 44.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Dylan Sampson",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "KC Concepcion",
+   "line": 2.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Mike Washington Jr.",
+   "line": 31.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Fernando Mendoza",
+   "line": 18.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Quinshon Judkins",
+   "line": 63.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Harold Fannin Jr.",
+   "price": 185
+  },
+  {
+   "player": "Quinshon Judkins",
+   "price": 105
+  },
+  {
+   "player": "Tylan Wallace",
+   "price": 1100
+  },
+  {
+   "player": "Ian Thomas",
+   "price": 1750
+  },
+  {
+   "player": "Isaiah Bond",
+   "price": 1400
+  },
+  {
+   "player": "KC Concepcion",
+   "price": 200
+  },
+  {
+   "player": "Jalen Nailor",
+   "price": 650
+  },
+  {
+   "player": "Jack Bech",
+   "price": 425
+  },
+  {
+   "player": "Fernando Mendoza",
+   "price": 500
+  },
+  {
+   "player": "Jerry Jeudy",
+   "price": 400
+  },
+  {
+   "player": "Malik Benson",
+   "price": 4000
+  },
+  {
+   "player": "Tre Tucker",
+   "price": 475
+  },
+  {
+   "player": "Mike Washington Jr.",
+   "price": 475
+  },
+  {
+   "player": "Dylan Laube",
+   "price": 2250
+  },
+  {
+   "player": "Dareke Young",
+   "price": 3000
+  },
+  {
+   "player": "Connor Heyward",
+   "price": 1300
+  },
+  {
+   "player": "Ashton Jeanty",
+   "price": 190
+  },
+  {
+   "player": "Dylan Sampson",
+   "price": 425
+  },
+  {
+   "player": "Deshaun Watson",
+   "price": 375
+  },
+  {
+   "player": "Malachi Corley",
+   "price": 1750
+  },
+  {
+   "player": "Blake Whiteheart",
+   "price": 900
+  },
+  {
+   "player": "Michael Mayer",
+   "price": 350
+  },
+  {
+   "player": "Zaire Mitchell-Paden",
+   "price": 4000
+  },
+  {
+   "player": "Carsen Ryan",
+   "price": 2250
+  },
+  {
+   "player": "Carter Runyon",
+   "price": 2250
+  },
+  {
+   "player": "Raheim Sanders",
+   "price": 1400
+  }
+ ]
+}
