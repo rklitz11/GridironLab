@@ -1,0 +1,867 @@
+{
+ "season": 2026,
+ "week": 12,
+ "generated": "2026-11-30T22:26:10.947Z",
+ "environment": {
+  "indoors": {
+   "week": 7,
+   "weekTotalBias": 7.557142857142857,
+   "seasonTotalBias": 0.5775510204081631,
+   "seasonN": 49
+  },
+  "night game": {
+   "week": 3,
+   "weekTotalBias": -10.766666666666667,
+   "seasonTotalBias": 0.25882352941176423,
+   "seasonN": 34
+  },
+  "division game": {
+   "week": 5,
+   "weekTotalBias": 9.12,
+   "seasonTotalBias": -1.0134615384615384,
+   "seasonN": 52
+  },
+  "short rest": {
+   "week": 3,
+   "weekTotalBias": 12.699999999999998,
+   "seasonTotalBias": 1.5599999999999994,
+   "seasonN": 10
+  },
+  "total 47+": {
+   "week": 5,
+   "weekTotalBias": 8.399999999999999,
+   "seasonTotalBias": 2.967924528301886,
+   "seasonN": 53
+  },
+  "spread 7+": {
+   "week": 3,
+   "weekTotalBias": 6.3666666666666645,
+   "seasonTotalBias": 0.31463414634146336,
+   "seasonN": 41
+  },
+  "outdoors": {
+   "week": 8,
+   "weekTotalBias": -6.6625000000000005,
+   "seasonTotalBias": 0.32807017543859623,
+   "seasonN": 114
+  },
+  "cold (<40F)": {
+   "week": 2,
+   "weekTotalBias": -9.95,
+   "seasonTotalBias": null,
+   "seasonN": 0
+  },
+  "rain/snow": {
+   "week": 3,
+   "weekTotalBias": -12.9,
+   "seasonTotalBias": -0.23333333333333334,
+   "seasonN": 15
+  },
+  "total 41 or less": {
+   "week": 5,
+   "weekTotalBias": -6.58,
+   "seasonTotalBias": -3.2636363636363637,
+   "seasonN": 33
+  }
+ },
+ "teams": {
+  "PHI": {
+   "week": 19.1,
+   "season": -4.45,
+   "n": 10
+  },
+  "DEN": {
+   "week": -15.7,
+   "season": 1.1,
+   "n": 10
+  },
+  "CHI": {
+   "week": 15.600000000000001,
+   "season": 2.7600000000000002,
+   "n": 10
+  },
+  "LAC": {
+   "week": -10.600000000000001,
+   "season": -3.35,
+   "n": 10
+  },
+  "NYG": {
+   "week": 10.399999999999999,
+   "season": 0.85,
+   "n": 10
+  },
+  "IND": {
+   "week": 9.399999999999999,
+   "season": -2.890909090909091,
+   "n": 11
+  },
+  "CLE": {
+   "week": -9.2,
+   "season": 0.12999999999999973,
+   "n": 10
+  },
+  "MIA": {
+   "week": -8.899999999999999,
+   "season": -4.2,
+   "n": 10
+  },
+  "DAL": {
+   "week": 8.7,
+   "season": 4.881818181818182,
+   "n": 11
+  },
+  "NO": {
+   "week": -8.600000000000001,
+   "season": -0.7600000000000001,
+   "n": 10
+  },
+  "CIN": {
+   "week": -8.399999999999999,
+   "season": 3.72,
+   "n": 10
+  },
+  "GB": {
+   "week": -8.399999999999999,
+   "season": -1.52,
+   "n": 10
+  },
+  "NE": {
+   "week": 8.100000000000001,
+   "season": -1.6000000000000003,
+   "n": 10
+  },
+  "PIT": {
+   "week": 7.800000000000001,
+   "season": -0.8100000000000002,
+   "n": 10
+  },
+  "DET": {
+   "week": 6.699999999999999,
+   "season": 1.65,
+   "n": 10
+  },
+  "ATL": {
+   "week": -6.5,
+   "season": -1.7599999999999998,
+   "n": 10
+  },
+  "KC": {
+   "week": -6.100000000000001,
+   "season": 1.89,
+   "n": 10
+  },
+  "BUF": {
+   "week": -5.899999999999999,
+   "season": 3.0699999999999994,
+   "n": 10
+  },
+  "JAX": {
+   "week": 5.5,
+   "season": 2.4100000000000006,
+   "n": 10
+  },
+  "ARI": {
+   "week": -4.199999999999999,
+   "season": -2.2636363636363637,
+   "n": 11
+  },
+  "SF": {
+   "week": -3,
+   "season": 4.56,
+   "n": 10
+  },
+  "TEN": {
+   "week": 2.8000000000000007,
+   "season": 0.1399999999999995,
+   "n": 10
+  },
+  "BAL": {
+   "week": 2.1999999999999993,
+   "season": -1.7090909090909092,
+   "n": 11
+  },
+  "LA": {
+   "week": -2.1999999999999993,
+   "season": -2.46,
+   "n": 10
+  },
+  "MIN": {
+   "week": 2.1000000000000014,
+   "season": -3.45,
+   "n": 10
+  },
+  "WAS": {
+   "week": 2,
+   "season": 0.8999999999999997,
+   "n": 10
+  },
+  "HOU": {
+   "week": -1.6000000000000014,
+   "season": 1.6699999999999995,
+   "n": 10
+  },
+  "SEA": {
+   "week": -1.3999999999999986,
+   "season": -1.05,
+   "n": 10
+  },
+  "LV": {
+   "week": -0.5,
+   "season": 4.8999999999999995,
+   "n": 11
+  },
+  "NYJ": {
+   "week": 0.3999999999999986,
+   "season": 0.018181818181818764,
+   "n": 11
+  }
+ },
+ "players": {
+  "QB passing_yards": {
+   "weekBias": -5.01,
+   "seasonBias": -2.457718750000001
+  },
+  "QB completions": {
+   "weekBias": -1.536923076923077,
+   "seasonBias": -0.37758620689655187
+  },
+  "QB attempts": {
+   "weekBias": -1.5167857142857148,
+   "seasonBias": -0.040575757575757716
+  },
+  "QB rushing_yards": {
+   "weekBias": -5.91857142857143,
+   "seasonBias": -4.7772727272727264
+  },
+  "QB fantasy_points_ppr": {
+   "weekBias": -2.4276666666666666,
+   "seasonBias": -0.18297935103244822
+  },
+  "RB rushing_yards": {
+   "weekBias": 4.479245283018869,
+   "seasonBias": 0.14745173745173745
+  },
+  "RB carries": {
+   "weekBias": 1.6576086956521736,
+   "seasonBias": 0.4697566371681414
+  },
+  "RB receiving_yards": {
+   "weekBias": 4.347,
+   "seasonBias": -0.9220967741935494
+  },
+  "RB receptions": {
+   "weekBias": 0.20124999999999993,
+   "seasonBias": -0.1554255319148935
+  },
+  "RB fantasy_points_ppr": {
+   "weekBias": 2.3536170212765963,
+   "seasonBias": 0.47582441113490365
+  },
+  "WR receiving_yards": {
+   "weekBias": 0.46012048192771066,
+   "seasonBias": 0.4336681715575617
+  },
+  "WR receptions": {
+   "weekBias": -0.42742857142857144,
+   "seasonBias": -0.01939820742637648
+  },
+  "WR fantasy_points_ppr": {
+   "weekBias": -0.5693750000000002,
+   "seasonBias": -0.005899182561307967
+  },
+  "TE receiving_yards": {
+   "weekBias": -3.9596874999999994,
+   "seasonBias": -2.1129758713136724
+  },
+  "TE receptions": {
+   "weekBias": -0.4483870967741935,
+   "seasonBias": -0.24212938005390844
+  },
+  "TE fantasy_points_ppr": {
+   "weekBias": -0.851111111111111,
+   "seasonBias": -0.4831481481481481
+  }
+ },
+ "injuries": {
+  "listed Questionable, played": {
+   "week": 2,
+   "weekBias": -3.66,
+   "seasonBias": 0.0872289156626505
+  },
+  "no injury tag": {
+   "week": 166,
+   "weekBias": -0.08620481927710845,
+   "seasonBias": -0.00445255474452552
+  },
+  "teammates out (10%+ of targets/carries open)": {
+   "week": 63,
+   "weekBias": 0.42095238095238113,
+   "seasonBias": -0.33430485762144135
+  },
+  "missed team's previous game": {
+   "week": 7,
+   "weekBias": -4.4871428571428575,
+   "seasonBias": 0.620548780487805
+  }
+ },
+ "calls": {
+  "all": {
+   "week": [
+    73,
+    102
+   ],
+   "season": [
+    575,
+    829
+   ],
+   "claimed": 0.6852643693386291
+  },
+  "ranked 1-5": {
+   "week": [
+    53,
+    72
+   ],
+   "season": [
+    402,
+    566
+   ],
+   "claimed": 0.7075100820036826
+  },
+  "ranked 6-10": {
+   "week": [
+    20,
+    30
+   ],
+   "season": [
+    173,
+    263
+   ],
+   "claimed": 0.6373895656564208
+  },
+  "OVER": {
+   "week": [
+    8,
+    14
+   ],
+   "season": [
+    90,
+    129
+   ],
+   "claimed": 0.6578559130759438
+  },
+  "UNDER": {
+   "week": [
+    65,
+    88
+   ],
+   "season": [
+    485,
+    700
+   ],
+   "claimed": 0.690315356278466
+  },
+  "QB": {
+   "week": [
+    11,
+    16
+   ],
+   "season": [
+    121,
+    165
+   ],
+   "claimed": 0.683270311660639
+  },
+  "RB": {
+   "week": [
+    24,
+    34
+   ],
+   "season": [
+    158,
+    230
+   ],
+   "claimed": 0.694379556174274
+  },
+  "WR": {
+   "week": [
+    25,
+    35
+   ],
+   "season": [
+    195,
+    290
+   ],
+   "claimed": 0.6829008355426596
+  },
+  "TE": {
+   "week": [
+    13,
+    17
+   ],
+   "season": [
+    101,
+    144
+   ],
+   "claimed": 0.6777501425712731
+  },
+  "passing_yards": {
+   "week": [
+    4,
+    5
+   ],
+   "season": [
+    29,
+    41
+   ],
+   "claimed": 0.6783502273223422
+  },
+  "completions": {
+   "week": [
+    3,
+    4
+   ],
+   "season": [
+    23,
+    33
+   ],
+   "claimed": 0.6927268466244624
+  },
+  "attempts": {
+   "week": [
+    3,
+    6
+   ],
+   "season": [
+    51,
+    70
+   ],
+   "claimed": 0.6866622585427001
+  },
+  "rushing_yards": {
+   "week": [
+    7,
+    10
+   ],
+   "season": [
+    58,
+    84
+   ],
+   "claimed": 0.6796616761340657
+  },
+  "carries": {
+   "week": [
+    7,
+    10
+   ],
+   "season": [
+    57,
+    83
+   ],
+   "claimed": 0.6893971437815138
+  },
+  "receiving_yards": {
+   "week": [
+    27,
+    37
+   ],
+   "season": [
+    188,
+    268
+   ],
+   "claimed": 0.6807817483116717
+  },
+  "receptions": {
+   "week": [
+    22,
+    30
+   ],
+   "season": [
+    169,
+    250
+   ],
+   "claimed": 0.6903376261930226
+  },
+  "indoors": {
+   "week": [
+    28,
+    42
+   ],
+   "season": [
+    176,
+    249
+   ],
+   "claimed": 0.6877983160352981
+  },
+  "outdoors": {
+   "week": [
+    45,
+    60
+   ],
+   "season": [
+    399,
+    580
+   ],
+   "claimed": 0.6841765198085062
+  },
+  "cold (<40F)": {
+   "week": [
+    14,
+    18
+   ],
+   "season": [
+    0,
+    0
+   ],
+   "claimed": null
+  },
+  "player on favorite": {
+   "week": [
+    37,
+    50
+   ],
+   "season": [
+    316,
+    451
+   ],
+   "claimed": 0.6851922544702186
+  },
+  "player on underdog": {
+   "week": [
+    36,
+    52
+   ],
+   "season": [
+    259,
+    378
+   ],
+   "claimed": 0.6853504111525253
+  }
+ },
+ "lines": {
+  "all lines": {
+   "week": [
+    342,
+    597
+   ],
+   "season": [
+    25,
+    42
+   ]
+  },
+  "edge 5-12 pts": {
+   "week": [
+    134,
+    231
+   ],
+   "season": [
+    8,
+    18
+   ]
+  },
+  "edge over 12 pts": {
+   "week": [
+    93,
+    161
+   ],
+   "season": [
+    8,
+    14
+   ]
+  },
+  "edge under 5 pts": {
+   "week": [
+    115,
+    205
+   ],
+   "season": [
+    9,
+    10
+   ]
+  },
+  "tier: bet": {
+   "week": [
+    36,
+    65
+   ],
+   "season": [
+    0,
+    3
+   ]
+  },
+  "tier: lean": {
+   "week": [
+    80,
+    143
+   ],
+   "season": [
+    7,
+    14
+   ]
+  },
+  "model OVER": {
+   "week": [
+    100,
+    179
+   ],
+   "season": [
+    6,
+    9
+   ]
+  },
+  "model UNDER": {
+   "week": [
+    242,
+    418
+   ],
+   "season": [
+    19,
+    33
+   ]
+  },
+  "passing_yards": {
+   "week": [
+    15,
+    27
+   ],
+   "season": [
+    2,
+    2
+   ]
+  },
+  "completions": {
+   "week": [
+    16,
+    27
+   ],
+   "season": [
+    0,
+    2
+   ]
+  },
+  "attempts": {
+   "week": [
+    16,
+    27
+   ],
+   "season": [
+    0,
+    2
+   ]
+  },
+  "rushing_yards": {
+   "week": [
+    51,
+    90
+   ],
+   "season": [
+    3,
+    5
+   ]
+  },
+  "carries": {
+   "week": [
+    31,
+    51
+   ],
+   "season": [
+    3,
+    3
+   ]
+  },
+  "receiving_yards": {
+   "week": [
+    109,
+    188
+   ],
+   "season": [
+    7,
+    14
+   ]
+  },
+  "receptions": {
+   "week": [
+    104,
+    187
+   ],
+   "season": [
+    10,
+    14
+   ]
+  },
+  "QB": {
+   "week": [
+    68,
+    116
+   ],
+   "season": [
+    4,
+    9
+   ]
+  },
+  "RB": {
+   "week": [
+    108,
+    195
+   ],
+   "season": [
+    7,
+    11
+   ]
+  },
+  "WR": {
+   "week": [
+    116,
+    200
+   ],
+   "season": [
+    10,
+    14
+   ]
+  },
+  "TE": {
+   "week": [
+    50,
+    86
+   ],
+   "season": [
+    4,
+    8
+   ]
+  }
+ },
+ "brier": {
+  "model": 0.24501564937582485,
+  "book": 0.2457940055115458,
+  "blend": 0.24210084164631554,
+  "n": 597
+ },
+ "rules": {
+  "board today: biggest EV, any gap": {
+   "n": 48,
+   "hit": 32,
+   "units": 13.3938932049127
+  },
+  "biggest EV, gap 12 or less": {
+   "n": 48,
+   "hit": 25,
+   "units": -0.4397723244050078
+  },
+  "proj side + trend + gap 3-10": {
+   "n": 42,
+   "hit": 19,
+   "units": -6.163831174700739
+  },
+  "every model side, best price": {
+   "n": 48,
+   "hit": 24,
+   "units": 1.765490306794655
+  }
+ },
+ "learned": {
+  "calls": {
+   "kAll": 1.0246451692807306,
+   "n": 829,
+   "byStatSide": {
+    "receptions:under": {
+     "k": 0.965017569183835,
+     "n": 218,
+     "hit": 0.6880733944954128,
+     "claimed": 0.6977871878040216
+    },
+    "receiving_yards:under": {
+     "k": 1.0346035405857263,
+     "n": 254,
+     "hit": 0.6929133858267716,
+     "claimed": 0.6833070353801893
+    },
+    "attempts:under": {
+     "k": 1.0987107855135323,
+     "n": 39,
+     "hit": 0.7435897435897436,
+     "claimed": 0.6948429849982145
+    },
+    "attempts:over": {
+     "k": 1.0842788877250145,
+     "n": 31,
+     "hit": 0.7096774193548387,
+     "claimed": 0.6763703768728594
+    },
+    "receiving_yards:over": {
+     "k": 1.065655463217643,
+     "n": 14,
+     "hit": 0.8571428571428571,
+     "claimed": 0.6349658257828487
+    },
+    "carries:over": {
+     "k": 1.096033458726467,
+     "n": 28,
+     "hit": 0.75,
+     "claimed": 0.6679942307299884
+    },
+    "passing_yards:under": {
+     "k": 1.090205843261509,
+     "n": 25,
+     "hit": 0.76,
+     "claimed": 0.6847610233368328
+    },
+    "rushing_yards:under": {
+     "k": 0.9933365071844864,
+     "n": 80,
+     "hit": 0.6875,
+     "claimed": 0.6823174146483122
+    },
+    "carries:under": {
+     "k": 0.9125695346791951,
+     "n": 55,
+     "hit": 0.6545454545454545,
+     "claimed": 0.7002931722441083
+    },
+    "completions:under": {
+     "k": 1.042127439134377,
+     "n": 29,
+     "hit": 0.6896551724137931,
+     "claimed": 0.6973702008082597
+    },
+    "receptions:over": {
+     "k": 0.8853492080031343,
+     "n": 32,
+     "hit": 0.59375,
+     "claimed": 0.6395874877180947
+    },
+    "passing_yards:over": {
+     "k": 1.0075094850351844,
+     "n": 16,
+     "hit": 0.625,
+     "claimed": 0.6683333585497009
+    },
+    "rushing_yards:over": {
+     "k": 1.0377573040768862,
+     "n": 4,
+     "hit": 0.75,
+     "claimed": 0.6265469058491362
+    },
+    "completions:over": {
+     "k": 1.0377573040768862,
+     "n": 4,
+     "hit": 0.75,
+     "claimed": 0.6590625287919324
+    }
+   }
+  },
+  "lines": {
+   "w": 0.4472188118720255,
+   "wRaw": 0.2587145685578307,
+   "n": 42
+  }
+ },
+ "walkForward": {
+  "callsBrier": [
+   0.20040984649093424,
+   0.20047623708493226
+  ],
+  "linesBrier": [
+   0.24501564937582485,
+   0.24217874189376756
+  ]
+ }
+}
