@@ -1,0 +1,466 @@
+{
+ "game_id": "2026_12_CAR_TB",
+ "event_id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-01T00:27:15.756Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Bryce Young",
+   "line": 33.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Baker Mayfield",
+   "line": 28.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Baker Mayfield",
+   "line": 18.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Bryce Young",
+   "line": 20.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Bryce Young",
+   "line": 237.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Baker Mayfield",
+   "line": 202.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chuba Hubbard",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tommy Tremble",
+   "line": 21.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Mitchell Evans",
+   "line": 9.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "John Metchie III",
+   "line": 8.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Bucky Irving",
+   "line": 17.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Cade Otton",
+   "line": 25.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chris Godwin",
+   "line": 23.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ted Hurst III",
+   "line": 23.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kenny Gainwell",
+   "line": 16.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Emeka Egbuka",
+   "line": 39.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jalen Coker",
+   "line": 45.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Darren Waller",
+   "line": 29.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tetairoa McMillan",
+   "line": 57.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tez Johnson",
+   "line": 10.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jalen Coker",
+   "line": 3.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chris Godwin",
+   "line": 2.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tetairoa McMillan",
+   "line": 4.5,
+   "over": -140,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ted Hurst III",
+   "line": 1.5,
+   "over": -170,
+   "under": 130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tez Johnson",
+   "line": 1.5,
+   "over": 165,
+   "under": -225
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Mitchell Evans",
+   "line": 1.5,
+   "over": 125,
+   "under": -170
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Cade Otton",
+   "line": 2.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Emeka Egbuka",
+   "line": 3.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "John Metchie III",
+   "line": 1.5,
+   "over": 155,
+   "under": -220
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kenny Gainwell",
+   "line": 2.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Darren Waller",
+   "line": 2.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tommy Tremble",
+   "line": 2.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chuba Hubbard",
+   "line": 2.5,
+   "over": -150,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Bucky Irving",
+   "line": 2.5,
+   "over": -165,
+   "under": 125
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Bucky Irving",
+   "line": 18.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Kenny Gainwell",
+   "line": 5.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Chuba Hubbard",
+   "line": 16.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Baker Mayfield",
+   "line": 3.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Bryce Young",
+   "line": 5.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Kenny Gainwell",
+   "line": 22.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Chuba Hubbard",
+   "line": 66.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Bucky Irving",
+   "line": 85.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Baker Mayfield",
+   "line": 15.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Trevor Etienne",
+   "line": 7.5,
+   "over": -110,
+   "under": -120
+  }
+ ],
+ "td": [
+  {
+   "player": "Brycen Tremayne",
+   "price": 1750
+  },
+  {
+   "player": "Bryce Young",
+   "price": 650
+  },
+  {
+   "player": "Mitchell Evans",
+   "price": 600
+  },
+  {
+   "player": "Darren Waller",
+   "price": 325
+  },
+  {
+   "player": "Jalen Coker",
+   "price": 300
+  },
+  {
+   "player": "Chuba Hubbard",
+   "price": -105
+  },
+  {
+   "player": "Xavier Legette",
+   "price": 2250
+  },
+  {
+   "player": "Tetairoa McMillan",
+   "price": 175
+  },
+  {
+   "player": "Tommy Tremble",
+   "price": 450
+  },
+  {
+   "player": "John Metchie III",
+   "price": 750
+  },
+  {
+   "player": "Bucky Irving",
+   "price": -165
+  },
+  {
+   "player": "Cade Otton",
+   "price": 350
+  },
+  {
+   "player": "Emeka Egbuka",
+   "price": 210
+  },
+  {
+   "player": "Ted Hurst III",
+   "price": 375
+  },
+  {
+   "player": "Tez Johnson",
+   "price": 475
+  },
+  {
+   "player": "Baker Mayfield",
+   "price": 425
+  },
+  {
+   "player": "Chris Godwin",
+   "price": 400
+  },
+  {
+   "player": "Kenny Gainwell",
+   "price": 300
+  },
+  {
+   "player": "Kameron Johnson",
+   "price": 3000
+  },
+  {
+   "player": "Feleipe Franks",
+   "price": 4000
+  },
+  {
+   "player": "Payne Durham",
+   "price": 1750
+  },
+  {
+   "player": "Bauer Sharp",
+   "price": 2250
+  },
+  {
+   "player": "Sean Tucker",
+   "price": 1400
+  },
+  {
+   "player": "Trevor Etienne",
+   "price": 750
+  },
+  {
+   "player": "Ko Kieft",
+   "price": 5000
+  },
+  {
+   "player": "Anthony Tyus III",
+   "price": 3000
+  }
+ ]
+}
