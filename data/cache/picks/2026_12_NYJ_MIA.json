@@ -1,0 +1,73 @@
+{
+ "game_id": "2026_12_NYJ_MIA",
+ "locked_at": "restored 2026-12-01 from the page as posted before kickoff",
+ "lines_fetched_at": "2026-11-29T17:11:54.689Z",
+ "lines_checked": 37,
+ "bets": [
+  {
+   "name": "Kyle McCord",
+   "pos": "QB",
+   "stat": "attempts",
+   "line": 30.5,
+   "over": false,
+   "price": -115,
+   "model": 0.61,
+   "breakeven": 0.53,
+   "proj": 25.7,
+   "tier": "bet",
+   "units": 1
+  },
+  {
+   "name": "Geno Smith",
+   "pos": "QB",
+   "stat": "passing_yards",
+   "line": 205.5,
+   "over": true,
+   "price": -120,
+   "model": 0.61,
+   "breakeven": 0.55,
+   "proj": 212.0,
+   "tier": "bet",
+   "units": 1
+  },
+  {
+   "name": "Mason Taylor",
+   "pos": "TE",
+   "stat": "receptions",
+   "line": 2.5,
+   "over": true,
+   "price": 120,
+   "model": 0.5,
+   "breakeven": 0.45,
+   "proj": 3.0,
+   "tier": "bet",
+   "units": 1
+  },
+  {
+   "name": "Braelon Allen",
+   "pos": "RB",
+   "stat": "carries",
+   "line": 10.5,
+   "over": true,
+   "price": -125,
+   "model": 0.78,
+   "breakeven": 0.56,
+   "proj": 14.3,
+   "tier": "check",
+   "units": 1
+  },
+  {
+   "name": "Geno Smith",
+   "pos": "QB",
+   "stat": "rushing_yards",
+   "line": 3.5,
+   "over": false,
+   "price": -120,
+   "model": 0.67,
+   "breakeven": 0.55,
+   "proj": 5.0,
+   "tier": "check",
+   "units": 1
+  }
+ ]
+}

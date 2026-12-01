@@ -3,6 +3,7 @@ data/raw/
 data/cache/*
 !data/cache/weather.json
 !data/cache/props/
+!data/cache/picks/
 data/out/
 .DS_Store
 .claude/settings.local.json

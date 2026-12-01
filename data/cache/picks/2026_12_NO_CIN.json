@@ -1,0 +1,73 @@
+{
+ "game_id": "2026_12_NO_CIN",
+ "locked_at": "restored 2026-12-01 from the page as posted before kickoff",
+ "lines_fetched_at": "2026-11-29T17:11:54.381Z",
+ "lines_checked": 36,
+ "bets": [
+  {
+   "name": "Tyler Shough",
+   "pos": "QB",
+   "stat": "passing_yards",
+   "line": 223.5,
+   "over": false,
+   "price": -115,
+   "model": 0.61,
+   "breakeven": 0.53,
+   "proj": 197.0,
+   "tier": "bet",
+   "units": 1
+  },
+  {
+   "name": "Chase Brown",
+   "pos": "RB",
+   "stat": "rushing_yards",
+   "line": 42.5,
+   "over": true,
+   "price": -120,
+   "model": 0.62,
+   "breakeven": 0.55,
+   "proj": 57.0,
+   "tier": "bet",
+   "units": 1
+  },
+  {
+   "name": "Tyler Shough",
+   "pos": "QB",
+   "stat": "attempts",
+   "line": 36.5,
+   "over": false,
+   "price": -115,
+   "model": 0.6,
+   "breakeven": 0.53,
+   "proj": 34.0,
+   "tier": "bet",
+   "units": 1
+  },
+  {
+   "name": "Mike Gesicki",
+   "pos": "TE",
+   "stat": "receiving_yards",
+   "line": 37.5,
+   "over": false,
+   "price": -115,
+   "model": 0.72,
+   "breakeven": 0.53,
+   "proj": 27.0,
+   "tier": "check",
+   "units": 1
+  },
+  {
+   "name": "Mike Gesicki",
+   "pos": "TE",
+   "stat": "receptions",
+   "line": 3.5,
+   "over": false,
+   "price": -145,
+   "model": 0.79,
+   "breakeven": 0.59,
+   "proj": 2.1,
+   "tier": "check",
+   "units": 1
+  }
+ ]
+}

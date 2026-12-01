@@ -1,0 +1,78 @@
+{
+ "game_id": "2026_12_SEA_SF",
+ "locked_at": "restored 2026-12-01 from the page as posted before kickoff",
+ "lines_fetched_at": "2026-11-29T20:17:05.853Z",
+ "lines_checked": 37,
+ "bets": [
+  {
+   "name": "Christian McCaffrey",
+   "pos": "RB",
+   "stat": "receiving_yards",
+   "line": 29.5,
+   "over": false,
+   "price": -110,
+   "model": 0.61,
+   "breakeven": 0.52,
+   "proj": 28.0,
+   "tier": "bet",
+   "units": 1,
+   "ev": 0.16
+  },
+  {
+   "name": "Christian McCaffrey",
+   "pos": "RB",
+   "stat": "receptions",
+   "line": 4.5,
+   "over": false,
+   "price": -160,
+   "model": 0.69,
+   "breakeven": 0.62,
+   "proj": 3.7,
+   "tier": "bet",
+   "units": 1,
+   "ev": 0.12
+  },
+  {
+   "name": "Deebo Samuel Sr.",
+   "pos": "WR",
+   "stat": "rushing_yards",
+   "line": 8.5,
+   "over": false,
+   "price": -115,
+   "model": 0.59,
+   "breakeven": 0.53,
+   "proj": 12.0,
+   "tier": "lean",
+   "units": 0.5,
+   "ev": 0.11
+  },
+  {
+   "name": "Mac Jones",
+   "pos": "QB",
+   "stat": "passing_yards",
+   "line": 210.5,
+   "over": false,
+   "price": -115,
+   "model": 0.86,
+   "breakeven": 0.53,
+   "proj": 104.0,
+   "tier": "check",
+   "units": 1,
+   "ev": 0.62
+  },
+  {
+   "name": "Mac Jones",
+   "pos": "QB",
+   "stat": "completions",
+   "line": 19.5,
+   "over": false,
+   "price": -120,
+   "model": 0.86,
+   "breakeven": 0.55,
+   "proj": 10.8,
+   "tier": "check",
+   "units": 1,
+   "ev": 0.57
+  }
+ ]
+}

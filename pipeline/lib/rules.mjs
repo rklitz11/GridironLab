@@ -1,0 +1,114 @@
+// Week 13 rules for the Hard Rock board (from the week 11–12 review; see reviews/LESSONS.md, "2026 week 12 follow-up").
+//
+// 1. Lock: a game's bets, leans and checks are saved to data/cache/picks/<game_id>.json the first time they are
+//    computed before kickoff. From then on the page shows and grades exactly those picks, so a later model change
+//    can never re-pick a game that has already been bet (week 12's record was rewritten that way on Nov 30).
+// 2. Yardage props (pass, rush, rec yds) are a full Bet only when the projection is 12%+ away from the line;
+//    otherwise they top out at Lean. Small-gap yardage Bets went 5–9 in weeks 11–12.
+// 3. Receptions, carries, attempts and completions keep the standard Bet rules (receptions went 11–5).
+// 4. Big-gap Checks on RBs and WRs: bet ½u once the role is confirmed. QB rushing Checks stay "confirm first".
+// 5. Team scoring is matched to Vegas: each team's player projections are scaled by Vegas implied points / model
+//    points (model team totals were no better than Vegas, and when they disagreed by 2+ the model was right ~45%).
+// 6. Script: lead backs on teams favored by 3+ get +5% rushing and no rushing unders; TEs on underdogs get −5%
+//    receiving. Over the season RBs on favorites ran +1.1 PPR over projection and TEs on underdogs −0.8.
+import fs from 'node:fs';
+import path from 'node:path';
+import { CACHE } from './config.mjs';
+
+export const YARD_STATS = new Set(['passing_yards', 'rushing_yards', 'receiving_yards']);
+export const YARD_GAP = 0.12;
+const FULL = ['passing_yards', 'passing_tds', 'rushing_yards', 'rushing_tds', 'receiving_yards', 'receiving_tds', 'fantasy_points_ppr'];
+const VOLUME = ['attempts', 'completions', 'carries', 'targets', 'receptions'];
+const RUSH = ['carries', 'rushing_yards', 'rushing_tds'];
+const REC = ['targets', 'receptions', 'receiving_yards', 'receiving_tds'];
+export const FAV_SPREAD = 3, RB_FAV_BUMP = 1.05, TE_DOG_CUT = 0.95;
+
+/** Vegas implied points for each side, or null when the game has no line yet. nflverse spread_line = home margin. */
+export function vegasPoints(g) {
+  if (g.spread_line == null || g.total_line == null) return null;
+  return { home: (g.total_line + g.spread_line) / 2, away: (g.total_line - g.spread_line) / 2 };
+}
+/** Team's Vegas spread from its own side: positive = favored by that many. */
+export const teamFav = (g, team) => (g.spread_line == null ? 0 : team === g.home ? g.spread_line : -g.spread_line);
+
+const scaleObj = (o, keys, f) => { if (o) for (const k of keys) if (typeof o[k] === 'number') o[k] *= f; };
+const scaleRange = (rg, keys, f) => { if (rg) for (const k of keys) if (Array.isArray(rg[k])) rg[k] = rg[k].map(v => v * f); };
+
+/**
+ * Rules 5 and 6 on an upcoming game's player sheet (mutates and returns it). Yardage, TDs and PPR move with the
+ * team factor; volume (attempts, carries, targets, catches) moves half as much, since more points come partly from
+ * efficiency. Each row gets `adj` describing what was applied, and the game gets `g.anchor`.
+ */
+export function anchorSheet(g, sheet) {
+  const vp = vegasPoints(g), mp = g.pred;
+  if (g.done || !vp || !mp?.home_pts || !mp?.away_pts) return sheet;
+  const fac = { [g.home]: Math.min(1.25, Math.max(0.75, vp.home / mp.home_pts)), [g.away]: Math.min(1.25, Math.max(0.75, vp.away / mp.away_pts)) };
+  g.anchor = { home_pts: vp.home, away_pts: vp.away, home_f: fac[g.home], away_f: fac[g.away] };
+  const leadRb = {};
+  for (const r of sheet) if (r.pos === 'RB' && !r.injury && (r.proj?.carries ?? 0) > (leadRb[r.team]?.proj?.carries ?? 0)) leadRb[r.team] = r;
+  for (const r of sheet) {
+    const f = fac[r.team];
+    if (!f || !r.proj) continue;
+    scaleObj(r.proj, FULL, f);
+    scaleObj(r.proj, VOLUME, 1 + (f - 1) / 2);
+    scaleRange(r.range, FULL, f);
+    scaleRange(r.range, VOLUME, 1 + (f - 1) / 2);
+    r.adj = { f };
+    const fav = teamFav(g, r.team);
+    if (r.pos === 'RB' && fav >= FAV_SPREAD && leadRb[r.team] === r) {
+      scaleObj(r.proj, RUSH, RB_FAV_BUMP); scaleRange(r.range, RUSH, RB_FAV_BUMP);
+      scaleObj(r.proj, ['fantasy_points_ppr'], RB_FAV_BUMP); scaleRange(r.range, ['fantasy_points_ppr'], RB_FAV_BUMP);
+      r.adj.leadFavRb = true;
+    }
+    if (r.pos === 'TE' && fav < 0) {
+      scaleObj(r.proj, REC, TE_DOG_CUT); scaleRange(r.range, REC, TE_DOG_CUT);
+      scaleObj(r.proj, ['fantasy_points_ppr'], TE_DOG_CUT); scaleRange(r.range, ['fantasy_points_ppr'], TE_DOG_CUT);
+      r.adj.dogTe = true;
+    }
+  }
+  return sheet;
+}
+
+/** Rules 2 and 6 on a tiered line (output of betInfo). Returns the line with a possibly lowered tier. */
+export function applyTierRules(x, row) {
+  if (x.tier === 'pass') return x;
+  if (!x.over && row?.adj?.leadFavRb && (x.stat === 'carries' || x.stat === 'rushing_yards')) return { ...x, tier: 'pass', units: 0, pl: null, ruled: 'lead back of a favorite: no rushing unders' };
+  if (x.tier === 'bet' && YARD_STATS.has(x.stat) && Math.abs(x.proj - x.line) / Math.max(x.line, 1) < YARD_GAP) {
+    const units = 0.5, pl = x.hit == null ? (x.act != null ? 0 : null) : x.hit ? units * (x.price > 0 ? x.price / 100 : 100 / -x.price) : -units;
+    return { ...x, tier: 'lean', units, pl, ruled: 'yardage within 12% of the line' };
+  }
+  return x;
+}
+
+/** Rule 4: what to do with a Check. */
+export const checkNote = x => (x.pos === 'QB' && (x.stat === 'rushing_yards' || x.stat === 'carries') ? 'QB rushing: confirm news first, often skip'
+  : x.pos === 'RB' || x.pos === 'WR' ? 'confirm role, then ½u' : 'confirm role/injury news first');
+
+// ---------------------------------------------------------------- rule 1: locked picks
+const LOCK_DIR = path.join(CACHE, 'picks');
+const KEEP = ['name', 'pos', 'team', 'stat', 'line', 'over', 'price', 'model', 'book', 'edge', 'proj', 'ev', 'breakeven', 'agrees', 'tier', 'units', 'ruled'];
+export const lockFile = id => path.join(LOCK_DIR, `${id}.json`);
+export function readLock(id) { try { return JSON.parse(fs.readFileSync(lockFile(id), 'utf8')); } catch { return null; } }
+export function writeLock(g, fetched, nLines, bets) {
+  fs.mkdirSync(LOCK_DIR, { recursive: true });
+  const out = { game_id: g.game_id, locked_at: new Date().toISOString(), lines_fetched_at: fetched, lines_checked: nLines,
+    bets: bets.map(b => Object.fromEntries(KEEP.filter(k => b[k] !== undefined).map(k => [k, b[k]]))) };
+  fs.writeFileSync(lockFile(g.game_id), JSON.stringify(out, null, 1));
+  return out;
+}
+/** Grade a locked pick against the box score (sheet rows with stats). */
+export function gradeLocked(b, byName, normName) {
+  const r = byName.get(normName(b.name));
+  if (!r?.stats) return { ...b, act: undefined, hit: undefined, pl: null };
+  const act = r.stats[b.stat] ?? 0;
+  const hit = act === b.line ? null : b.over ? act > b.line : act < b.line;
+  const win = b.price > 0 ? b.price / 100 : 100 / -b.price;
+  return { ...b, act, hit, pl: hit == null ? 0 : hit ? b.units * win : -b.units };
+}
+/** Kickoff as a UTC instant (gameday + gametime are US Eastern). */
+export function kickoffMs(g) {
+  const probe = new Date(`${g.gameday}T12:00:00Z`);
+  const et = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', timeZoneName: 'shortOffset' }).formatToParts(probe).find(p => p.type === 'timeZoneName').value;
+  const off = +(et.match(/GMT([+-]\d+)/)?.[1] ?? -5);
+  return Date.parse(`${g.gameday}T${g.gametime || '13:00'}:00Z`) - off * 3600e3;
+}

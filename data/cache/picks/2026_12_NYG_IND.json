@@ -1,0 +1,73 @@
+{
+ "game_id": "2026_12_NYG_IND",
+ "locked_at": "restored 2026-12-01 from the page as posted before kickoff",
+ "lines_fetched_at": "2026-11-29T17:11:54.536Z",
+ "lines_checked": 37,
+ "bets": [
+  {
+   "name": "Jonathan Taylor",
+   "pos": "RB",
+   "stat": "rushing_yards",
+   "line": 71.5,
+   "over": false,
+   "price": -115,
+   "model": 0.61,
+   "breakeven": 0.53,
+   "proj": 65.0,
+   "tier": "bet",
+   "units": 1
+  },
+  {
+   "name": "Malik Nabers",
+   "pos": "WR",
+   "stat": "receptions",
+   "line": 5.5,
+   "over": false,
+   "price": -110,
+   "model": 0.59,
+   "breakeven": 0.52,
+   "proj": 5.2,
+   "tier": "bet",
+   "units": 1
+  },
+  {
+   "name": "Malachi Fields",
+   "pos": "WR",
+   "stat": "receptions",
+   "line": 2.5,
+   "over": true,
+   "price": 120,
+   "model": 0.5,
+   "breakeven": 0.45,
+   "proj": 2.8,
+   "tier": "bet",
+   "units": 1
+  },
+  {
+   "name": "Anthony Richardson",
+   "pos": "QB",
+   "stat": "carries",
+   "line": 7.5,
+   "over": false,
+   "price": 100,
+   "model": 0.82,
+   "breakeven": 0.5,
+   "proj": 3.2,
+   "tier": "check",
+   "units": 1
+  },
+  {
+   "name": "Anthony Richardson",
+   "pos": "QB",
+   "stat": "rushing_yards",
+   "line": 40.5,
+   "over": false,
+   "price": -115,
+   "model": 0.86,
+   "breakeven": 0.53,
+   "proj": 13.0,
+   "tier": "check",
+   "units": 1
+  }
+ ]
+}

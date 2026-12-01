@@ -22,3 +22,23 @@ Each week `node pipeline/experiments/week-review.mjs` grades the week (game envi
 - Confident calls are already calibrated. The per-stat/side correction in `pipeline/lib/learn.mjs` changed nothing (Brier 0.2004 → 0.2005). Not adopted.
 - Hard Rock lines: mixing the model's chance 50/50 with the book's (learned weight 0.51 on 639 graded lines) gave a better Brier score than either alone (0.2422 vs model 0.2450 and book 0.2458). The book is about as good a guide as the model, so a gap is half as big as it looks. **Adopted for reading lines**: line picks use the blended chance.
 - Which lines to bet (top 3 per game, each game scored without itself): biggest blended EV with any gap went 32/48, +13.4u. Excluding gaps over 12 points went 25/48, −0.4u. Stricter filters (projection side + season trend + gap 3–10) lost. That's 48 picks in one week, inside the noise. **Watching.** Keep the board as is and re-test with week 13.
+
+## 2026 week 12 follow-up (Dec 1, interactive review of the bets as posted)
+
+The Nov 30 7:27 PM refresh recomputed the bet board for games that were already final, so the page showed 24 different week 12 picks than the ones posted before kickoff and the season record jumped from Bets 17–17 to 20–13. Graded as posted, weeks 11–12 are Bets 23–19 (+1.83u), Leans 1–2 (−0.73u), Checks 20–10 (+8.30u if bet).
+
+From the posted bets (small sample, 36 Bets/Leans and 30 Checks) and the season's 3,781 graded projections:
+- Yardage Bets with the projection within ~10% of the line went 5–9; with a 12%+ gap, yardage went 8–4. Receptions Bets went 11–5 (+5.5u); plus-money prices 6–3 (+4.3u) against 12–15 (−5.9u) at minus prices.
+- Checks beat Bets. RB/WR role-based unders did most of the winning; QB rushing unders (Richardson twice) were the worst misses.
+- Projections are unbiased overall (QB −0.1, RB +0.5, WR +0.2, TE −0.1 PPR). RBs on Vegas favorites ran +1.1 PPR over projection (n=291); TEs on underdogs −0.8 (n=197).
+- Team points: model MAE 7.40 vs Vegas 7.31; when the model's total or spread disagreed with Vegas by 2+, it was right 43/86 and 29/65.
+
+**Adopted for week 13** (pipeline/lib/rules.mjs):
+1. Picks are locked to data/cache/picks/<game_id>.json the first time they are computed before kickoff, and graded from that file. Week 11–12 locks were restored from the page as posted.
+2. Yardage props need the projection 12%+ from the line to be a Bet; otherwise Lean.
+3. Count props keep the standard Bet rules.
+4. Checks: RB/WR "confirm role, then ½u"; QB rushing checks "confirm news first, often skip".
+5. Player projections for upcoming games are scaled to Vegas implied team points (yards/TDs/PPR by the factor, volume by half of it, capped 0.75–1.25).
+6. Lead back of a team favored by 3+: +5% rushing, no rushing unders. TEs on underdogs: −5% receiving.
+
+Re-check every one of these after week 13 against the locked picks; drop any that loses ground.

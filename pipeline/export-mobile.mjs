@@ -7,6 +7,7 @@ import path from 'node:path';
 import { OUT } from './lib/config.mjs';
 import { loadPlayers, calibRows, buildCalib, buildPicks, valueLines, normName, STATS, MIN_EDGE, MAX_EDGE, betInfo, BET_EV, LEAN_EV } from './lib/picks.mjs';
 import { CACHE, ROOT, isTdGame, TD_EXTRA_GAMES } from './lib/config.mjs';
+import { anchorSheet, applyTierRules, checkNote, readLock, writeLock, gradeLocked, kickoffMs, YARD_GAP } from './lib/rules.mjs';
 
 // Player sheet for a game, with data/overrides.json applied: players listed there are Out for that game.
 const OVERRIDES = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'overrides.json'), 'utf8')).out || []; } catch { return []; } })();
@@ -15,7 +16,7 @@ function loadSheet(g) {
   try { sheet = JSON.parse(fs.readFileSync(path.join(OUT, 'games', `${g.game_id}.json`), 'utf8')); } catch {}
   if (!g.done) for (const o of OVERRIDES) if (o.game_id === g.game_id)
     for (const r of sheet) if (normName(r.name) === normName(o.name)) r.injury = `Out (${o.reason || 'not playing'})`;
-  return sheet;
+  return anchorSheet(g, sheet); // rules 5–6: upcoming games only (see pipeline/lib/rules.mjs)
 }
 
 const meta = JSON.parse(fs.readFileSync(path.join(OUT, 'meta.json'), 'utf8'));
@@ -60,13 +61,19 @@ for (const g of allGames) {
   const props = JSON.parse(fs.readFileSync(f, 'utf8'));
   let sheet = [];
   sheet = loadSheet(g);
-  const all = valueLines(props, sheet, liveCalib, r => playedLast(r.gsis, r.team, g.gameday)).map(x => ({ ...betInfo(x), gid: g.game_id }));
+  const byName = new Map(sheet.map(r => [normName(r.name), r]));
+  const all = valueLines(props, sheet, liveCalib, r => playedLast(r.gsis, r.team, g.gameday))
+    .map(x => ({ ...applyTierRules(betInfo(x), byName.get(normName(x.name))), gid: g.game_id }));
   // Props in one game move together (a low-scoring game sinks every over), so at most PER_GAME bets/leans per game
   // and CHECKS_PER_GAME checks are shown and counted in the record.
   const byEv = (a, b) => TIER_ORDER[a.tier] - TIER_ORDER[b.tier] || b.ev - a.ev;
-  const bets = [...all.filter(x => x.tier === 'bet' || x.tier === 'lean').sort(byEv).slice(0, PER_GAME), ...all.filter(x => x.tier === 'check').sort(byEv).slice(0, CHECKS_PER_GAME)];
-  for (const x of bets) if (x.pl != null) { const r = record[x.tier]; if (x.hit != null) r[x.hit ? 'w' : 'l']++; r.pl += x.pl; }
-  value[g.game_id] = { fetched: props.fetched_at, all, bets, game: g };
+  let bets = [...all.filter(x => x.tier === 'bet' || x.tier === 'lean').sort(byEv).slice(0, PER_GAME), ...all.filter(x => x.tier === 'check').sort(byEv).slice(0, CHECKS_PER_GAME)];
+  // Rule 1: once a game's picks are saved before kickoff, the page shows and grades exactly those.
+  let lock = readLock(g.game_id);
+  if (!lock && !g.done && Date.now() < kickoffMs(g)) lock = writeLock(g, props.fetched_at, all.length, bets);
+  if (lock) bets = lock.bets.map(b => ({ ...gradeLocked(b, byName, normName), gid: g.game_id }));
+  for (const x of bets) if (x.pl != null && x.act != null) { const r = record[x.tier]; if (x.hit != null) r[x.hit ? 'w' : 'l']++; r.pl += x.pl; }
+  value[g.game_id] = { fetched: lock?.lines_fetched_at || props.fetched_at, nLines: lock?.lines_checked ?? all.length, all, bets, game: g };
 }
 const kick = g => {
   const d = new Date(`${g.gameday}T12:00:00`);
@@ -106,7 +113,7 @@ function teamBlock(g, side) {
   const active = rows.filter(r => (done ? Math.max(val(r), r.proj?.fantasy_points_ppr ?? 0) >= 1 && r.stats : (r.proj?.fantasy_points_ppr ?? 0) >= 1) && !/^Out/.test(r.injury || ''));
   const out = rows.filter(r => /^Out/.test(r.injury || ''));
   const max = Math.max(20, ...active.map(r => r.range?.fantasy_points_ppr?.[18] ?? 0));
-  const pts = g.pred?.[`${side}_pts`];
+  const pts = !done && g.anchor ? g.anchor[`${side}_pts`] : g.pred?.[`${side}_pts`];
   const body = active.map(r => {
     const ppr = r.proj?.fantasy_points_ppr, rg = r.range?.fantasy_points_ppr;
     const lo = rg ? rg[2] : null, hi = rg ? rg[18] : null;
@@ -153,7 +160,7 @@ function betRow(x, showGame) {
   return `<li class="bet ${x.tier}">
     <span class="tier">${TIER_LABEL[x.tier]}${x.tier === 'check' ? '' : `<small>${x.units === 1 ? '1u' : '½u'}</small>`}</span>
     <span class="what"><b>${esc(x.name)}</b> <span class="pos">${x.pos}</span><span class="slip">${x.over ? 'Over' : 'Under'} ${x.line} ${stat} <span class="px">${fmtPrice(x.price)}</span></span>
-      <span class="why">${where}model ${Math.round(x.model * 100)}% · need ${Math.round(x.breakeven * 100)}% · proj ${pr}${x.act != null ? ` · actual ${x.act}` : ''}${x.tier === 'check' ? ' · confirm role/injury news first' : ''}</span></span>
+      <span class="why">${where}model ${Math.round(x.model * 100)}% · need ${Math.round(x.breakeven * 100)}% · proj ${pr}${x.act != null ? ` · actual ${x.act}` : ''}${x.tier === 'check' ? ` · ${checkNote(x)}` : ''}</span></span>
     <span class="conf">${right}</span></li>`;
 }
 const linesAt = v => new Date(v.fetched).toLocaleString('en-US', { timeZone: 'America/New_York', weekday: 'short', hour: 'numeric', minute: '2-digit' });
@@ -162,7 +169,7 @@ function valueBlock(g) {
   if (!v) return g.done ? '' : `<div class="picks value"><h4>Hard Rock bets</h4><p class="vnote">Lines are added about 3 hours before kickoff.</p></div>`;
   return `<div class="picks value"><h4>Hard Rock bets</h4>
   ${v.bets.length ? `<ul>${v.bets.map(x => betRow(x, false)).join('')}</ul>` : `<p class="vnote">Nothing worth betting: no line clears the price.</p>`}
-  <p class="vnote">Hard Rock lines from ${linesAt(v)} ET · ${v.all.length} lines checked.</p></div>`;
+  <p class="vnote">Hard Rock lines from ${linesAt(v)} ET · ${v.nLines} lines checked.</p></div>`;
 }
 
 // Bet board: every bet, lean and check across the week's games in one list, best first, with the week's graded result.
@@ -182,7 +189,7 @@ function boardBlock(w) {
   ${open.length ? `<ul>${open.map(x => betRow(x, true)).join('')}</ul>` : `<p class="vnote">${vs.some(v => !started(v.game)) ? 'No open line clears the price.' : 'No open games with lines yet.'}${live ? ` ${live} game${live > 1 ? 's' : ''} already kicked off, graded once the box score is in.` : ''}</p>`}
   ${checks.length ? `<details class="more"><summary>Check news first (${checks.length})</summary><ul>${checks.map(x => betRow(x, true)).join('')}</ul></details>` : ''}
   ${graded.length ? `<p class="wkres">This week so far (bets + leans): ${w_}–${l_} · <span class="${pl >= 0 ? 'up' : 'down'}">${fmtU(pl)}</span></p>` : ''}
-  <p class="vnote"><b>Bet</b> = model's chance beats the break-even at Hard Rock's price by ${Math.round(BET_EV * 100)}%+ expected return and the projection agrees (1 unit). <b>Lean</b> = ${Math.round(LEAN_EV * 100)}%+ (½ unit). <b>Check</b> = gap so big it's often news the model missed; bet only after confirming the player's role. At most ${PER_GAME} bets/leans per game, since props in one game rise and fall together. "Need" is the break-even win rate at that price.${pending ? ` ${pending} more game${pending > 1 ? 's' : ''} get lines about 3 hours before kickoff.` : ''}</p></section>`;
+  <p class="vnote"><b>Bet</b> = model's chance beats the break-even at Hard Rock's price by ${Math.round(BET_EV * 100)}%+ expected return and the projection agrees (1 unit); yardage props also need the projection ${Math.round(YARD_GAP * 100)}%+ from the line, or they drop to Lean. <b>Lean</b> = ${Math.round(LEAN_EV * 100)}%+ (½ unit). <b>Check</b> = gap so big it's often news the model missed: for RBs and WRs, bet ½u once the role is confirmed. No rushing unders on the lead back of a team favored by 3+. Player projections use Vegas team totals. Picks are locked when posted and graded as posted. At most ${PER_GAME} bets/leans per game, since props in one game rise and fall together. "Need" is the break-even win rate at that price.${pending ? ` ${pending} more game${pending > 1 ? 's' : ''} get lines about 3 hours before kickoff.` : ''}</p></section>`;
 }
 
 // Best TD chances: the week's 10 players most likely to score a rushing or receiving TD in Sunday and Monday games.
@@ -225,7 +232,11 @@ function gameCard(g) {
   const mfav = p.margin == null ? '–' : p.margin >= 0 ? `${g.home} −${f1(p.margin)}` : `${g.away} −${f1(-p.margin)}`;
   const wx = g.indoor ? 'Indoors' : g.temp != null ? `${Math.round(g.temp)}°F · wind ${Math.round(g.wind ?? 0)} mph${g.precip > 0.02 ? ` · rain ${g.precip.toFixed(2)}"` : ''}` : 'Forecast pending';
   const wp = p.home_wp;
-  const lean = p.total != null && g.total_line != null && Math.abs(p.total - g.total_line) >= 3 ? `<span class="lean">Model leans ${p.total > g.total_line ? 'over' : 'under'}</span>` : '';
+  if (!g.done) loadSheet(g); // sets g.anchor (rule 5)
+  const a = !g.done && g.anchor ? g.anchor : null;
+  // The model's own game view stays in the lines row; the score row and every player use Vegas team totals.
+  const lean = a ? '<span class="lean">Players matched to Vegas</span>'
+    : p.total != null && g.total_line != null && Math.abs(p.total - g.total_line) >= 3 ? `<span class="lean">Model leans ${p.total > g.total_line ? 'over' : 'under'}</span>` : '';
   if (g.done) { // who actually took the snaps, from the box score
     let sheet = [];
     sheet = loadSheet(g);
@@ -238,11 +249,11 @@ function gameCard(g) {
   return `<details class="game" id="${slug(g)}">
   <summary>
     <div class="when"><span>${day}</span><span>${g.done ? `<b class="final">Final</b> · proj ${f1(p.away_pts)}–${f1(p.home_pts)}` : t}</span></div>
-    <div class="match"><span class="ab">${g.away}</span><span class="sc${g.done ? ' fin' : ''}">${g.done ? g.away_score : f1(p.away_pts)}</span><span class="at">@</span><span class="ab">${g.home}</span><span class="sc${g.done ? ' fin' : ''}">${g.done ? g.home_score : f1(p.home_pts)}</span></div>
+    <div class="match"><span class="ab">${g.away}</span><span class="sc${g.done ? ' fin' : ''}">${g.done ? g.away_score : f1(a ? a.away_pts : p.away_pts)}</span><span class="at">@</span><span class="ab">${g.home}</span><span class="sc${g.done ? ' fin' : ''}">${g.done ? g.home_score : f1(a ? a.home_pts : p.home_pts)}</span></div>
     <div class="wp" role="img" aria-label="${g.home} win probability ${pct(wp)}"><i style="width:${wp != null ? (1 - wp) * 100 : 50}%"></i></div>
     <div class="lines">
-      <div><em>Spread</em><b>${mfav}</b><span>Vegas ${fav ?? '–'}</span></div>
-      <div><em>Total</em><b>${f1(p.total)}</b><span>Vegas ${g.total_line ?? '–'}</span></div>
+      <div><em>Model spread</em><b>${mfav}</b><span>Vegas ${fav ?? '–'}</span></div>
+      <div><em>Model total</em><b>${f1(p.total)}</b><span>Vegas ${g.total_line ?? '–'}</span></div>
       <div><em>Win</em><b>${wp == null ? '–' : wp >= 0.5 ? `${g.home} ${pct(wp)}` : `${g.away} ${pct(1 - wp)}`}</b><span>ML ${g.home_ml != null ? `${g.home} ${sgn(g.home_ml)}` : '–'}</span></div>
     </div>
     <div class="ctx"><span>${esc(wx)}</span>${lean}<span class="chev" aria-hidden="true"></span></div>
