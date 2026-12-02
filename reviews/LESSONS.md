@@ -42,3 +42,15 @@ From the posted bets (small sample, 36 Bets/Leans and 30 Checks) and the season'
 6. Lead back of a team favored by 3+: +5% rushing, no rushing unders. TEs on underdogs: −5% receiving.
 
 Re-check every one of these after week 13 against the locked picks; drop any that loses ground.
+
+## 2026 week 13 board change (Dec 1, second change, interactive)
+
+Kept 3 picks per game (the user wants options and a read on every game), but changed how they are chosen. Back-test in `pipeline/experiments/blend-tiers.mjs`: 705 graded Hard Rock lines from 17 games, each game scored with a blend weight fit on the other games (w ≈ 0.53 model / 0.47 book).
+- Ranking by expected return (the old board) chose plus-money long shots: top 3 per game 24–27. Plus-money sides lost across all lines, 44–64 (−13.1u).
+- Ranking by the blended chance of hitting, minus prices only, top 3 per game: 36–15 (71%, +12.6u). Picks #1–2 in a game hit 76%, #3 59%.
+- Big model-vs-book gaps (old "Checks") were the best group in that set (74%), so they are picked like any other line, with a "confirm role/injury news" note instead of a separate list.
+- Week 12 under the final rules, one pick per player, each game scored without itself: 34–14, +12.0u. Same weeks the rules were built on, so expect less.
+
+**Adopted** (`pipeline/lib/rules.mjs` choosePicks; the blend weight is refit from finished games on every build through `learn.mjs`): chance = book + w (model − book); minus prices only; yardage gap ≥12%; no rushing unders on a 3+ favorite's lead back; one pick per player; 3 per game by chance; Bet = blended EV ≥4% (1u), Lean = positive below that (½u); Top play = chance ≥68%. The page's header has a "Where it wins and misses" panel with every posted pick split by prop type, side, position, price and tier.
+
+Re-test after week 13 on the locked picks: Top plays vs the rest, pick #3 vs #1–2, and whether big-gap picks keep winning once news is checked.

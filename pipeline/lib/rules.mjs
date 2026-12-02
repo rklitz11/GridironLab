@@ -86,7 +86,7 @@ export const checkNote = x => (x.pos === 'QB' && (x.stat === 'rushing_yards' || 
 
 // ---------------------------------------------------------------- rule 1: locked picks
 const LOCK_DIR = path.join(CACHE, 'picks');
-const KEEP = ['name', 'pos', 'team', 'stat', 'line', 'over', 'price', 'model', 'book', 'edge', 'proj', 'ev', 'breakeven', 'agrees', 'tier', 'units', 'ruled'];
+const KEEP = ['name', 'pos', 'team', 'stat', 'line', 'over', 'price', 'model', 'book', 'chance', 'w', 'edge', 'proj', 'ev', 'breakeven', 'agrees', 'tier', 'units', 'top', 'news', 'ruled'];
 export const lockFile = id => path.join(LOCK_DIR, `${id}.json`);
 export function readLock(id) { try { return JSON.parse(fs.readFileSync(lockFile(id), 'utf8')); } catch { return null; } }
 export function writeLock(g, fetched, nLines, bets) {
@@ -111,4 +111,59 @@ export function kickoffMs(g) {
   const et = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', timeZoneName: 'shortOffset' }).formatToParts(probe).find(p => p.type === 'timeZoneName').value;
   const off = +(et.match(/GMT([+-]\d+)/)?.[1] ?? -5);
   return Date.parse(`${g.gameday}T${g.gametime || '13:00'}:00Z`) - off * 3600e3;
+}
+
+// ---------------------------------------------------------------- Dec 1 (second change): 3 picks per game, calibrated
+// Back-test in pipeline/experiments/blend-tiers.mjs (705 graded Hard Rock lines, 17 games, each game scored with a
+// blend weight fit on the others): ranking each game's lines by expected return picked plus-money long shots and
+// went 47%; ranking by the chance of hitting, after blending the model's chance with Hard Rock's (learn.mjs), went
+// 36–15 (71%, +12.6u) for 3 per game. Plus-money sides lost across all lines (41%, −13u on 108). Big model-vs-book
+// gaps were the best group (74%), so they are no longer split off as Checks; they carry a "confirm news" note.
+export const PICKS_PER_GAME = 3;
+export const BET_MIN_EV = 0.04;     // blended expected return for a 1u Bet; below it (but above 0) a ½u Lean
+export const TOP_CHANCE = 0.68;     // blended chance for a "Top play" tag (about the best 10 a week in the back-test)
+export const NEWS_EDGE = 0.12;      // raw model-vs-book gap that gets the "confirm news first" note
+
+/**
+ * Choose a game's picks. `all` are valueLines rows (model's side), `learned` from fitLearned on graded lines of
+ * finished games, `byName` the game's sheet rows. Returns up to PICKS_PER_GAME picks, best chance first.
+ */
+export function choosePicks(all, learned, byName, normName, payout) {
+  const w = learned?.lines?.w ?? 0.5;
+  const cands = [];
+  for (const x of all) {
+    const chance = x.book + w * (x.model - x.book);
+    const win = payout(x.price), ev = chance * win - (1 - chance);
+    if (!(ev > 0) || x.price > 0) continue;                                    // positive blended value, minus prices only
+    const gap = Math.abs(x.proj - x.line) / Math.max(x.line, 1);
+    if (YARD_STATS.has(x.stat) && gap < YARD_GAP) continue;                     // rule 2: yardage needs a 12%+ gap
+    const row = byName.get(normName(x.name));
+    if (!x.over && row?.adj?.leadFavRb && (x.stat === 'carries' || x.stat === 'rushing_yards')) continue; // rule 6
+    const tier = ev >= BET_MIN_EV ? 'bet' : 'lean', units = tier === 'bet' ? 1 : 0.5;
+    const pl = x.hit == null ? (x.act != null ? 0 : null) : x.hit ? units * win : -units;
+    cands.push({ ...x, chance, w, ev, breakeven: 1 / (1 + win), tier, units, pl, top: chance >= TOP_CHANCE, news: x.edge > NEWS_EDGE });
+  }
+  // one pick per player: several on one player are one bet on his role (week 12: three Mac Jones unders)
+  cands.sort((a, b) => b.chance - a.chance);
+  const seen = new Set(), out = [];
+  for (const c of cands) { const k = normName(c.name); if (seen.has(k)) continue; seen.add(k); out.push(c); if (out.length === PICKS_PER_GAME) break; }
+  return out;
+}
+
+/** Season split of every graded posted pick, for the "where it wins and misses" panel. */
+export function splits(picks) {
+  const grp = {
+    'Prop type': x => ({ passing_yards: 'Pass yds', attempts: 'Pass att', completions: 'Completions', rushing_yards: 'Rush yds', carries: 'Carries', receiving_yards: 'Rec yds', receptions: 'Receptions' })[x.stat] || x.stat,
+    Side: x => (x.over ? 'Over' : 'Under'),
+    Position: x => x.pos,
+    Price: x => (x.price > 0 ? 'Plus money' : 'Minus money'),
+    Tier: x => ({ bet: 'Bet', lean: 'Lean', check: 'Check (if bet)' })[x.tier],
+  };
+  const out = {};
+  for (const [name, f] of Object.entries(grp)) {
+    const m = {};
+    for (const x of picks) { if (x.hit == null) continue; const k = f(x); const r = (m[k] ??= { w: 0, l: 0, pl: 0 }); r[x.hit ? 'w' : 'l']++; r.pl += x.pl || 0; }
+    out[name] = Object.entries(m).sort((a, b) => b[1].w + b[1].l - (a[1].w + a[1].l));
+  }
+  return out;
 }
