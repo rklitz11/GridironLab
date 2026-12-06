@@ -1,0 +1,29 @@
+{
+ "game_id": "2026_13_DET_ATL",
+ "locked_at": "2026-12-06T17:13:48.774Z",
+ "lines_fetched_at": "2026-12-06T17:13:44.470Z",
+ "lines_checked": 28,
+ "bets": [
+  {
+   "name": "Olamide Zaccheaus",
+   "pos": "WR",
+   "team": "ATL",
+   "stat": "receptions",
+   "line": 1.5,
+   "over": false,
+   "price": -125,
+   "model": 0.6687265917602996,
+   "book": 0.5203045685279188,
+   "chance": 0.5803497484754769,
+   "w": 0.40455707744629565,
+   "edge": 0.1484220232323808,
+   "proj": 1.0952816901408453,
+   "ev": 0.04462954725585849,
+   "breakeven": 0.5555555555555556,
+   "tier": "bet",
+   "units": 1,
+   "top": false,
+   "news": true
+  }
+ ]
+}

@@ -1,0 +1,382 @@
+{
+ "game_id": "2026_13_GB_NO",
+ "event_id": "1ccb61b811b7aae4270df22a67e6459f",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-06T17:13:44.569Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Jordan Love",
+   "line": 21.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Spencer Rattler",
+   "line": 21.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Jordan Love",
+   "line": 264.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Spencer Rattler",
+   "line": 203.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Devaughn Vele",
+   "line": 25.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Travis Etienne Jr.",
+   "line": 10.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tucker Kraft",
+   "line": 35.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jordyn Tyson",
+   "line": 39.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Matthew Golden",
+   "line": 72.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Christian Watson",
+   "line": 72.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chris Olave",
+   "line": 63.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Savion Williams",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Josh Jacobs",
+   "line": 16.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Noah Fant",
+   "line": 6.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Juwan Johnson",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tucker Kraft",
+   "line": 3.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chris Olave",
+   "line": 5.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jordyn Tyson",
+   "line": 4.5,
+   "over": 120,
+   "under": -160
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Christian Watson",
+   "line": 4.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Devaughn Vele",
+   "line": 3.5,
+   "over": 130,
+   "under": -170
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Matthew Golden",
+   "line": 5.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Travis Etienne Jr.",
+   "line": 1.5,
+   "over": -180,
+   "under": 135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Savion Williams",
+   "line": 2.5,
+   "over": 115,
+   "under": -150
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Josh Jacobs",
+   "line": 2.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Juwan Johnson",
+   "line": 2.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Noah Fant",
+   "line": 1.5,
+   "over": 140,
+   "under": -190
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Travis Etienne Jr.",
+   "line": 12.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Josh Jacobs",
+   "line": 15.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Spencer Rattler",
+   "line": 3.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jordan Love",
+   "line": 2.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Travis Etienne Jr.",
+   "line": 46.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Spencer Rattler",
+   "line": 16.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Josh Jacobs",
+   "line": 58.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Audric Estime",
+   "line": 18.5,
+   "over": -110,
+   "under": -120
+  }
+ ],
+ "td": [
+  {
+   "player": "Tucker Kraft",
+   "price": 200
+  },
+  {
+   "player": "Juwan Johnson",
+   "price": 475
+  },
+  {
+   "player": "Christian Watson",
+   "price": 110
+  },
+  {
+   "player": "Chris Olave",
+   "price": 200
+  },
+  {
+   "player": "Bryce Lance",
+   "price": 2250
+  },
+  {
+   "player": "Barion Brown",
+   "price": 1750
+  },
+  {
+   "player": "Audric Estime",
+   "price": 550
+  },
+  {
+   "player": "Jordyn Tyson",
+   "price": 325
+  },
+  {
+   "player": "Kaleb Johnson",
+   "price": 525
+  },
+  {
+   "player": "Devaughn Vele",
+   "price": 350
+  },
+  {
+   "player": "Josh Jacobs",
+   "price": -155
+  },
+  {
+   "player": "Matthew Golden",
+   "price": 110
+  },
+  {
+   "player": "Savion Williams",
+   "price": 425
+  },
+  {
+   "player": "Oscar Delp",
+   "price": 2250
+  },
+  {
+   "player": "Spencer Rattler",
+   "price": 650
+  },
+  {
+   "player": "Skyy Moore",
+   "price": 1750
+  },
+  {
+   "player": "Jordan Love",
+   "price": 600
+  },
+  {
+   "player": "Bo Melton",
+   "price": 800
+  },
+  {
+   "player": "Mark Redman",
+   "price": 1750
+  },
+  {
+   "player": "Jonnu Smith",
+   "price": 1750
+  },
+  {
+   "player": "Travis Etienne Jr.",
+   "price": 150
+  },
+  {
+   "player": "Chris Brooks",
+   "price": 650
+  },
+  {
+   "player": "Alvin Kamara",
+   "price": 500
+  },
+  {
+   "player": "Noah Fant",
+   "price": 600
+  },
+  {
+   "player": "CJ Donaldson",
+   "price": 800
+  }
+ ]
+}

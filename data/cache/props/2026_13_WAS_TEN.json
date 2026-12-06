@@ -1,0 +1,442 @@
+{
+ "game_id": "2026_13_WAS_TEN",
+ "event_id": "ae3429e95ee704c7fd001cade20072d0",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-06T17:13:45.108Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Cam Ward",
+   "line": 19.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Jayden Daniels",
+   "line": 17.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Jayden Daniels",
+   "line": 190.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Cam Ward",
+   "line": 179.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Gunnar Helm",
+   "line": 19.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Carnell Tate",
+   "line": 51.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jacory Croskey-Merritt",
+   "line": 6.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tony Pollard",
+   "line": 17.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Austin Ekeler",
+   "line": 11.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Stefon Diggs",
+   "line": 47.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Treylon Burks",
+   "line": 24.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Dyami Brown",
+   "line": 13.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Daniel Bellinger",
+   "line": 7.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Calvin Ridley",
+   "line": 13.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Xavier Restrepo",
+   "line": 12.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Elic Ayomanor",
+   "line": 25.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Van Jefferson",
+   "line": 6.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Rachaad White",
+   "line": 4.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jacory Croskey-Merritt",
+   "line": 1.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Gunnar Helm",
+   "line": 2.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tony Pollard",
+   "line": 2.5,
+   "over": -175,
+   "under": 130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Carnell Tate",
+   "line": 4.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Stefon Diggs",
+   "line": 4.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Austin Ekeler",
+   "line": 1.5,
+   "over": -175,
+   "under": 135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Treylon Burks",
+   "line": 2.5,
+   "over": 140,
+   "under": -190
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Dyami Brown",
+   "line": 1.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Daniel Bellinger",
+   "line": 1.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Elic Ayomanor",
+   "line": 2.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Calvin Ridley",
+   "line": 1.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Xavier Restrepo",
+   "line": 1.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Van Jefferson",
+   "line": 0.5,
+   "over": -195,
+   "under": 145
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Tony Pollard",
+   "line": 20.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jacory Croskey-Merritt",
+   "line": 14.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jayden Daniels",
+   "line": 6.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Cam Ward",
+   "line": 3.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Tony Pollard",
+   "line": 81.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Cam Ward",
+   "line": 15.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jacory Croskey-Merritt",
+   "line": 55.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jayden Daniels",
+   "line": 33.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Austin Ekeler",
+   "line": 23.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Rachaad White",
+   "line": 9.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Nicholas Singleton",
+   "line": 5.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Daniel Bellinger",
+   "price": 750
+  },
+  {
+   "player": "Jayden Daniels",
+   "price": 250
+  },
+  {
+   "player": "Calvin Ridley",
+   "price": 575
+  },
+  {
+   "player": "Kylen Granson",
+   "price": 4000
+  },
+  {
+   "player": "Carnell Tate",
+   "price": 260
+  },
+  {
+   "player": "Cam Ward",
+   "price": 500
+  },
+  {
+   "player": "Stefon Diggs",
+   "price": 180
+  },
+  {
+   "player": "David Martin-Robinson",
+   "price": 4000
+  },
+  {
+   "player": "John Bates",
+   "price": 1400
+  },
+  {
+   "player": "Treylon Burks",
+   "price": 375
+  },
+  {
+   "player": "Tony Pollard",
+   "price": -110
+  },
+  {
+   "player": "Gunnar Helm",
+   "price": 425
+  },
+  {
+   "player": "Jacory Croskey-Merritt",
+   "price": -125
+  },
+  {
+   "player": "Colson Yankoff",
+   "price": 3000
+  },
+  {
+   "player": "Austin Ekeler",
+   "price": 375
+  },
+  {
+   "player": "Xavier Restrepo",
+   "price": 800
+  },
+  {
+   "player": "Julius Chestnut",
+   "price": 2250
+  },
+  {
+   "player": "Nicholas Singleton",
+   "price": 1000
+  },
+  {
+   "player": "Van Jefferson",
+   "price": 900
+  },
+  {
+   "player": "Rachaad White",
+   "price": 525
+  },
+  {
+   "player": "Elic Ayomanor",
+   "price": 350
+  },
+  {
+   "player": "Ben Sinnott",
+   "price": 1100
+  },
+  {
+   "player": "Dyami Brown",
+   "price": 575
+  },
+  {
+   "player": "K.J. Osborn",
+   "price": 2250
+  }
+ ]
+}

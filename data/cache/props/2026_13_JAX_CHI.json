@@ -1,0 +1,454 @@
+{
+ "game_id": "2026_13_JAX_CHI",
+ "event_id": "0236f9aa68d65ea03bd1ca025b749c20",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-06T17:13:44.717Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Caleb Williams",
+   "line": 18.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Trevor Lawrence",
+   "line": 18.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Caleb Williams",
+   "line": 217.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Trevor Lawrence",
+   "line": 218.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Stephen Carlson",
+   "line": 7.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Sam Roush",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "D'Andre Swift",
+   "line": 15.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kalif Raymond",
+   "line": 23.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Rome Odunze",
+   "line": 48.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Luther Burden III",
+   "line": 57.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Brian Thomas Jr",
+   "line": 17.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Josh Cameron",
+   "line": 41.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jakobi Meyers",
+   "line": 54.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kyle Monangai",
+   "line": 3.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Nate Boerkircher",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ameer Abdullah",
+   "line": 6.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chris Rodriguez Jr.",
+   "line": 2.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Travis Hunter",
+   "line": 17.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Rome Odunze",
+   "line": 3.5,
+   "over": 110,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kalif Raymond",
+   "line": 2.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "D'Andre Swift",
+   "line": 2.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Stephen Carlson",
+   "line": 1.5,
+   "over": 145,
+   "under": -200
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Luther Burden III",
+   "line": 4.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Sam Roush",
+   "line": 2.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jakobi Meyers",
+   "line": 4.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Josh Cameron",
+   "line": 3.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Brian Thomas Jr",
+   "line": 1.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Nate Boerkircher",
+   "line": 1.5,
+   "over": -175,
+   "under": 130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kyle Monangai",
+   "line": 0.5,
+   "over": -200,
+   "under": 150
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ameer Abdullah",
+   "line": 1.5,
+   "over": 115,
+   "under": -150
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chris Rodriguez Jr.",
+   "line": 0.5,
+   "over": -170,
+   "under": 125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Travis Hunter",
+   "line": 1.5,
+   "over": -145,
+   "under": 115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Kyle Monangai",
+   "line": 8.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "D'Andre Swift",
+   "line": 12.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Caleb Williams",
+   "line": 4.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Trevor Lawrence",
+   "line": 3.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Chris Rodriguez Jr.",
+   "line": 13.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "D'Andre Swift",
+   "line": 46.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Kyle Monangai",
+   "line": 30.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Trevor Lawrence",
+   "line": 12.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Caleb Williams",
+   "line": 19.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Ameer Abdullah",
+   "line": 28.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Chris Rodriguez Jr.",
+   "line": 46.5,
+   "over": -120,
+   "under": -110
+  }
+ ],
+ "td": [
+  {
+   "player": "Trevor Lawrence",
+   "price": 425
+  },
+  {
+   "player": "Jakobi Meyers",
+   "price": 250
+  },
+  {
+   "player": "Caleb Williams",
+   "price": 400
+  },
+  {
+   "player": "Luther Burden III",
+   "price": 240
+  },
+  {
+   "player": "Stephen Carlson",
+   "price": 650
+  },
+  {
+   "player": "Rome Odunze",
+   "price": 230
+  },
+  {
+   "player": "Quintin Morris",
+   "price": 1400
+  },
+  {
+   "player": "Ameer Abdullah",
+   "price": 500
+  },
+  {
+   "player": "Tanner Koziol",
+   "price": 1750
+  },
+  {
+   "player": "Brian Thomas Jr",
+   "price": 425
+  },
+  {
+   "player": "Nate Boerkircher",
+   "price": 400
+  },
+  {
+   "player": "Josh Cameron",
+   "price": 300
+  },
+  {
+   "player": "CJ Williams",
+   "price": 1750
+  },
+  {
+   "player": "Zavion Thomas",
+   "price": 1400
+  },
+  {
+   "player": "Sam Roush",
+   "price": 375
+  },
+  {
+   "player": "D'Andre Swift",
+   "price": -110
+  },
+  {
+   "player": "Kyle Monangai",
+   "price": 185
+  },
+  {
+   "player": "Jahdae Walker",
+   "price": 4000
+  },
+  {
+   "player": "Roschon Johnson",
+   "price": 2250
+  },
+  {
+   "player": "Chris Rodriguez Jr.",
+   "price": 120
+  },
+  {
+   "player": "Kalif Raymond",
+   "price": 500
+  },
+  {
+   "player": "Salvon Ahmed",
+   "price": 1100
+  },
+  {
+   "player": "LeQuint Allen Jr.",
+   "price": 1750
+  },
+  {
+   "player": "Qadir Ismail",
+   "price": 4000
+  },
+  {
+   "player": "Travis Hunter",
+   "price": 600
+  }
+ ]
+}

@@ -1,0 +1,410 @@
+{
+ "game_id": "2026_13_SF_NYG",
+ "event_id": "a5495c3360b3bb13da76ba23a675c9ef",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-06T17:13:45.019Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "J.J. McCarthy",
+   "line": 17.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Brock Purdy",
+   "line": 20.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "J.J. McCarthy",
+   "line": 221.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Brock Purdy",
+   "line": 254.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Darnell Mooney",
+   "line": 19.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Isaiah Likely",
+   "line": 49.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Malachi Fields",
+   "line": 42.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Malik Nabers",
+   "line": 58.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "George Kittle",
+   "line": 51.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Christian McCaffrey",
+   "line": 33.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Mike Evans",
+   "line": 60.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Keenan Allen",
+   "line": 31.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Devin Singletary",
+   "line": 14.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jordan Watkins",
+   "line": 21.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kyle Juszczyk",
+   "line": 2.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Thomas Fidone",
+   "line": 4.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Darnell Mooney",
+   "line": 1.5,
+   "over": -140,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Isaiah Likely",
+   "line": 4.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Malachi Fields",
+   "line": 3.5,
+   "over": 130,
+   "under": -170
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Malik Nabers",
+   "line": 5.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "George Kittle",
+   "line": 4.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Mike Evans",
+   "line": 4.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Christian McCaffrey",
+   "line": 4.5,
+   "over": 115,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Keenan Allen",
+   "line": 3.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Devin Singletary",
+   "line": 2.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jordan Watkins",
+   "line": 1.5,
+   "over": 110,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kyle Juszczyk",
+   "line": 0.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Thomas Fidone",
+   "line": 0.5,
+   "over": -190,
+   "under": 140
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Christian McCaffrey",
+   "line": 14.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Kaelon Black",
+   "line": 7.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Devin Singletary",
+   "line": 13.5,
+   "over": -130,
+   "under": 105
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "J.J. McCarthy",
+   "line": 14.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Christian McCaffrey",
+   "line": 62.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Kaelon Black",
+   "line": 33.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Brock Purdy",
+   "line": 13.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Devin Singletary",
+   "line": 42.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Greg Desrosiers Jr.",
+   "line": 8.5,
+   "over": -120,
+   "under": -110
+  }
+ ],
+ "td": [
+  {
+   "player": "George Kittle",
+   "price": 130
+  },
+  {
+   "player": "Darnell Mooney",
+   "price": 650
+  },
+  {
+   "player": "Christian McCaffrey",
+   "price": -240
+  },
+  {
+   "player": "Malik Nabers",
+   "price": 220
+  },
+  {
+   "player": "Isaiah Likely",
+   "price": 260
+  },
+  {
+   "player": "Mike Evans",
+   "price": 140
+  },
+  {
+   "player": "Malachi Fields",
+   "price": 325
+  },
+  {
+   "player": "J.J. McCarthy",
+   "price": 550
+  },
+  {
+   "player": "Keenan Allen",
+   "price": 260
+  },
+  {
+   "player": "Jalin Hyatt",
+   "price": 1600
+  },
+  {
+   "player": "Jacob Cowing",
+   "price": 1100
+  },
+  {
+   "player": "Kyle Juszczyk",
+   "price": 750
+  },
+  {
+   "player": "James Jordan",
+   "price": 3000
+  },
+  {
+   "player": "Kaelon Black",
+   "price": 400
+  },
+  {
+   "player": "Patrick Ricard",
+   "price": 3000
+  },
+  {
+   "player": "Demarcus Robinson",
+   "price": 700
+  },
+  {
+   "player": "Luke Farrell",
+   "price": 1300
+  },
+  {
+   "player": "Thomas Fidone",
+   "price": 1000
+  },
+  {
+   "player": "Brayden Willis",
+   "price": 3000
+  },
+  {
+   "player": "Xavier Gipson",
+   "price": 1750
+  },
+  {
+   "player": "Chris Manhertz",
+   "price": 2500
+  },
+  {
+   "player": "Devin Singletary",
+   "price": 115
+  },
+  {
+   "player": "Brock Purdy",
+   "price": 475
+  },
+  {
+   "player": "Jordan Watkins",
+   "price": 425
+  },
+  {
+   "player": "Greg Desrosiers Jr.",
+   "price": 850
+  },
+  {
+   "player": "Phil Mafah",
+   "price": 2250
+  }
+ ]
+}

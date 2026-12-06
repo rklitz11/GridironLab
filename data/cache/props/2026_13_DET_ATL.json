@@ -1,0 +1,374 @@
+{
+ "game_id": "2026_13_DET_ATL",
+ "event_id": "c94419ba8fb818fc36a5b21b526aab75",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-06T17:13:44.470Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Michael Penix Jr.",
+   "line": 20.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Jared Goff",
+   "line": 21.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Jared Goff",
+   "line": 260.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Michael Penix Jr.",
+   "line": 223.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Drake London",
+   "line": 82.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jameson Williams",
+   "line": 56.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Sam LaPorta",
+   "line": 43.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jahmyr Gibbs",
+   "line": 32.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Bijan Robinson",
+   "line": 33.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Amon-Ra St. Brown",
+   "line": 77.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kyle Pitts",
+   "line": 37.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Isaac TeSlaa",
+   "line": 13.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Sione Vaki",
+   "line": 2.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Olamide Zaccheaus",
+   "line": 13.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Zachariah Branch",
+   "line": 14.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Drake London",
+   "line": 5.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Sam LaPorta",
+   "line": 3.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jameson Williams",
+   "line": 3.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kyle Pitts",
+   "line": 3.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Bijan Robinson",
+   "line": 3.5,
+   "over": -155,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Amon-Ra St. Brown",
+   "line": 6.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jahmyr Gibbs",
+   "line": 4.5,
+   "over": 120,
+   "under": -160
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Isaac TeSlaa",
+   "line": 1.5,
+   "over": 130,
+   "under": -170
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Sione Vaki",
+   "line": 0.5,
+   "over": -190,
+   "under": 140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Olamide Zaccheaus",
+   "line": 1.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Zachariah Branch",
+   "line": 1.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Bijan Robinson",
+   "line": 19.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jahmyr Gibbs",
+   "line": 20.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jahmyr Gibbs",
+   "line": 105.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Michael Penix Jr.",
+   "line": 10.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Bijan Robinson",
+   "line": 88.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jared Goff",
+   "line": 1.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Sione Vaki",
+   "line": 14.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Drake London",
+   "price": 140
+  },
+  {
+   "player": "Jared Goff",
+   "price": 1100
+  },
+  {
+   "player": "Sione Vaki",
+   "price": 500
+  },
+  {
+   "player": "Olamide Zaccheaus",
+   "price": 700
+  },
+  {
+   "player": "Beaux Collins",
+   "price": 2250
+  },
+  {
+   "player": "Jameson Williams",
+   "price": 125
+  },
+  {
+   "player": "Khalil Herbert",
+   "price": 1400
+  },
+  {
+   "player": "Bijan Robinson",
+   "price": -275
+  },
+  {
+   "player": "Nick Muse",
+   "price": 4000
+  },
+  {
+   "player": "Michael Penix Jr.",
+   "price": 700
+  },
+  {
+   "player": "Kyle Pitts",
+   "price": 225
+  },
+  {
+   "player": "Sam LaPorta",
+   "price": 175
+  },
+  {
+   "player": "Amon-Ra St. Brown",
+   "price": -150
+  },
+  {
+   "player": "Isaac TeSlaa",
+   "price": 375
+  },
+  {
+   "player": "Brock Wright",
+   "price": 700
+  },
+  {
+   "player": "Jahmyr Gibbs",
+   "price": -450
+  },
+  {
+   "player": "Tyler Conklin",
+   "price": 1100
+  },
+  {
+   "player": "Tay Martin",
+   "price": 2250
+  },
+  {
+   "player": "Charlie Woerner",
+   "price": 600
+  },
+  {
+   "player": "Austin Hooper",
+   "price": 1100
+  },
+  {
+   "player": "Zachariah Branch",
+   "price": 650
+  },
+  {
+   "player": "DeAndre Carter",
+   "price": 1750
+  },
+  {
+   "player": "Chris Blair",
+   "price": 700
+  },
+  {
+   "player": "Jacob Saylors",
+   "price": 2250
+  },
+  {
+   "player": "Jam Miller",
+   "price": 900
+  }
+ ]
+}
