@@ -1,0 +1,414 @@
+{
+ "game_id": "2026_13_BUF_NE",
+ "event_id": "4116dbff75ab7957b69c2152f204b74d",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-06T20:18:43.664Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Josh Allen",
+   "line": 19.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Tommy DeVito",
+   "line": 16.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Tommy DeVito",
+   "line": 174.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Josh Allen",
+   "line": 229.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "James Cook",
+   "line": 6.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "DJ Moore",
+   "line": 55.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Dalton Kincaid",
+   "line": 37.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Eli Raridon",
+   "line": 19.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Rhamondre Stevenson",
+   "line": 21.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ty Johnson",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Dawson Knox",
+   "line": 8.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Khalil Shakir",
+   "line": 39.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Hunter Henry",
+   "line": 28.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "DeMario Douglas",
+   "line": 26.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Romeo Doubs",
+   "line": 19.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Mack Hollins",
+   "line": 26.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ty Johnson",
+   "line": 2.5,
+   "over": 120,
+   "under": -160
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Khalil Shakir",
+   "line": 3.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Hunter Henry",
+   "line": 2.5,
+   "over": -145,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Dawson Knox",
+   "line": 1.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "DJ Moore",
+   "line": 3.5,
+   "over": -155,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Dalton Kincaid",
+   "line": 2.5,
+   "over": -170,
+   "under": 130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Rhamondre Stevenson",
+   "line": 3.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "James Cook",
+   "line": 1.5,
+   "over": 140,
+   "under": -190
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Eli Raridon",
+   "line": 2.5,
+   "over": 140,
+   "under": -190
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "DeMario Douglas",
+   "line": 2.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Romeo Doubs",
+   "line": 1.5,
+   "over": -150,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Mack Hollins",
+   "line": 2.5,
+   "over": -130,
+   "under": 105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Corey Kiner",
+   "line": 4.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Rhamondre Stevenson",
+   "line": 13.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "James Cook",
+   "line": 19.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Josh Allen",
+   "line": 5.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Josh Allen",
+   "line": 26.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Corey Kiner",
+   "line": 14.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "James Cook",
+   "line": 90.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Tommy DeVito",
+   "line": 19.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Rhamondre Stevenson",
+   "line": 53.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Ray Davis",
+   "line": 6.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Lan Larison",
+   "price": 2250
+  },
+  {
+   "player": "Tommy DeVito",
+   "price": 575
+  },
+  {
+   "player": "Ty Johnson",
+   "price": 475
+  },
+  {
+   "player": "Cameron Latu",
+   "price": 4000
+  },
+  {
+   "player": "Jackson Hawes",
+   "price": 1400
+  },
+  {
+   "player": "Keleki Latu",
+   "price": 4000
+  },
+  {
+   "player": "Efton Chism III",
+   "price": 1750
+  },
+  {
+   "player": "Dalton Kincaid",
+   "price": 275
+  },
+  {
+   "player": "Eli Raridon",
+   "price": 550
+  },
+  {
+   "player": "Corey Kiner",
+   "price": 475
+  },
+  {
+   "player": "James Cook",
+   "price": -180
+  },
+  {
+   "player": "Kyle Williams",
+   "price": 1400
+  },
+  {
+   "player": "DeMario Douglas",
+   "price": 575
+  },
+  {
+   "player": "DJ Moore",
+   "price": 210
+  },
+  {
+   "player": "Hunter Henry",
+   "price": 400
+  },
+  {
+   "player": "Mack Hollins",
+   "price": 475
+  },
+  {
+   "player": "Ray Davis",
+   "price": 900
+  },
+  {
+   "player": "Romeo Doubs",
+   "price": 575
+  },
+  {
+   "player": "Josh Allen",
+   "price": -155
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "price": -110
+  },
+  {
+   "player": "Khalil Shakir",
+   "price": 275
+  },
+  {
+   "player": "Dawson Knox",
+   "price": 550
+  },
+  {
+   "player": "Tyrell Shavers",
+   "price": 1100
+  },
+  {
+   "player": "Greg Dortch",
+   "price": 2250
+  },
+  {
+   "player": "Skyler Bell",
+   "price": 1100
+  }
+ ]
+}

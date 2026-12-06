@@ -1,0 +1,418 @@
+{
+ "game_id": "2026_13_PHI_ARI",
+ "event_id": "f4897f48a5351881280f7598bd826408",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-06T20:18:43.498Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Joe Milton",
+   "line": 17.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Kedon Slovis",
+   "line": 17.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Joe Milton",
+   "line": 209.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Kedon Slovis",
+   "line": 178.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Darius Cooper",
+   "line": 24.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "DeVonta Smith",
+   "line": 72.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Makai Lemon",
+   "line": 37.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Saquon Barkley",
+   "line": 4.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Elijah Higgins",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tyler Allgeier",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Harrison Wallace III",
+   "line": 24.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Trey McBride",
+   "line": 55.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Simi Fehoko",
+   "line": 29.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Eli Stowers",
+   "line": 8.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Will Shipley",
+   "line": 5.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Elijah Moore",
+   "line": 6.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Zach Ertz",
+   "line": 10.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Makai Lemon",
+   "line": 3.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "DeVonta Smith",
+   "line": 5.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Darius Cooper",
+   "line": 2.5,
+   "over": 140,
+   "under": -190
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tyler Allgeier",
+   "line": 1.5,
+   "over": -135,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Saquon Barkley",
+   "line": 0.5,
+   "over": -220,
+   "under": 155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Elijah Higgins",
+   "line": 1.5,
+   "over": 140,
+   "under": -185
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Trey McBride",
+   "line": 6.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Harrison Wallace III",
+   "line": 2.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Simi Fehoko",
+   "line": 2.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Eli Stowers",
+   "line": 1.5,
+   "over": 150,
+   "under": -210
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Will Shipley",
+   "line": 1.5,
+   "over": 150,
+   "under": -200
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Elijah Moore",
+   "line": 0.5,
+   "over": -195,
+   "under": 145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Zach Ertz",
+   "line": 1.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Saquon Barkley",
+   "line": 14.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Joe Milton",
+   "line": 6.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Tyler Allgeier",
+   "line": 17.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Joe Milton",
+   "line": 26.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Kedon Slovis",
+   "line": 5.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Saquon Barkley",
+   "line": 52.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Tyler Allgeier",
+   "line": 61.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Will Shipley",
+   "line": 20.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Evan Hull",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "DeVonta Smith",
+   "price": 175
+  },
+  {
+   "player": "Darius Cooper",
+   "price": 375
+  },
+  {
+   "player": "Trey McBride",
+   "price": 220
+  },
+  {
+   "player": "Joe Milton",
+   "price": 240
+  },
+  {
+   "player": "Makai Lemon",
+   "price": 325
+  },
+  {
+   "player": "Simi Fehoko",
+   "price": 475
+  },
+  {
+   "player": "Reggie Virgil",
+   "price": 1750
+  },
+  {
+   "player": "Saquon Barkley",
+   "price": 115
+  },
+  {
+   "player": "Harrison Wallace III",
+   "price": 600
+  },
+  {
+   "player": "Elijah Higgins",
+   "price": 900
+  },
+  {
+   "player": "Elijah Moore",
+   "price": 1400
+  },
+  {
+   "player": "Evan Hull",
+   "price": 1000
+  },
+  {
+   "player": "Hunter Long",
+   "price": 1750
+  },
+  {
+   "player": "Britain Covey",
+   "price": 2250
+  },
+  {
+   "player": "Teagan Quitoriano",
+   "price": 5000
+  },
+  {
+   "player": "Johnny Mundt",
+   "price": 7500
+  },
+  {
+   "player": "Eli Stowers",
+   "price": 800
+  },
+  {
+   "player": "Tyler Allgeier",
+   "price": -105
+  },
+  {
+   "player": "Zach Ertz",
+   "price": 500
+  },
+  {
+   "player": "Will Shipley",
+   "price": 475
+  },
+  {
+   "player": "Kedon Slovis",
+   "price": 900
+  },
+  {
+   "player": "Grant Calcaterra",
+   "price": 4000
+  },
+  {
+   "player": "Jerome Ford",
+   "price": 2500
+  },
+  {
+   "player": "Phillip Dorsett II",
+   "price": 4000
+  }
+ ]
+}

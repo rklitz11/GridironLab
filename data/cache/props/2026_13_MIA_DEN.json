@@ -1,0 +1,386 @@
+{
+ "game_id": "2026_13_MIA_DEN",
+ "event_id": "9a55467e1cd6310ae2af20d8154612e1",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-06T20:18:43.349Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Bo Nix",
+   "line": 19.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Kyle McCord",
+   "line": 14.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Bo Nix",
+   "line": 202.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Kyle McCord",
+   "line": 140.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Evan Engram",
+   "line": 17.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jaylen Waddle",
+   "line": 40.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Pat Bryant",
+   "line": 25.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Courtland Sutton",
+   "line": 24.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chris Bell",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ollie Gordon II",
+   "line": 14.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Caleb Douglas",
+   "line": 38.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jonah Coleman",
+   "line": 16.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Greg Dulcich",
+   "line": 24.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kevin Coleman Jr.",
+   "line": 11.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "RJ Harvey",
+   "line": 17.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ollie Gordon II",
+   "line": 2.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Courtland Sutton",
+   "line": 2.5,
+   "over": 105,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jonah Coleman",
+   "line": 2.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Caleb Douglas",
+   "line": 3.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Evan Engram",
+   "line": 2.5,
+   "over": 135,
+   "under": -185
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chris Bell",
+   "line": 2.5,
+   "over": 140,
+   "under": -190
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Pat Bryant",
+   "line": 2.5,
+   "over": 115,
+   "under": -150
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jaylen Waddle",
+   "line": 3.5,
+   "over": 115,
+   "under": -150
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Greg Dulcich",
+   "line": 2.5,
+   "over": -175,
+   "under": 130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kevin Coleman Jr.",
+   "line": 1.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "RJ Harvey",
+   "line": 2.5,
+   "over": -130,
+   "under": 105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jonah Coleman",
+   "line": 19.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Ollie Gordon II",
+   "line": 15.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Bo Nix",
+   "line": 3.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "RJ Harvey",
+   "line": 4.5,
+   "over": -140,
+   "under": 105
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jonah Coleman",
+   "line": 77.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Ollie Gordon II",
+   "line": 52.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Bo Nix",
+   "line": 8.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "RJ Harvey",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Jonah Coleman",
+   "price": -230
+  },
+  {
+   "player": "Greg Dulcich",
+   "price": 700
+  },
+  {
+   "player": "Kevin Coleman Jr.",
+   "price": 1200
+  },
+  {
+   "player": "Marvin Mims Jr.",
+   "price": 800
+  },
+  {
+   "player": "Jaylen Waddle",
+   "price": 250
+  },
+  {
+   "player": "Nate Adkins",
+   "price": 650
+  },
+  {
+   "player": "Ollie Gordon II",
+   "price": 210
+  },
+  {
+   "player": "Kyle McCord",
+   "price": 1750
+  },
+  {
+   "player": "Pat Bryant",
+   "price": 375
+  },
+  {
+   "player": "Will Kacmarek",
+   "price": 4000
+  },
+  {
+   "player": "Caleb Douglas",
+   "price": 450
+  },
+  {
+   "player": "Tyler Badie",
+   "price": 900
+  },
+  {
+   "player": "Troy Franklin",
+   "price": 1400
+  },
+  {
+   "player": "Chris Bell",
+   "price": 850
+  },
+  {
+   "player": "Kaytron Allen",
+   "price": 5000
+  },
+  {
+   "player": "Evan Engram",
+   "price": 450
+  },
+  {
+   "player": "Adam Trautman",
+   "price": 600
+  },
+  {
+   "player": "Adam Prentice",
+   "price": 2000
+  },
+  {
+   "player": "Jalen Tolbert",
+   "price": 3000
+  },
+  {
+   "player": "Jaylen Wright",
+   "price": 1500
+  },
+  {
+   "player": "Bo Nix",
+   "price": 375
+  },
+  {
+   "player": "DJ Herman",
+   "price": 4000
+  },
+  {
+   "player": "Courtland Sutton",
+   "price": 300
+  },
+  {
+   "player": "Seydou Traore",
+   "price": 7500
+  },
+  {
+   "player": "RJ Harvey",
+   "price": 325
+  },
+  {
+   "player": "Jalen Reagor",
+   "price": 4000
+  }
+ ]
+}
