@@ -1,0 +1,466 @@
+{
+ "game_id": "2026_13_HOU_PIT",
+ "event_id": "26bf8e165d2d273ed0772a355f07ab16",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-07T00:25:37.778Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "C.J. Stroud",
+   "line": 19.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Mason Rudolph",
+   "line": 15.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "C.J. Stroud",
+   "line": 218.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Mason Rudolph",
+   "line": 160.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Dalton Schultz",
+   "line": 24.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Marvin Harrison Jr.",
+   "line": 22.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Nico Collins",
+   "line": 57.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "DK Metcalf",
+   "line": 31.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Xavier Hutchinson",
+   "line": 23.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tank Dell",
+   "line": 30.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Rico Dowdle",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Pat Freiermuth",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Woody Marks",
+   "line": 10.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Germie Bernard",
+   "line": 23.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Michael Pittman Jr.",
+   "line": 15.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jaylen Warren",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "David Montgomery",
+   "line": 9.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Darnell Washington",
+   "line": 13.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Roman Wilson",
+   "line": 3.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Dalton Schultz",
+   "line": 2.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tank Dell",
+   "line": 2.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Michael Pittman Jr.",
+   "line": 1.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Woody Marks",
+   "line": 1.5,
+   "over": -180,
+   "under": 135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Rico Dowdle",
+   "line": 1.5,
+   "over": -140,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "David Montgomery",
+   "line": 1.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Xavier Hutchinson",
+   "line": 2.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Germie Bernard",
+   "line": 2.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Pat Freiermuth",
+   "line": 1.5,
+   "over": -165,
+   "under": 125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Nico Collins",
+   "line": 4.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jaylen Warren",
+   "line": 2.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "DK Metcalf",
+   "line": 2.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Marvin Harrison Jr.",
+   "line": 1.5,
+   "over": -170,
+   "under": 130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Darnell Washington",
+   "line": 1.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Roman Wilson",
+   "line": 0.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Woody Marks",
+   "line": 8.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Rico Dowdle",
+   "line": 9.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jaylen Warren",
+   "line": 16.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "David Montgomery",
+   "line": 13.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "C.J. Stroud",
+   "line": 3.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "David Montgomery",
+   "line": 40.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Rico Dowdle",
+   "line": 36.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "C.J. Stroud",
+   "line": 12.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Mason Rudolph",
+   "line": 6.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Woody Marks",
+   "line": 25.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jaylen Warren",
+   "line": 62.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Xavier Hutchinson",
+   "price": 450
+  },
+  {
+   "player": "Darnell Washington",
+   "price": 525
+  },
+  {
+   "player": "Lew Nichols",
+   "price": 7500
+  },
+  {
+   "player": "Marlin Klein",
+   "price": 2250
+  },
+  {
+   "player": "Pat Freiermuth",
+   "price": 475
+  },
+  {
+   "player": "Robert Tonyan",
+   "price": 4000
+  },
+  {
+   "player": "David Montgomery",
+   "price": 170
+  },
+  {
+   "player": "Jaylen Warren",
+   "price": 135
+  },
+  {
+   "player": "Roman Wilson",
+   "price": 1100
+  },
+  {
+   "player": "C.J. Stroud",
+   "price": 700
+  },
+  {
+   "player": "Travis Homer",
+   "price": 5000
+  },
+  {
+   "player": "Foster Moreau",
+   "price": 1100
+  },
+  {
+   "player": "DK Metcalf",
+   "price": 375
+  },
+  {
+   "player": "Woody Marks",
+   "price": 325
+  },
+  {
+   "player": "Mason Rudolph",
+   "price": 1200
+  },
+  {
+   "player": "Dalton Schultz",
+   "price": 550
+  },
+  {
+   "player": "Tank Dell",
+   "price": 475
+  },
+  {
+   "player": "Michael Pittman Jr.",
+   "price": 600
+  },
+  {
+   "player": "Nico Collins",
+   "price": 200
+  },
+  {
+   "player": "Germie Bernard",
+   "price": 500
+  },
+  {
+   "player": "Rico Dowdle",
+   "price": 260
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "price": 550
+  },
+  {
+   "player": "Brevin Jordan",
+   "price": 4000
+  },
+  {
+   "player": "Emari Demercado",
+   "price": 2250
+  }
+ ]
+}
