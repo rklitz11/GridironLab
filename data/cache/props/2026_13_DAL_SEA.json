@@ -1,0 +1,394 @@
+{
+ "game_id": "2026_13_DAL_SEA",
+ "event_id": "0db4646c964ecdff19957373fe707546",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-08T00:25:40.706Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Dak Prescott",
+   "line": 23.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Sam Darnold",
+   "line": 20.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Dak Prescott",
+   "line": 256.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Sam Darnold",
+   "line": 249.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ryan Flournoy",
+   "line": 25.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Rashid Shaheed",
+   "line": 17.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "CeeDee Lamb",
+   "line": 85.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Cooper Kupp",
+   "line": 26.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "AJ Barner",
+   "line": 24.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jaxon Smith-Njigba",
+   "line": 115.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Zach Charbonnet",
+   "line": 13.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Javonte Williams",
+   "line": 11.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "George Pickens",
+   "line": 65.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tory Horton",
+   "line": 7.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Brevyn Spann-Ford",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "CeeDee Lamb",
+   "line": 7.5,
+   "over": 105,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ryan Flournoy",
+   "line": 2.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Javonte Williams",
+   "line": 2.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "AJ Barner",
+   "line": 3.5,
+   "over": 130,
+   "under": -170
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Cooper Kupp",
+   "line": 2.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Rashid Shaheed",
+   "line": 1.5,
+   "over": -140,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "George Pickens",
+   "line": 5.5,
+   "over": 115,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jaxon Smith-Njigba",
+   "line": 7.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Zach Charbonnet",
+   "line": 1.5,
+   "over": -190,
+   "under": 140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tory Horton",
+   "line": 0.5,
+   "over": -195,
+   "under": 145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Brevyn Spann-Ford",
+   "line": 2.5,
+   "over": 140,
+   "under": -185
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Zach Charbonnet",
+   "line": 18.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Javonte Williams",
+   "line": 16.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Emanuel Wilson",
+   "line": 5.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Zach Charbonnet",
+   "line": 77.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Javonte Williams",
+   "line": 58.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Dak Prescott",
+   "line": 9.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Sam Darnold",
+   "line": 7.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Emanuel Wilson",
+   "line": 21.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Rashid Shaheed",
+   "line": 0.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Kendre Miller",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Hunter Luepke",
+   "price": 1750
+  },
+  {
+   "player": "Jaxon Smith-Njigba",
+   "price": -195
+  },
+  {
+   "player": "Nick Kallerup",
+   "price": 2250
+  },
+  {
+   "player": "Cooper Kupp",
+   "price": 260
+  },
+  {
+   "player": "George Pickens",
+   "price": 160
+  },
+  {
+   "player": "AJ Barner",
+   "price": 185
+  },
+  {
+   "player": "Camden Brown",
+   "price": 1750
+  },
+  {
+   "player": "Eric Saubert",
+   "price": 1400
+  },
+  {
+   "player": "Rashid Shaheed",
+   "price": 325
+  },
+  {
+   "player": "Dak Prescott",
+   "price": 575
+  },
+  {
+   "player": "Sam Darnold",
+   "price": 1000
+  },
+  {
+   "player": "Luke Schoonmaker",
+   "price": 1100
+  },
+  {
+   "player": "Zach Charbonnet",
+   "price": -190
+  },
+  {
+   "player": "Javonte Williams",
+   "price": -150
+  },
+  {
+   "player": "Irv Charles",
+   "price": 7500
+  },
+  {
+   "player": "Ryan Flournoy",
+   "price": 325
+  },
+  {
+   "player": "Tory Horton",
+   "price": 650
+  },
+  {
+   "player": "Brevyn Spann-Ford",
+   "price": 500
+  },
+  {
+   "player": "James Mitchell",
+   "price": 4000
+  },
+  {
+   "player": "CeeDee Lamb",
+   "price": 100
+  },
+  {
+   "player": "Emanuel Wilson",
+   "price": 350
+  },
+  {
+   "player": "Velus Jones Jr.",
+   "price": 1750
+  },
+  {
+   "player": "Brady Russell",
+   "price": 3000
+  },
+  {
+   "player": "Kendre Miller",
+   "price": 850
+  }
+ ]
+}
