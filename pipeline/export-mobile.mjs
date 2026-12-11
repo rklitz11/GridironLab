@@ -7,7 +7,7 @@ import path from 'node:path';
 import { OUT } from './lib/config.mjs';
 import { loadPlayers, calibRows, buildCalib, buildPicks, valueLines, normName, STATS, MIN_EDGE, MAX_EDGE, payout } from './lib/picks.mjs';
 import { CACHE, ROOT, isTdGame, TD_EXTRA_GAMES } from './lib/config.mjs';
-import { anchorSheet, checkNote, readLock, writeLock, gradeLocked, kickoffMs, YARD_GAP, choosePicks, splits, PICKS_PER_GAME, BET_MIN_EV, TOP_CHANCE } from './lib/rules.mjs';
+import { anchorSheet, checkNote, readLock, writeLock, gradeLocked, kickoffMs, YARD_GAP, choosePicks, splits, PICKS_PER_GAME, MAX_PICKS, EXTRA_CHANCE, SAME_KIND, BET_MIN_EV, TOP_CHANCE } from './lib/rules.mjs';
 import { fitLearned, lineRows } from './lib/learn.mjs';
 
 // Player sheet for a game, with data/overrides.json applied: players listed there are Out for that game.
@@ -195,7 +195,7 @@ function boardBlock(w) {
   ${open.length ? `<ul>${open.map(x => betRow(x, true)).join('')}</ul>` : `<p class="vnote">${vs.some(v => !started(v.game)) ? 'No open line clears the price.' : 'No open games with lines yet.'}${live ? ` ${live} game${live > 1 ? 's' : ''} already kicked off, graded once the box score is in.` : ''}</p>`}
   ${checks.length ? `<details class="more"><summary>Check news first (${checks.length})</summary><ul>${checks.map(x => betRow(x, true)).join('')}</ul></details>` : ''}
   ${graded.length ? `<p class="wkres">This week so far (bets + leans): ${w_}–${l_} · <span class="${pl >= 0 ? 'up' : 'down'}">${fmtU(pl)}</span></p>` : ''}
-  <p class="vnote">Up to ${PICKS_PER_GAME} picks per game, best chance first. "Chance" is the model's chance blended with Hard Rock's own odds (vig removed), at the weight that has scored best on graded lines (now ${Math.round(learned.lines.w * 100)}% model). <b>Bet</b> = ${Math.round(BET_MIN_EV * 100)}%+ expected return at Hard Rock's price (1 unit); <b>Lean</b> = positive but smaller (½ unit). <b>Top play</b> = chance ${Math.round(TOP_CHANCE * 100)}%+. Minus-money prices only; yardage props need the projection ${Math.round(YARD_GAP * 100)}%+ from the line; no rushing unders on the lead back of a team favored by 3+. Player projections use Vegas team totals. Picks are locked when posted and graded as posted. "Need" is the break-even win rate at that price.${pending ? ` ${pending} more game${pending > 1 ? 's' : ''} get lines about 3 hours before kickoff.` : ''}</p></section>`;
+  <p class="vnote">${PICKS_PER_GAME} picks per game, up to ${MAX_PICKS} when the extras are Bets with a ${Math.round(EXTRA_CHANCE * 100)}%+ chance; one per player and at most ${SAME_KIND} of the same prop and side, best chance first. "Chance" is the model's chance blended with Hard Rock's own odds (vig removed), at the weight that has scored best on graded lines (now ${Math.round(learned.lines.w * 100)}% model). <b>Bet</b> = ${Math.round(BET_MIN_EV * 100)}%+ expected return at Hard Rock's price (1 unit); <b>Lean</b> = positive but smaller (½ unit). <b>Top play</b> = chance ${Math.round(TOP_CHANCE * 100)}%+. Minus-money prices only; yardage props need the projection ${Math.round(YARD_GAP * 100)}%+ from the line; no rushing unders on the lead back of a team favored by 3+. Player projections use Vegas team totals. Picks are locked when posted and graded as posted. "Need" is the break-even win rate at that price.${pending ? ` ${pending} more game${pending > 1 ? 's' : ''} get lines about 3 hours before kickoff.` : ''}</p></section>`;
 }
 
 // Best TD chances: the week's 10 players most likely to score a rushing or receiving TD in Sunday and Monday games.

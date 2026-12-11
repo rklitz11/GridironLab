@@ -119,14 +119,17 @@ export function kickoffMs(g) {
 // went 47%; ranking by the chance of hitting, after blending the model's chance with Hard Rock's (learn.mjs), went
 // 36–15 (71%, +12.6u) for 3 per game. Plus-money sides lost across all lines (41%, −13u on 108). Big model-vs-book
 // gaps were the best group (74%), so they are no longer split off as Checks; they carry a "confirm news" note.
-export const PICKS_PER_GAME = 3;
+export const PICKS_PER_GAME = 3;     // always up to 3 when there are qualifying lines
+export const MAX_PICKS = 6;          // more when the extra lines are strong too (user, Dec 10)
+export const EXTRA_CHANCE = 0.62;    // an extra pick past the 3rd must be a Bet with at least this chance (weeks 11–12: extras at 0.55–0.60 went 20–19, 6–7)
+export const SAME_KIND = 2;          // variety: at most 2 picks of the same stat and side (e.g. 2 receptions unders)
 export const BET_MIN_EV = 0.04;     // blended expected return for a 1u Bet; below it (but above 0) a ½u Lean
 export const TOP_CHANCE = 0.68;     // blended chance for a "Top play" tag (about the best 10 a week in the back-test)
 export const NEWS_EDGE = 0.12;      // raw model-vs-book gap that gets the "confirm news first" note
 
 /**
  * Choose a game's picks. `all` are valueLines rows (model's side), `learned` from fitLearned on graded lines of
- * finished games, `byName` the game's sheet rows. Returns up to PICKS_PER_GAME picks, best chance first.
+ * finished games, `byName` the game's sheet rows. Returns 3 picks when it can, up to MAX_PICKS when the extras are strong Bets, best chance first, with variety.
  */
 export function choosePicks(all, learned, byName, normName, payout) {
   const w = learned?.lines?.w ?? 0.5;
@@ -146,7 +149,14 @@ export function choosePicks(all, learned, byName, normName, payout) {
   // one pick per player: several on one player are one bet on his role (week 12: three Mac Jones unders)
   cands.sort((a, b) => b.chance - a.chance);
   const seen = new Set(), out = [];
-  for (const c of cands) { const k = normName(c.name); if (seen.has(k)) continue; seen.add(k); out.push(c); if (out.length === PICKS_PER_GAME) break; }
+  const kinds = {};
+  for (const c of cands) {
+    const k = normName(c.name), kind = `${c.stat}|${c.over}`;
+    if (seen.has(k) || (kinds[kind] ?? 0) >= SAME_KIND) continue;
+    if (out.length >= PICKS_PER_GAME && !(c.tier === 'bet' && c.chance >= EXTRA_CHANCE)) continue;
+    seen.add(k); kinds[kind] = (kinds[kind] ?? 0) + 1; out.push(c);
+    if (out.length === MAX_PICKS) break;
+  }
   return out;
 }
 
