@@ -31,7 +31,18 @@ export function fitLearned({ calls = [], lines = [] }) {
   for (const l of lines) { const d = l.model - l.book; num += d * (l.y - l.book); den += d * d; }
   const wRaw = den > 0 ? clip(num / den, 0, 1) : 0.5;
   const w = (lines.length * wRaw + LINE_PRIOR * 0.5) / (lines.length + LINE_PRIOR);
-  return { calls: { kAll, n: calls.length, byStatSide: k }, lines: { w, wRaw, n: lines.length } };
+  // Per stat and side (e.g. receptions:under): how much the model has earned on that kind of line, pulled toward the
+  // overall w in proportion to how few graded lines it has (LINE_PRIOR), so the board leans to what has worked.
+  const lg = {};
+  for (const l of lines) (lg[`${l.stat}:${l.over ? 'over' : 'under'}`] ??= []).push(l);
+  const byStatSide = {};
+  for (const [key, rows] of Object.entries(lg)) {
+    let n2 = 0, d2 = 0;
+    for (const l of rows) { const d = l.model - l.book; n2 += d * (l.y - l.book); d2 += d * d; }
+    const raw = d2 > 0 ? clip(n2 / d2, 0, 1) : w;
+    byStatSide[key] = { w: (rows.length * raw + LINE_PRIOR * w) / (rows.length + LINE_PRIOR), raw, n: rows.length, hit: rows.reduce((a, r) => a + r.y, 0) / rows.length };
+  }
+  return { calls: { kAll, n: calls.length, byStatSide: k }, lines: { w, wRaw, n: lines.length, byStatSide } };
 }
 
 /** Adjusted probability for a call ({kind:'call', stat, over, p}) or a line ({kind:'line', model p, book}). */

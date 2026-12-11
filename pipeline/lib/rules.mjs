@@ -122,7 +122,9 @@ export function kickoffMs(g) {
 export const PICKS_PER_GAME = 3;     // always up to 3 when there are qualifying lines
 export const MAX_PICKS = 6;          // more when the extra lines are strong too (user, Dec 10)
 export const EXTRA_CHANCE = 0.62;    // an extra pick past the 3rd must be a Bet with at least this chance (weeks 11–12: extras at 0.55–0.60 went 20–19, 6–7)
-export const SAME_KIND = 2;          // variety: at most 2 picks of the same stat and side (e.g. 2 receptions unders)
+export const SAME_KIND = Infinity;   // no cap on picks of the same stat and side when they're all good (user, Dec 10)
+export let STAT_WEIGHTS = false;     // per stat-and-side blend weight (learn.mjs). Off: walk-forward weeks 11–13 it did worse (59–34 +9.6u vs 61–32 +15.9u with one weight). Re-test weekly.
+export const setStatWeights = v => { STAT_WEIGHTS = v; };
 export const BET_MIN_EV = 0.04;     // blended expected return for a 1u Bet; below it (but above 0) a ½u Lean
 export const TOP_CHANCE = 0.68;     // blended chance for a "Top play" tag (about the best 10 a week in the back-test)
 export const NEWS_EDGE = 0.12;      // raw model-vs-book gap that gets the "confirm news first" note
@@ -132,9 +134,11 @@ export const NEWS_EDGE = 0.12;      // raw model-vs-book gap that gets the "conf
  * finished games, `byName` the game's sheet rows. Returns 3 picks when it can, up to MAX_PICKS when the extras are strong Bets, best chance first, with variety.
  */
 export function choosePicks(all, learned, byName, normName, payout) {
-  const w = learned?.lines?.w ?? 0.5;
+  const w0 = learned?.lines?.w ?? 0.5;
   const cands = [];
   for (const x of all) {
+    // lean to the kinds of props the model has been right on: per stat-and-side weight when STAT_WEIGHTS is on
+    const w = (STAT_WEIGHTS ? learned?.lines?.byStatSide?.[`${x.stat}:${x.over ? "over" : "under"}`]?.w : undefined) ?? w0;
     const chance = x.book + w * (x.model - x.book);
     const win = payout(x.price), ev = chance * win - (1 - chance);
     if (!(ev > 0) || x.price > 0) continue;                                    // positive blended value, minus prices only

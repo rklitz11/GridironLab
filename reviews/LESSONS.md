@@ -54,3 +54,9 @@ Kept 3 picks per game (the user wants options and a read on every game), but cha
 **Adopted** (`pipeline/lib/rules.mjs` choosePicks; the blend weight is refit from finished games on every build through `learn.mjs`): chance = book + w (model − book); minus prices only; yardage gap ≥12%; no rushing unders on a 3+ favorite's lead back; one pick per player; 3 per game by chance; Bet = blended EV ≥4% (1u), Lean = positive below that (½u); Top play = chance ≥68%. The page's header has a "Where it wins and misses" panel with every posted pick split by prop type, side, position, price and tier.
 
 Re-test after week 13 on the locked picks: Top plays vs the rest, pick #3 vs #1–2, and whether big-gap picks keep winning once news is checked.
+
+## Dec 10 (interactive): more picks per game, same-prop cap removed, per-prop weights tested
+
+- Up to 6 picks per game: picks 4–6 only when they are Bets with a 62%+ blended chance. Walk-forward weeks 11–13 (31 games): extras 4–1 (+2.2u). At a 55–60% bar, weeks 11–12 extras were 20–19, so the bar stays at 62%.
+- No cap on picks of the same stat and side (the user wants every solid line, even if several are receptions unders). One pick per player stays.
+- **Tested, not adopted:** a separate blend weight per stat and side, to lean toward the props the model has read best. Walk-forward weeks 11–13 it did worse: 59–34 (+9.6u) against 61–32 (+15.9u) with one weight. Per kind of prop there are still only 12–266 graded lines, and the per-kind weights swing (receiving yards over 1.00 raw, rushing yards under 0.07). The code is in (`STAT_WEIGHTS` in rules.mjs); re-test each week and turn it on once it beats one weight walk-forward.
