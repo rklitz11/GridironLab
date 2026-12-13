@@ -1,0 +1,442 @@
+{
+ "game_id": "2026_14_HOU_WAS",
+ "event_id": "5dc9cb8fba610d682dc670ae4e7d59f3",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-13T17:11:17.190Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "C.J. Stroud",
+   "line": 23.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Jayden Daniels",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "C.J. Stroud",
+   "line": 263.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Jayden Daniels",
+   "line": 233.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Woody Marks",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Dalton Schultz",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Nico Collins",
+   "line": 63.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Marvin Harrison Jr.",
+   "line": 31.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Xavier Hutchinson",
+   "line": 32.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tank Dell",
+   "line": 33.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Stefon Diggs",
+   "line": 50.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Treylon Burks",
+   "line": 33.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Austin Ekeler",
+   "line": 12.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chig Okonkwo",
+   "line": 39.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jacory Croskey-Merritt",
+   "line": 8.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Marlin Klein",
+   "line": 12.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Dyami Brown",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Van Jefferson",
+   "line": 12.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Nico Collins",
+   "line": 4.5,
+   "over": -150,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Woody Marks",
+   "line": 2.5,
+   "over": 115,
+   "under": -150
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Marvin Harrison Jr.",
+   "line": 2.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Dalton Schultz",
+   "line": 2.5,
+   "over": 120,
+   "under": -160
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Xavier Hutchinson",
+   "line": 2.5,
+   "over": -150,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tank Dell",
+   "line": 2.5,
+   "over": -150,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chig Okonkwo",
+   "line": 4.5,
+   "over": 115,
+   "under": -150
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Stefon Diggs",
+   "line": 4.5,
+   "over": -160,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jacory Croskey-Merritt",
+   "line": 1.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Austin Ekeler",
+   "line": 2.5,
+   "over": 130,
+   "under": -175
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Treylon Burks",
+   "line": 2.5,
+   "over": 125,
+   "under": -160
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Marlin Klein",
+   "line": 1.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Dyami Brown",
+   "line": 1.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Van Jefferson",
+   "line": 1.5,
+   "over": 140,
+   "under": -190
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Woody Marks",
+   "line": 14.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jacory Croskey-Merritt",
+   "line": 14.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jayden Daniels",
+   "line": 4.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "C.J. Stroud",
+   "line": 11.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Woody Marks",
+   "line": 47.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jayden Daniels",
+   "line": 28.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Austin Ekeler",
+   "line": 14.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jacory Croskey-Merritt",
+   "line": 47.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jawhar Jordan",
+   "line": 22.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Jacory Croskey-Merritt",
+   "price": -125
+  },
+  {
+   "player": "Nico Collins",
+   "price": 135
+  },
+  {
+   "player": "Stefon Diggs",
+   "price": 195
+  },
+  {
+   "player": "C.J. Stroud",
+   "price": 700
+  },
+  {
+   "player": "Woody Marks",
+   "price": 115
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "price": 300
+  },
+  {
+   "player": "Dalton Schultz",
+   "price": 400
+  },
+  {
+   "player": "Xavier Hutchinson",
+   "price": 300
+  },
+  {
+   "player": "Tank Dell",
+   "price": 350
+  },
+  {
+   "player": "Foster Moreau",
+   "price": 1100
+  },
+  {
+   "player": "Marlin Klein",
+   "price": 500
+  },
+  {
+   "player": "Colson Yankoff",
+   "price": 2500
+  },
+  {
+   "player": "Van Jefferson",
+   "price": 650
+  },
+  {
+   "player": "Rachaad White",
+   "price": 900
+  },
+  {
+   "player": "Ben Sinnott",
+   "price": 1750
+  },
+  {
+   "player": "Dyami Brown",
+   "price": 525
+  },
+  {
+   "player": "Cade Stover",
+   "price": 1100
+  },
+  {
+   "player": "Emari Demercado",
+   "price": 1100
+  },
+  {
+   "player": "Chig Okonkwo",
+   "price": 275
+  },
+  {
+   "player": "Austin Ekeler",
+   "price": 500
+  },
+  {
+   "player": "Treylon Burks",
+   "price": 425
+  },
+  {
+   "player": "John Bates",
+   "price": 2500
+  },
+  {
+   "player": "Nikko Remigio",
+   "price": 2250
+  },
+  {
+   "player": "Jayden Daniels",
+   "price": 325
+  },
+  {
+   "player": "Jawhar Jordan",
+   "price": 425
+  },
+  {
+   "player": "Jaden Bradley",
+   "price": 4000
+  }
+ ]
+}

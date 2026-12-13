@@ -1,0 +1,434 @@
+{
+ "game_id": "2026_14_TB_BAL",
+ "event_id": "bec99e2f2b4c80e345731d69ee38d831",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-13T17:11:17.392Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Baker Mayfield",
+   "line": 19.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Jacoby Brissett",
+   "line": 21.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Baker Mayfield",
+   "line": 206.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Jacoby Brissett",
+   "line": 242.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Bucky Irving",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Emeka Egbuka",
+   "line": 47.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Cade Otton",
+   "line": 27.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ted Hurst III",
+   "line": 35.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Mark Andrews",
+   "line": 25.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Justice Hill",
+   "line": 16.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Derrick Henry",
+   "line": 10.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Zay Flowers",
+   "line": 81.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ja'Kobi Lane",
+   "line": 23.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Matthew Hibner",
+   "line": 12.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jalen McMillan",
+   "line": 16.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Josh Cuevas",
+   "line": 10.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Devontez Walker",
+   "line": 13.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ted Hurst III",
+   "line": 2.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Cade Otton",
+   "line": 2.5,
+   "over": -170,
+   "under": 130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Bucky Irving",
+   "line": 3.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Emeka Egbuka",
+   "line": 3.5,
+   "over": -160,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Justice Hill",
+   "line": 2.5,
+   "over": -160,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Mark Andrews",
+   "line": 3.5,
+   "over": 120,
+   "under": -160
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Zay Flowers",
+   "line": 6.5,
+   "over": 110,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Derrick Henry",
+   "line": 2.5,
+   "over": 140,
+   "under": -185
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Matthew Hibner",
+   "line": 1.5,
+   "over": 145,
+   "under": -195
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ja'Kobi Lane",
+   "line": 2.5,
+   "over": 120,
+   "under": -160
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jalen McMillan",
+   "line": 1.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Josh Cuevas",
+   "line": 1.5,
+   "over": 140,
+   "under": -190
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Devontez Walker",
+   "line": 1.5,
+   "over": 175,
+   "under": -250
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Bucky Irving",
+   "line": 20.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Baker Mayfield",
+   "line": 3.5,
+   "over": 100,
+   "under": -135
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Derrick Henry",
+   "line": 15.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Justice Hill",
+   "line": 5.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Baker Mayfield",
+   "line": 15.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Bucky Irving",
+   "line": 88.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jacoby Brissett",
+   "line": 4.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Justice Hill",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Derrick Henry",
+   "line": 61.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Sean Tucker",
+   "line": 7.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Justice Hill",
+   "price": 325
+  },
+  {
+   "player": "Mark Andrews",
+   "price": 375
+  },
+  {
+   "player": "Zay Flowers",
+   "price": 180
+  },
+  {
+   "player": "Bucky Irving",
+   "price": -170
+  },
+  {
+   "player": "Emeka Egbuka",
+   "price": 240
+  },
+  {
+   "player": "Cade Otton",
+   "price": 450
+  },
+  {
+   "player": "Derrick Henry",
+   "price": -170
+  },
+  {
+   "player": "Tez Johnson",
+   "price": 575
+  },
+  {
+   "player": "Jalen McMillan",
+   "price": 475
+  },
+  {
+   "player": "Bauer Sharp",
+   "price": 1400
+  },
+  {
+   "player": "Ko Kieft",
+   "price": 4000
+  },
+  {
+   "player": "Payne Durham",
+   "price": 4000
+  },
+  {
+   "player": "Baker Mayfield",
+   "price": 575
+  },
+  {
+   "player": "Sean Tucker",
+   "price": 650
+  },
+  {
+   "player": "Kameron Johnson",
+   "price": 4000
+  },
+  {
+   "player": "Ted Hurst III",
+   "price": 400
+  },
+  {
+   "player": "Elijah Sarratt",
+   "price": 1750
+  },
+  {
+   "player": "Jacoby Brissett",
+   "price": 575
+  },
+  {
+   "player": "Ja'Kobi Lane",
+   "price": 350
+  },
+  {
+   "player": "Rasheen Ali",
+   "price": 2500
+  },
+  {
+   "player": "Josh Cuevas",
+   "price": 800
+  },
+  {
+   "player": "Devontez Walker",
+   "price": 500
+  },
+  {
+   "player": "Matthew Hibner",
+   "price": 650
+  },
+  {
+   "player": "Nick Vannett",
+   "price": 4000
+  },
+  {
+   "player": "Gage Larvadain",
+   "price": 4000
+  },
+  {
+   "player": "Josh Williams",
+   "price": 1750
+  }
+ ]
+}

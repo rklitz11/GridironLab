@@ -1,0 +1,378 @@
+{
+ "game_id": "2026_14_IND_PHI",
+ "event_id": "45203f985f8d1567ad19b0617dd267f8",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-13T17:11:17.234Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Anthony Richardson",
+   "line": 15.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Joe Milton",
+   "line": 17.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Anthony Richardson",
+   "line": 171.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Joe Milton",
+   "line": 211.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Laquon Treadwell",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "DeVonta Smith",
+   "line": 70.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Saquon Barkley",
+   "line": 6.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Makai Lemon",
+   "line": 35.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jonathan Taylor",
+   "line": 17.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tyler Warren",
+   "line": 38.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Darius Cooper",
+   "line": 26.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Deion Burks",
+   "line": 10.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Anthony Gould",
+   "line": 19.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Eli Stowers",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ashton Dulin",
+   "line": 13.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tyler Warren",
+   "line": 4.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Laquon Treadwell",
+   "line": 1.5,
+   "over": -165,
+   "under": 125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jonathan Taylor",
+   "line": 2.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "DeVonta Smith",
+   "line": 5.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Makai Lemon",
+   "line": 3.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Saquon Barkley",
+   "line": 0.5,
+   "over": -240,
+   "under": 170
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Darius Cooper",
+   "line": 2.5,
+   "over": 115,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Deion Burks",
+   "line": 1.5,
+   "over": 170,
+   "under": -240
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Anthony Gould",
+   "line": 2.5,
+   "over": 125,
+   "under": -170
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Eli Stowers",
+   "line": 1.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ashton Dulin",
+   "line": 1.5,
+   "over": 145,
+   "under": -200
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jonathan Taylor",
+   "line": 18.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Anthony Richardson",
+   "line": 8.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Joe Milton",
+   "line": 5.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Saquon Barkley",
+   "line": 13.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jonathan Taylor",
+   "line": 79.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Anthony Richardson",
+   "line": 43.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Saquon Barkley",
+   "line": 57.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Joe Milton",
+   "line": 19.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Tyler Warren",
+   "price": 325
+  },
+  {
+   "player": "Anthony Richardson",
+   "price": 160
+  },
+  {
+   "player": "Saquon Barkley",
+   "price": -105
+  },
+  {
+   "player": "DeVonta Smith",
+   "price": 140
+  },
+  {
+   "player": "Jonathan Taylor",
+   "price": -135
+  },
+  {
+   "player": "Deion Burks",
+   "price": 800
+  },
+  {
+   "player": "Laquon Treadwell",
+   "price": 500
+  },
+  {
+   "player": "Ashton Dulin",
+   "price": 650
+  },
+  {
+   "player": "Quez Watkins",
+   "price": 1750
+  },
+  {
+   "player": "Pharaoh Brown",
+   "price": 3000
+  },
+  {
+   "player": "Drew Ogletree",
+   "price": 1750
+  },
+  {
+   "player": "Anthony Gould",
+   "price": 575
+  },
+  {
+   "player": "DJ Giddens",
+   "price": 1750
+  },
+  {
+   "player": "Grant Calcaterra",
+   "price": 1750
+  },
+  {
+   "player": "Eli Stowers",
+   "price": 550
+  },
+  {
+   "player": "Joe Milton",
+   "price": 300
+  },
+  {
+   "player": "Elijah Moore",
+   "price": 1100
+  },
+  {
+   "player": "Britain Covey",
+   "price": 2250
+  },
+  {
+   "player": "Makai Lemon",
+   "price": 275
+  },
+  {
+   "player": "Will Shipley",
+   "price": 800
+  },
+  {
+   "player": "Johnny Mundt",
+   "price": 1750
+  },
+  {
+   "player": "Darius Cooper",
+   "price": 350
+  },
+  {
+   "player": "Davon Booth",
+   "price": 2250
+  },
+  {
+   "player": "Tank Bigsby",
+   "price": 700
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "game_id": "2026_14_TEN_DET",
+ "event_id": "a31f461ccd92e1072f23ccfae281ae9a",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-13T17:11:17.442Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Jared Goff",
+   "line": 23.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Cam Ward",
+   "line": 23.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Jared Goff",
+   "line": 286.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Cam Ward",
+   "line": 245.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jameson Williams",
+   "line": 64.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Carnell Tate",
+   "line": 79.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Amon-Ra St. Brown",
+   "line": 87.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Sam LaPorta",
+   "line": 45.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tony Pollard",
+   "line": 17.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Gunnar Helm",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Daniel Bellinger",
+   "line": 10.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Xavier Restrepo",
+   "line": 34.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Elic Ayomanor",
+   "line": 32.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Calvin Ridley",
+   "line": 14.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Isaac TeSlaa",
+   "line": 20.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Sione Vaki",
+   "line": 22.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Sam LaPorta",
+   "line": 3.5,
+   "over": -165,
+   "under": 125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Carnell Tate",
+   "line": 6.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tony Pollard",
+   "line": 3.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jameson Williams",
+   "line": 4.5,
+   "over": 125,
+   "under": -165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Amon-Ra St. Brown",
+   "line": 7.5,
+   "over": 110,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Gunnar Helm",
+   "line": 2.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Daniel Bellinger",
+   "line": 1.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Elic Ayomanor",
+   "line": 2.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Xavier Restrepo",
+   "line": 3.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Calvin Ridley",
+   "line": 1.5,
+   "over": 125,
+   "under": -165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Isaac TeSlaa",
+   "line": 1.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Sione Vaki",
+   "line": 2.5,
+   "over": -155,
+   "under": 120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Tony Pollard",
+   "line": 17.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Cam Ward",
+   "line": 3.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Sione Vaki",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Tony Pollard",
+   "line": 64.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Cam Ward",
+   "line": 16.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jared Goff",
+   "line": 2.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Nicholas Singleton",
+   "line": 3.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Sione Vaki",
+   "line": 69.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Isiah Pacheco",
+   "line": 28.5,
+   "over": -110,
+   "under": -120
+  }
+ ],
+ "td": [
+  {
+   "player": "Amon-Ra St. Brown",
+   "price": -160
+  },
+  {
+   "player": "Jameson Williams",
+   "price": 150
+  },
+  {
+   "player": "Sam LaPorta",
+   "price": 160
+  },
+  {
+   "player": "Elic Ayomanor",
+   "price": 275
+  },
+  {
+   "player": "Carnell Tate",
+   "price": 150
+  },
+  {
+   "player": "Tony Pollard",
+   "price": -130
+  },
+  {
+   "player": "Xavier Restrepo",
+   "price": 450
+  },
+  {
+   "player": "Julius Chestnut",
+   "price": 4000
+  },
+  {
+   "player": "Isaac TeSlaa",
+   "price": 400
+  },
+  {
+   "player": "Jared Goff",
+   "price": 750
+  },
+  {
+   "player": "Tyler Conklin",
+   "price": 900
+  },
+  {
+   "player": "Calvin Ridley",
+   "price": 575
+  },
+  {
+   "player": "Daniel Bellinger",
+   "price": 575
+  },
+  {
+   "player": "Tay Martin",
+   "price": 4000
+  },
+  {
+   "player": "Cam Ward",
+   "price": 375
+  },
+  {
+   "player": "David Martin-Robinson",
+   "price": 4000
+  },
+  {
+   "player": "Nicholas Singleton",
+   "price": 1300
+  },
+  {
+   "player": "Gunnar Helm",
+   "price": 375
+  },
+  {
+   "player": "Brock Wright",
+   "price": 700
+  },
+  {
+   "player": "Kylen Granson",
+   "price": 4000
+  },
+  {
+   "player": "K.J. Osborn",
+   "price": 4000
+  },
+  {
+   "player": "Dominic Lovett",
+   "price": 1750
+  },
+  {
+   "player": "Sione Vaki",
+   "price": -240
+  },
+  {
+   "player": "Isiah Pacheco",
+   "price": 115
+  },
+  {
+   "player": "Jacob Saylors",
+   "price": 525
+  }
+ ]
+}
