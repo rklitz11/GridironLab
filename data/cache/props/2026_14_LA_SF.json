@@ -1,0 +1,470 @@
+{
+ "game_id": "2026_14_LA_SF",
+ "event_id": "6174916c7e2df8d1b80a88cfbd259d44",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-13T20:15:49.928Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Brock Purdy",
+   "line": 20.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Matthew Stafford",
+   "line": 19.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Brock Purdy",
+   "line": 256.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Matthew Stafford",
+   "line": 207.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Christian McCaffrey",
+   "line": 35.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Blake Corum",
+   "line": 15.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tyler Higbee",
+   "line": 28.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "George Kittle",
+   "line": 50.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Mike Evans",
+   "line": 55.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Konata Mumpfield",
+   "line": 51.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Colby Parkinson",
+   "line": 22.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kyren Williams",
+   "line": 16.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "CJ Daniels",
+   "line": 6.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Xavier Smith",
+   "line": 4.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Max Klare",
+   "line": 9.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tutu Atwell",
+   "line": 5.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Keenan Allen",
+   "line": 31.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Deebo Samuel",
+   "line": 27.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jordan Watkins",
+   "line": 10.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kyren Williams",
+   "line": 2.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Mike Evans",
+   "line": 3.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Blake Corum",
+   "line": 2.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Konata Mumpfield",
+   "line": 3.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Colby Parkinson",
+   "line": 2.5,
+   "over": -175,
+   "under": 135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "George Kittle",
+   "line": 3.5,
+   "over": -140,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Christian McCaffrey",
+   "line": 4.5,
+   "over": 125,
+   "under": -160
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tyler Higbee",
+   "line": 2.5,
+   "over": -155,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Max Klare",
+   "line": 1.5,
+   "over": 130,
+   "under": -165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tutu Atwell",
+   "line": 0.5,
+   "over": -155,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Xavier Smith",
+   "line": 0.5,
+   "over": -175,
+   "under": 135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "CJ Daniels",
+   "line": 0.5,
+   "over": -175,
+   "under": 135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Keenan Allen",
+   "line": 2.5,
+   "over": -160,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jordan Watkins",
+   "line": 0.5,
+   "over": -175,
+   "under": 130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Deebo Samuel",
+   "line": 2.5,
+   "over": -165,
+   "under": 125
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Christian McCaffrey",
+   "line": 14.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Brock Purdy",
+   "line": 3.5,
+   "over": -145,
+   "under": 110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Blake Corum",
+   "line": 18.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Kyren Williams",
+   "line": 6.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Christian McCaffrey",
+   "line": 56.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Kyren Williams",
+   "line": 23.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Brock Purdy",
+   "line": 17.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Blake Corum",
+   "line": 77.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Matthew Stafford",
+   "line": 0.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Kaelon Black",
+   "line": 20.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Deebo Samuel",
+   "line": 9.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Ronnie Rivers",
+   "price": 4000
+  },
+  {
+   "player": "George Kittle",
+   "price": 135
+  },
+  {
+   "player": "Kyren Williams",
+   "price": 185
+  },
+  {
+   "player": "Jordan Watkins",
+   "price": 650
+  },
+  {
+   "player": "Mike Evans",
+   "price": 165
+  },
+  {
+   "player": "Kaelon Black",
+   "price": 500
+  },
+  {
+   "player": "Tyler Higbee",
+   "price": 350
+  },
+  {
+   "player": "CJ Daniels",
+   "price": 750
+  },
+  {
+   "player": "Kyle Juszczyk",
+   "price": 1100
+  },
+  {
+   "player": "Brock Purdy",
+   "price": 450
+  },
+  {
+   "player": "Max Klare",
+   "price": 700
+  },
+  {
+   "player": "Brayden Willis",
+   "price": 7500
+  },
+  {
+   "player": "Blake Corum",
+   "price": -130
+  },
+  {
+   "player": "Christian McCaffrey",
+   "price": -200
+  },
+  {
+   "player": "Colby Parkinson",
+   "price": 400
+  },
+  {
+   "player": "Demarcus Robinson",
+   "price": 2250
+  },
+  {
+   "player": "Tutu Atwell",
+   "price": 750
+  },
+  {
+   "player": "Matthew Stafford",
+   "price": 2000
+  },
+  {
+   "player": "Xavier Smith",
+   "price": 900
+  },
+  {
+   "player": "Luke Farrell",
+   "price": 1400
+  },
+  {
+   "player": "Konata Mumpfield",
+   "price": 300
+  },
+  {
+   "player": "Keenan Allen",
+   "price": 300
+  },
+  {
+   "player": "James Jordan",
+   "price": 7500
+  },
+  {
+   "player": "Jack Stoll",
+   "price": 4000
+  },
+  {
+   "player": "Deebo Samuel",
+   "price": 275
+  }
+ ]
+}

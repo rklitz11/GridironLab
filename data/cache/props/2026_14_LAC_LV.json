@@ -1,0 +1,414 @@
+{
+ "game_id": "2026_14_LAC_LV",
+ "event_id": "484c491dc1dee090d740ba077b7d9709",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-13T20:15:49.761Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Fernando Mendoza",
+   "line": 18.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Justin Herbert",
+   "line": 18.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Fernando Mendoza",
+   "line": 210.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Justin Herbert",
+   "line": 203.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Brock Bowers",
+   "line": 63.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ashton Jeanty",
+   "line": 26.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Omarion Hampton",
+   "line": 6.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ladd McConkey",
+   "line": 62.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Quentin Johnston",
+   "line": 28.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Keaton Mitchell",
+   "line": 9.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "David Njoku",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tre Tucker",
+   "line": 29.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Charlie Kolar",
+   "line": 7.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jack Bech",
+   "line": 12.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Michael Mayer",
+   "line": 23.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jalen Nailor",
+   "line": 8.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ashton Jeanty",
+   "line": 3.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Brock Bowers",
+   "line": 5.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ladd McConkey",
+   "line": 5.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Omarion Hampton",
+   "line": 1.5,
+   "over": 120,
+   "under": -160
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "David Njoku",
+   "line": 2.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Quentin Johnston",
+   "line": 2.5,
+   "over": 125,
+   "under": -165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Keaton Mitchell",
+   "line": 1.5,
+   "over": -155,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tre Tucker",
+   "line": 2.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Charlie Kolar",
+   "line": 0.5,
+   "over": -225,
+   "under": 165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jack Bech",
+   "line": 1.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Michael Mayer",
+   "line": 2.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jalen Nailor",
+   "line": 1.5,
+   "over": 140,
+   "under": -185
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Ashton Jeanty",
+   "line": 12.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Fernando Mendoza",
+   "line": 4.5,
+   "over": -140,
+   "under": 110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Mike Washington Jr.",
+   "line": 8.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Omarion Hampton",
+   "line": 17.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Justin Herbert",
+   "line": 5.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Fernando Mendoza",
+   "line": 17.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Mike Washington Jr.",
+   "line": 29.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Ashton Jeanty",
+   "line": 43.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Justin Herbert",
+   "line": 25.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Omarion Hampton",
+   "line": 73.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Keaton Mitchell",
+   "line": 11.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Ladd McConkey",
+   "price": 190
+  },
+  {
+   "player": "Omarion Hampton",
+   "price": 105
+  },
+  {
+   "player": "Ashton Jeanty",
+   "price": -105
+  },
+  {
+   "player": "Brock Bowers",
+   "price": 135
+  },
+  {
+   "player": "Mike Washington Jr.",
+   "price": 325
+  },
+  {
+   "player": "Fernando Mendoza",
+   "price": 350
+  },
+  {
+   "player": "Justin Herbert",
+   "price": 450
+  },
+  {
+   "player": "Keaton Mitchell",
+   "price": 550
+  },
+  {
+   "player": "Charlie Kolar",
+   "price": 900
+  },
+  {
+   "player": "Connor Heyward",
+   "price": 1400
+  },
+  {
+   "player": "Jalen Nailor",
+   "price": 575
+  },
+  {
+   "player": "Dylan Laube",
+   "price": 2250
+  },
+  {
+   "player": "KeAndre Lambert-Smith",
+   "price": 900
+  },
+  {
+   "player": "Dareke Young",
+   "price": 2250
+  },
+  {
+   "player": "Quentin Johnston",
+   "price": 350
+  },
+  {
+   "player": "Oronde Gadsden II",
+   "price": 900
+  },
+  {
+   "player": "Derius Davis",
+   "price": 800
+  },
+  {
+   "player": "Tre Tucker",
+   "price": 300
+  },
+  {
+   "player": "Jack Bech",
+   "price": 450
+  },
+  {
+   "player": "Ian Thomas",
+   "price": 2000
+  },
+  {
+   "player": "David Njoku",
+   "price": 300
+  },
+  {
+   "player": "Michael Mayer",
+   "price": 350
+  },
+  {
+   "player": "Amar Johnson",
+   "price": 2250
+  }
+ ]
+}
