@@ -1,0 +1,50 @@
+{
+ "game_id": "2026_14_BUF_GB",
+ "locked_at": "2026-12-14T00:26:18.247Z",
+ "lines_fetched_at": "2026-12-14T00:26:16.502Z",
+ "lines_checked": 33,
+ "bets": [
+  {
+   "name": "Kaleb Johnson",
+   "pos": "RB",
+   "team": "GB",
+   "stat": "rushing_yards",
+   "line": 6.5,
+   "over": true,
+   "price": -110,
+   "model": 0.747183908045977,
+   "book": 0.48987854251012153,
+   "chance": 0.5523224064020581,
+   "w": 0.24268387781923292,
+   "edge": 0.2573053655358555,
+   "proj": 30.26141552511416,
+   "ev": 0.05443368494938361,
+   "breakeven": 0.5238095238095238,
+   "tier": "bet",
+   "units": 1,
+   "top": false,
+   "news": true
+  },
+  {
+   "name": "Jordan Love",
+   "pos": "QB",
+   "team": "GB",
+   "stat": "rushing_yards",
+   "line": 2.5,
+   "over": false,
+   "price": -115,
+   "model": 0.6514367816091954,
+   "book": 0.5,
+   "chance": 0.5367512654053839,
+   "w": 0.24268387781923292,
+   "edge": 0.15143678160919538,
+   "proj": 4.84406392694064,
+   "ev": 0.0034914961926741928,
+   "breakeven": 0.5348837209302326,
+   "tier": "lean",
+   "units": 0.5,
+   "top": false,
+   "news": true
+  }
+ ]
+}

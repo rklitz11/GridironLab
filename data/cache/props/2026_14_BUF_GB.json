@@ -1,0 +1,422 @@
+{
+ "game_id": "2026_14_BUF_GB",
+ "event_id": "c4877c048defcb80e0ab37c0688f37f6",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-14T00:26:16.502Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Josh Allen",
+   "line": 20.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Jordan Love",
+   "line": 22.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Jordan Love",
+   "line": 268.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Josh Allen",
+   "line": 225.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Josh Jacobs",
+   "line": 19.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "DJ Moore",
+   "line": 52.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Matthew Golden",
+   "line": 74.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ty Johnson",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "James Cook",
+   "line": 6.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Savion Williams",
+   "line": 14.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Keon Coleman",
+   "line": 14.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Christian Watson",
+   "line": 76.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tucker Kraft",
+   "line": 32.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Khalil Shakir",
+   "line": 42.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Dalton Kincaid",
+   "line": 34.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Dawson Knox",
+   "line": 11.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Christian Watson",
+   "line": 4.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Khalil Shakir",
+   "line": 3.5,
+   "over": -145,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Keon Coleman",
+   "line": 1.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ty Johnson",
+   "line": 1.5,
+   "over": -160,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Dalton Kincaid",
+   "line": 3.5,
+   "over": 125,
+   "under": -170
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Matthew Golden",
+   "line": 5.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tucker Kraft",
+   "line": 3.5,
+   "over": 105,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Savion Williams",
+   "line": 1.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "James Cook",
+   "line": 1.5,
+   "over": 125,
+   "under": -165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "DJ Moore",
+   "line": 4.5,
+   "over": 125,
+   "under": -165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Josh Jacobs",
+   "line": 3.5,
+   "over": 125,
+   "under": -160
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Dawson Knox",
+   "line": 1.5,
+   "over": 115,
+   "under": -150
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "James Cook",
+   "line": 20.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Josh Jacobs",
+   "line": 15.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Josh Allen",
+   "line": 6.5,
+   "over": -135,
+   "under": 100
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Josh Jacobs",
+   "line": 53.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Josh Allen",
+   "line": 32.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "James Cook",
+   "line": 95.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jordan Love",
+   "line": 2.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Ray Davis",
+   "line": 4.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Ty Johnson",
+   "line": 0.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Kaleb Johnson",
+   "line": 6.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Savion Williams",
+   "line": 3.5,
+   "over": -120,
+   "under": -110
+  }
+ ],
+ "td": [
+  {
+   "player": "Josh Jacobs",
+   "price": -150
+  },
+  {
+   "player": "Tucker Kraft",
+   "price": 230
+  },
+  {
+   "player": "DJ Moore",
+   "price": 220
+  },
+  {
+   "player": "Josh Allen",
+   "price": -160
+  },
+  {
+   "player": "Khalil Shakir",
+   "price": 300
+  },
+  {
+   "player": "James Cook",
+   "price": -175
+  },
+  {
+   "player": "Matthew Golden",
+   "price": 100
+  },
+  {
+   "player": "Christian Watson",
+   "price": 100
+  },
+  {
+   "player": "Dalton Kincaid",
+   "price": 275
+  },
+  {
+   "player": "Keleki Latu",
+   "price": 4000
+  },
+  {
+   "player": "Chris Brooks",
+   "price": 700
+  },
+  {
+   "player": "Dawson Knox",
+   "price": 575
+  },
+  {
+   "player": "Keon Coleman",
+   "price": 500
+  },
+  {
+   "player": "Bo Melton",
+   "price": 1400
+  },
+  {
+   "player": "Savion Williams",
+   "price": 425
+  },
+  {
+   "player": "Jackson Hawes",
+   "price": 1750
+  },
+  {
+   "player": "Jonnu Smith",
+   "price": 2500
+  },
+  {
+   "player": "Kaleb Johnson",
+   "price": 650
+  },
+  {
+   "player": "Greg Dortch",
+   "price": 4000
+  },
+  {
+   "player": "Jordan Love",
+   "price": 900
+  },
+  {
+   "player": "Mark Redman",
+   "price": 1750
+  },
+  {
+   "player": "Ty Johnson",
+   "price": 600
+  },
+  {
+   "player": "Tyrell Shavers",
+   "price": 1400
+  },
+  {
+   "player": "Ray Davis",
+   "price": 2500
+  },
+  {
+   "player": "Coleman Owen",
+   "price": 2250
+  }
+ ]
+}
