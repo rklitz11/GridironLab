@@ -1,0 +1,462 @@
+{
+ "game_id": "2026_14_PIT_JAX",
+ "event_id": "690e2ee2ed5f0875f7cbaecdc51373f5",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-15T00:25:55.721Z",
+ "lines": [
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Mason Rudolph",
+   "line": 17.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Trevor Lawrence",
+   "line": 19.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Mason Rudolph",
+   "line": 179.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Trevor Lawrence",
+   "line": 219.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Pat Freiermuth",
+   "line": 21.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Germie Bernard",
+   "line": 19.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Darnell Washington",
+   "line": 12.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "DK Metcalf",
+   "line": 40.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Michael Pittman Jr.",
+   "line": 12.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jaylen Warren",
+   "line": 18.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Rico Dowdle",
+   "line": 6.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jakobi Meyers",
+   "line": 55.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Brian Thomas Jr",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Brenton Strange",
+   "line": 34.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Nate Boerkircher",
+   "line": 9.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Travis Hunter",
+   "line": 14.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Josh Cameron",
+   "line": 35.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Max Hurleman",
+   "line": 7.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Bhayshul Tuten",
+   "line": 13.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Germie Bernard",
+   "line": 2.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Pat Freiermuth",
+   "line": 2.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "DK Metcalf",
+   "line": 3.5,
+   "over": 105,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Darnell Washington",
+   "line": 1.5,
+   "over": 115,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Michael Pittman Jr.",
+   "line": 1.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jaylen Warren",
+   "line": 2.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Rico Dowdle",
+   "line": 1.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jakobi Meyers",
+   "line": 4.5,
+   "over": -155,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Nate Boerkircher",
+   "line": 0.5,
+   "over": -250,
+   "under": 175
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Brenton Strange",
+   "line": 3.5,
+   "over": 110,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Brian Thomas Jr",
+   "line": 1.5,
+   "over": 110,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Travis Hunter",
+   "line": 1.5,
+   "over": -130,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Josh Cameron",
+   "line": 2.5,
+   "over": -175,
+   "under": 130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Max Hurleman",
+   "line": 0.5,
+   "over": -210,
+   "under": 150
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Bhayshul Tuten",
+   "line": 1.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Bhayshul Tuten",
+   "line": 13.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Rico Dowdle",
+   "line": 7.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Trevor Lawrence",
+   "line": 3.5,
+   "over": 110,
+   "under": -145
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jaylen Warren",
+   "line": 16.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Mason Rudolph",
+   "line": 5.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Trevor Lawrence",
+   "line": 13.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jaylen Warren",
+   "line": 54.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Rico Dowdle",
+   "line": 28.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Bhayshul Tuten",
+   "line": 50.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "J.K. Dobbins",
+   "line": 20.5,
+   "over": -110,
+   "under": -120
+  }
+ ],
+ "td": [
+  {
+   "player": "Mason Rudolph",
+   "price": 1400
+  },
+  {
+   "player": "Trevor Lawrence",
+   "price": 425
+  },
+  {
+   "player": "Nate Boerkircher",
+   "price": 900
+  },
+  {
+   "player": "Travis Hunter",
+   "price": 650
+  },
+  {
+   "player": "Josh Cameron",
+   "price": 325
+  },
+  {
+   "player": "Quintin Morris",
+   "price": 2250
+  },
+  {
+   "player": "Brenton Strange",
+   "price": 350
+  },
+  {
+   "player": "Michael Pittman Jr.",
+   "price": 800
+  },
+  {
+   "player": "Pat Freiermuth",
+   "price": 425
+  },
+  {
+   "player": "Darnell Washington",
+   "price": 600
+  },
+  {
+   "player": "Robert Tonyan",
+   "price": 7500
+  },
+  {
+   "player": "Roman Wilson",
+   "price": 1750
+  },
+  {
+   "player": "DK Metcalf",
+   "price": 350
+  },
+  {
+   "player": "Jakobi Meyers",
+   "price": 195
+  },
+  {
+   "player": "Brian Thomas Jr",
+   "price": 575
+  },
+  {
+   "player": "Germie Bernard",
+   "price": 550
+  },
+  {
+   "player": "Jaylen Warren",
+   "price": 175
+  },
+  {
+   "player": "Tanner Koziol",
+   "price": 2250
+  },
+  {
+   "player": "Bhayshul Tuten",
+   "price": 110
+  },
+  {
+   "player": "Rico Dowdle",
+   "price": 425
+  },
+  {
+   "player": "Max Hurleman",
+   "price": 1300
+  },
+  {
+   "player": "Lew Nichols",
+   "price": 6000
+  },
+  {
+   "player": "Travis Homer",
+   "price": 7500
+  },
+  {
+   "player": "J.K. Dobbins",
+   "price": 550
+  },
+  {
+   "player": "Ameer Abdullah",
+   "price": 600
+  }
+ ]
+}

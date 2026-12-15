@@ -1,0 +1,50 @@
+{
+ "game_id": "2026_14_PIT_JAX",
+ "locked_at": "2026-12-15T00:25:58.248Z",
+ "lines_fetched_at": "2026-12-15T00:25:55.721Z",
+ "lines_checked": 31,
+ "bets": [
+  {
+   "name": "Jaylen Warren",
+   "pos": "RB",
+   "team": "PIT",
+   "stat": "carries",
+   "line": 16.5,
+   "over": false,
+   "price": -130,
+   "model": 0.7304858934169279,
+   "book": 0.5306122448979591,
+   "chance": 0.5713846427373762,
+   "w": 0.203990861934697,
+   "edge": 0.19987364851896883,
+   "proj": 12.811764705882352,
+   "ev": 0.010911290996896417,
+   "breakeven": 0.5652173913043479,
+   "tier": "lean",
+   "units": 0.5,
+   "top": false,
+   "news": true
+  },
+  {
+   "name": "Mason Rudolph",
+   "pos": "QB",
+   "team": "PIT",
+   "stat": "rushing_yards",
+   "line": 5.5,
+   "over": false,
+   "price": -125,
+   "model": 0.7642938496583143,
+   "book": 0.5203045685279188,
+   "chance": 0.5700761522885354,
+   "w": 0.203990861934697,
+   "edge": 0.24398928113039553,
+   "proj": 3.6988235294117646,
+   "ev": 0.026137074119363668,
+   "breakeven": 0.5555555555555556,
+   "tier": "lean",
+   "units": 0.5,
+   "top": false,
+   "news": true
+  }
+ ]
+}
