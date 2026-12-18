@@ -1,0 +1,369 @@
+{
+ "game_id": "2026_15_SF_LAC",
+ "event_id": "790af233087803c297861901ffa271d7",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-18T00:28:00.085Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Brock Purdy",
+   "line": 28.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Justin Herbert",
+   "line": 32.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Brock Purdy",
+   "line": 20.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Justin Herbert",
+   "line": 19.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Justin Herbert",
+   "line": 225.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Brock Purdy",
+   "line": 264.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "David Njoku",
+   "line": 21.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "George Kittle",
+   "line": 56.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Deebo Samuel",
+   "line": 39.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Keenan Allen",
+   "line": 37.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Mike Evans",
+   "line": 53.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Christian McCaffrey",
+   "line": 33.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Oronde Gadsden II",
+   "line": 7.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ladd McConkey",
+   "line": 66.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Quentin Johnston",
+   "line": 44.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Omarion Hampton",
+   "line": 9.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Derius Davis",
+   "line": 13.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Keaton Mitchell",
+   "line": 3.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kyle Juszczyk",
+   "line": 5.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Keenan Allen",
+   "line": 3.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Quentin Johnston",
+   "line": 2.5,
+   "over": -175,
+   "under": 135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Christian McCaffrey",
+   "line": 3.5,
+   "over": -145,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Mike Evans",
+   "line": 3.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Charlie Kolar",
+   "line": 1.5,
+   "over": 135,
+   "under": -170
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ladd McConkey",
+   "line": 5.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Deebo Samuel",
+   "line": 3.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "George Kittle",
+   "line": 4.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Omarion Hampton",
+   "line": 1.5,
+   "over": -150,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Oronde Gadsden II",
+   "line": 1.5,
+   "over": 145,
+   "under": -190
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "David Njoku",
+   "line": 2.5,
+   "over": -140,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Derius Davis",
+   "line": 1.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Keaton Mitchell",
+   "line": 1.5,
+   "over": 170,
+   "under": -240
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kyle Juszczyk",
+   "line": 0.5,
+   "over": -210,
+   "under": 150
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Omarion Hampton",
+   "line": 15.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Christian McCaffrey",
+   "line": 14.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Brock Purdy",
+   "line": 3.5,
+   "over": -140,
+   "under": 110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Justin Herbert",
+   "line": 4.5,
+   "over": -140,
+   "under": 105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Kaelon Black",
+   "line": 7.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Brock Purdy",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Justin Herbert",
+   "line": 25.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Deebo Samuel",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Omarion Hampton",
+   "line": 55.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Christian McCaffrey",
+   "line": 63.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Keaton Mitchell",
+   "line": 4.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Kaelon Black",
+   "line": 34.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": []
+}

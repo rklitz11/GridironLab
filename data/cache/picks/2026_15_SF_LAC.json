@@ -1,0 +1,29 @@
+{
+ "game_id": "2026_15_SF_LAC",
+ "locked_at": "2026-12-18T00:28:02.950Z",
+ "lines_fetched_at": "2026-12-18T00:28:00.085Z",
+ "lines_checked": 40,
+ "bets": [
+  {
+   "name": "Derius Davis",
+   "pos": "WR",
+   "team": "LAC",
+   "stat": "receptions",
+   "line": 1.5,
+   "over": false,
+   "price": -135,
+   "model": 0.7682038834951457,
+   "book": 0.5407914020517831,
+   "chance": 0.5886570579101944,
+   "w": 0.2104794580957613,
+   "edge": 0.2274124814433625,
+   "proj": 0.7943617021276596,
+   "ev": 0.024699323028856912,
+   "breakeven": 0.574468085106383,
+   "tier": "lean",
+   "units": 0.5,
+   "top": false,
+   "news": true
+  }
+ ]
+}
