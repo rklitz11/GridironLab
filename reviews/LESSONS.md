@@ -60,3 +60,15 @@ Re-test after week 13 on the locked picks: Top plays vs the rest, pick #3 vs #1�
 - Up to 6 picks per game: picks 4–6 only when they are Bets with a 62%+ blended chance. Walk-forward weeks 11–13 (31 games): extras 4–1 (+2.2u). At a 55–60% bar, weeks 11–12 extras were 20–19, so the bar stays at 62%.
 - No cap on picks of the same stat and side (the user wants every solid line, even if several are receptions unders). One pick per player stays.
 - **Tested, not adopted:** a separate blend weight per stat and side, to lean toward the props the model has read best. Walk-forward weeks 11–13 it did worse: 59–34 (+9.6u) against 61–32 (+15.9u) with one weight. Per kind of prop there are still only 12–266 graded lines, and the per-kind weights swing (receiving yards over 1.00 raw, rushing yards under 0.07). The code is in (`STAT_WEIGHTS` in rules.mjs); re-test each week and turn it on once it beats one weight walk-forward.
+
+## Dec 19 (interactive): review of every posted pick, weeks 11–15
+
+`pipeline/experiments/posted-review.mjs` grades every locked pick from the box scores (flat 1u so groups compare).
+- All posted: 85–77 (52%, need 54%), −6.0u. Weeks 11–12 (old rules) 45–35, +5.6u; weeks 13–15 (Dec 1 rules) 40–42, −11.6u (week 13 +1.8u, week 14 −12.3u).
+- Under the Dec 1 rules the bigger the claimed edge, the worse: chance-minus-need 6+ pts 5–9, 3–6 pts 10–17, under 3 pts 25–16. Top plays 2–4. Big-gap ("news") picks 32–37. TEs 10–3, WRs 7–14 (small groups).
+- Every graded line, model's side: weeks 11–12 57% (+7% ROI), weeks 13–15 50% (−7% ROI, about the vig). Fitting the blend weight on weeks 13–15 alone gives w ≈ 0.00: in those weeks the model added nothing to Hard Rock's own price. The 71% back-test of Dec 1 did not hold up; it was fit and scored on weeks 11–12, whose stored projections may have been refreshed after the games (posted vs stored projections differ ~3%).
+- Conclusion: so far the projections do not beat Hard Rock prop prices. Judge future changes on locked picks only.
+
+**Changed** (rules.mjs): the blend weight refits from all graded lines each update (now ~0.22), so most lines no longer clear the price. Each game still shows 3 picks, but a pick that doesn't clear the price is a **Read** (no stake, graded as if 1u) instead of a Bet. Top play = a Bet with a 68%+ chance (rare now). Several picks per player allowed (never both sides of one line). Prices −101 to −250 only. New **parlay picker** on the board: the most likely 2- and 3-leg parlays across different games, with combined chance, price and expected return.
+
+Next idea worth testing: line shopping. Pull the same props from several books and bet Hard Rock only where its line is off the consensus; that is a source of edge that doesn't depend on out-projecting the market.

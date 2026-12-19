@@ -122,7 +122,6 @@ export function kickoffMs(g) {
 export const PICKS_PER_GAME = 3;     // always up to 3 when there are qualifying lines
 export const MAX_PICKS = 6;          // more when the extra lines are strong too (user, Dec 10)
 export const EXTRA_CHANCE = 0.62;    // an extra pick past the 3rd must be a Bet with at least this chance (weeks 11–12: extras at 0.55–0.60 went 20–19, 6–7)
-export const SAME_KIND = Infinity;   // no cap on picks of the same stat and side when they're all good (user, Dec 10)
 export let STAT_WEIGHTS = false;     // per stat-and-side blend weight (learn.mjs). Off: walk-forward weeks 11–13 it did worse (59–34 +9.6u vs 61–32 +15.9u with one weight). Re-test weekly.
 export const setStatWeights = v => { STAT_WEIGHTS = v; };
 export const BET_MIN_EV = 0.04;     // blended expected return for a 1u Bet; below it (but above 0) a ½u Lean
@@ -137,29 +136,58 @@ export function choosePicks(all, learned, byName, normName, payout) {
   const w0 = learned?.lines?.w ?? 0.5;
   const cands = [];
   for (const x of all) {
-    // lean to the kinds of props the model has been right on: per stat-and-side weight when STAT_WEIGHTS is on
-    const w = (STAT_WEIGHTS ? learned?.lines?.byStatSide?.[`${x.stat}:${x.over ? "over" : "under"}`]?.w : undefined) ?? w0;
+    // per stat-and-side weight when STAT_WEIGHTS is on (off: it lost walk-forward)
+    const w = (STAT_WEIGHTS ? learned?.lines?.byStatSide?.[`${x.stat}:${x.over ? 'over' : 'under'}`]?.w : undefined) ?? w0;
     const chance = x.book + w * (x.model - x.book);
     const win = payout(x.price), ev = chance * win - (1 - chance);
-    if (!(ev > 0) || x.price > 0) continue;                                    // positive blended value, minus prices only
+    if (x.price > 0 || x.price < MIN_PRICE) continue;                           // minus prices, nothing worse than -250
     const gap = Math.abs(x.proj - x.line) / Math.max(x.line, 1);
     if (YARD_STATS.has(x.stat) && gap < YARD_GAP) continue;                     // rule 2: yardage needs a 12%+ gap
     const row = byName.get(normName(x.name));
     if (!x.over && row?.adj?.leadFavRb && (x.stat === 'carries' || x.stat === 'rushing_yards')) continue; // rule 6
-    const tier = ev >= BET_MIN_EV ? 'bet' : 'lean', units = tier === 'bet' ? 1 : 0.5;
+    // Dec 19: the model's side has to clear Hard Rock's price after blending to be staked. A line that doesn't is a
+    // "Read" (no stake, graded as if 1u): the model's view of the game, shown so each game keeps its 3 picks.
+    const tier = ev >= BET_MIN_EV ? 'bet' : ev > 0 ? 'lean' : 'read', units = tier === 'bet' ? 1 : tier === 'lean' ? 0.5 : 1;
     const pl = x.hit == null ? (x.act != null ? 0 : null) : x.hit ? units * win : -units;
-    cands.push({ ...x, chance, w, ev, breakeven: 1 / (1 + win), tier, units, pl, top: chance >= TOP_CHANCE, news: x.edge > NEWS_EDGE });
+    cands.push({ ...x, chance, w, ev, breakeven: 1 / (1 + win), tier, units, pl, top: tier === 'bet' && chance >= TOP_CHANCE, news: x.edge > NEWS_EDGE });
   }
-  // one pick per player: several on one player are one bet on his role (week 12: three Mac Jones unders)
-  cands.sort((a, b) => b.chance - a.chance);
-  const seen = new Set(), out = [];
-  const kinds = {};
+  // Several picks on one player are allowed (user, Dec 19), but never both sides of one line.
+  cands.sort((a, b) => TIER_RANK[a.tier] - TIER_RANK[b.tier] || b.chance - a.chance);
+  const out = [], seen = new Set();
   for (const c of cands) {
-    const k = normName(c.name), kind = `${c.stat}|${c.over}`;
-    if (seen.has(k) || (kinds[kind] ?? 0) >= SAME_KIND) continue;
+    const k = `${normName(c.name)}|${c.stat}`;
+    if (seen.has(k)) continue;
     if (out.length >= PICKS_PER_GAME && !(c.tier === 'bet' && c.chance >= EXTRA_CHANCE)) continue;
-    seen.add(k); kinds[kind] = (kinds[kind] ?? 0) + 1; out.push(c);
+    seen.add(k); out.push(c);
     if (out.length === MAX_PICKS) break;
+  }
+  return out;
+}
+const TIER_RANK = { bet: 0, lean: 1, read: 2 };
+export const MIN_PRICE = -250;
+
+/**
+ * Parlay picker: 2- and 3-leg parlays from picks in different games (legs in one game move together, so they're
+ * left out), highest combined chance first, each leg used once. Chance multiplies the legs' blended chances.
+ */
+export function parlays(picks, payout, { twos = 2, threes = 1 } = {}) {
+  const legs = picks.filter(x => x.chance != null && x.price < 0).sort((a, b) => b.chance - a.chance).slice(0, 12);
+  const dec = x => 1 + payout(x.price);
+  const make = ls => { const d = ls.reduce((a, x) => a * dec(x), 1), c = ls.reduce((a, x) => a * x.chance, 1);
+    return { legs: ls, dec: d, price: d >= 2 ? Math.round((d - 1) * 100) : -Math.round(100 / (d - 1)), chance: c, need: 1 / d, ev: c * d - 1 }; };
+  const combos = [];
+  for (let i = 0; i < legs.length; i++) for (let j = i + 1; j < legs.length; j++) {
+    if (legs[i].gid === legs[j].gid) continue;
+    combos.push(make([legs[i], legs[j]]));
+    for (let k = j + 1; k < legs.length; k++) if (legs[k].gid !== legs[i].gid && legs[k].gid !== legs[j].gid) combos.push(make([legs[i], legs[j], legs[k]]));
+  }
+  const used = new Set(), out = [];
+  for (const n of [[2, twos], [3, threes]]) {
+    let got = 0;
+    for (const c of combos.filter(c => c.legs.length === n[0]).sort((a, b) => b.chance - a.chance)) {
+      if (got >= n[1] || c.legs.some(l => used.has(l))) continue;
+      c.legs.forEach(l => used.add(l)); out.push(c); got++;
+    }
   }
   return out;
 }
@@ -171,7 +199,7 @@ export function splits(picks) {
     Side: x => (x.over ? 'Over' : 'Under'),
     Position: x => x.pos,
     Price: x => (x.price > 0 ? 'Plus money' : 'Minus money'),
-    Tier: x => ({ bet: 'Bet', lean: 'Lean', check: 'Check (if bet)' })[x.tier],
+    Tier: x => ({ bet: 'Bet', lean: 'Lean', check: 'Check (if bet)', read: 'Read (if bet)' })[x.tier],
   };
   const out = {};
   for (const [name, f] of Object.entries(grp)) {

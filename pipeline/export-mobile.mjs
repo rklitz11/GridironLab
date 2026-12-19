@@ -7,7 +7,7 @@ import path from 'node:path';
 import { OUT } from './lib/config.mjs';
 import { loadPlayers, calibRows, buildCalib, buildPicks, valueLines, normName, STATS, MIN_EDGE, MAX_EDGE, payout } from './lib/picks.mjs';
 import { CACHE, ROOT, isTdGame, TD_EXTRA_GAMES } from './lib/config.mjs';
-import { anchorSheet, checkNote, readLock, writeLock, gradeLocked, kickoffMs, YARD_GAP, choosePicks, splits, PICKS_PER_GAME, MAX_PICKS, EXTRA_CHANCE, BET_MIN_EV, TOP_CHANCE } from './lib/rules.mjs';
+import { anchorSheet, checkNote, readLock, writeLock, gradeLocked, kickoffMs, YARD_GAP, choosePicks, parlays, MIN_PRICE, splits, PICKS_PER_GAME, MAX_PICKS, EXTRA_CHANCE, BET_MIN_EV, TOP_CHANCE } from './lib/rules.mjs';
 import { fitLearned, lineRows } from './lib/learn.mjs';
 
 // Player sheet for a game, with data/overrides.json applied: players listed there are Out for that game.
@@ -51,8 +51,8 @@ const picks = buildPicks(players, liveCalib, season, g => !g.stats && (PICK_SCOP
 
 // Value vs Hard Rock: saved prop lines (pipeline/props.mjs) against the model, graded once games finish.
 // Each game gets up to 3 picks (Bet or Lean; weeks 11–12 also had Checks) and graded picks add to a season record in units.
-const value = {}, record = { bet: { w: 0, l: 0, pl: 0 }, lean: { w: 0, l: 0, pl: 0 }, check: { w: 0, l: 0, pl: 0 } };
-const TIER_ORDER = { bet: 0, lean: 1, check: 2 };
+const value = {}, record = { bet: { w: 0, l: 0, pl: 0 }, lean: { w: 0, l: 0, pl: 0 }, check: { w: 0, l: 0, pl: 0 }, read: { w: 0, l: 0, pl: 0 } };
+const TIER_ORDER = { bet: 0, lean: 1, check: 2, read: 3 };
 
 // Season-average trends: the back-test's top 4 per game hit about 73%; the rest add little.
 const TREND_CALLS = 4;
@@ -153,7 +153,8 @@ function picksBlock(list, g) {
 }
 
 // One line of the bet list: what to bet at Hard Rock, the tier and stake, and why.
-const TIER_LABEL = { bet: 'Bet', lean: 'Lean', check: 'Check' };
+const TIER_LABEL = { bet: 'Bet', lean: 'Lean', check: 'Check', read: 'Read' };
+const NOSTAKE = t => t === 'check' || t === 'read';
 const fmtPrice = p => (p > 0 ? `+${p}` : `${p}`);
 const fmtU = u => `${u > 0 ? '+' : u < 0 ? '−' : ''}${(Math.round(Math.abs(u) * 100) / 100).toFixed(2).replace(/\.?0+$/, '') || '0'}u`;
 function betRow(x, showGame) {
@@ -161,10 +162,10 @@ function betRow(x, showGame) {
   const stat = STATS[x.stat]?.label || x.stat;
   const pr = ['receptions', 'carries', 'completions', 'attempts'].includes(x.stat) ? f1(x.proj) : f0(x.proj);
   const where = showGame && g ? `${g.away}@${g.home} ${g.done ? 'final' : kick(g).t.replace(' ET', '')} · ` : '';
-  const right = x.act == null ? `<span class="ev">+${Math.round(x.ev * 100)}%</span><span class="evl">exp. return</span>`
-    : x.hit == null ? '<span>Push</span>' : `<span class="${x.hit ? 'up' : 'down'}">${x.hit ? 'Hit' : 'Miss'}</span><span class="evl">${x.tier === 'check' ? 'if bet ' : ''}${fmtU(x.pl)}</span>`;
+  const right = x.act == null ? `<span class="ev">${x.ev >= 0 ? '+' : '−'}${Math.abs(Math.round(x.ev * 100))}%</span><span class="evl">exp. return</span>`
+    : x.hit == null ? '<span>Push</span>' : `<span class="${x.hit ? 'up' : 'down'}">${x.hit ? 'Hit' : 'Miss'}</span><span class="evl">${NOSTAKE(x.tier) ? 'if bet ' : ''}${fmtU(x.pl)}</span>`;
   return `<li class="bet ${x.tier}">
-    ${x.top ? '<span class="topplay">Top play</span>' : ''}<span class="tier">${TIER_LABEL[x.tier]}${x.tier === 'check' ? '' : `<small>${x.units === 1 ? '1u' : '½u'}</small>`}</span>
+    ${x.top ? '<span class="topplay">Top play</span>' : ''}<span class="tier">${TIER_LABEL[x.tier]}${NOSTAKE(x.tier) ? (x.tier === 'read' ? '<small>no stake</small>' : '') : `<small>${x.units === 1 ? '1u' : '½u'}</small>`}</span>
     <span class="what"><b>${esc(x.name)}</b> <span class="pos">${x.pos}</span><span class="slip">${x.over ? 'Over' : 'Under'} ${x.line} ${stat} <span class="px">${fmtPrice(x.price)}</span></span>
       <span class="why">${where}${x.chance != null ? `chance ${Math.round(x.chance * 100)}%` : `model ${Math.round(x.model * 100)}%`} · need ${Math.round(x.breakeven * 100)}% · proj ${pr}${x.act != null ? ` · actual ${x.act}` : ''}${x.tier === 'check' ? ` · ${checkNote(x)}` : ''}${x.news ? ' · big gap vs the book: confirm role/injury news first' : ''}</span></span>
     <span class="conf">${right}</span></li>`;
@@ -188,14 +189,18 @@ function boardBlock(w) {
   const live = vs.filter(v => !v.game.done && started(v.game)).length;
   const openAll = vs.filter(v => !started(v.game)).flatMap(v => v.bets).sort((a, b) => (b.top ? 1 : 0) - (a.top ? 1 : 0) || (b.chance ?? b.model) - (a.chance ?? a.model));
   const open = openAll.filter(x => x.tier !== 'check'), checks = openAll.filter(x => x.tier === 'check');
-  const graded = vs.filter(v => v.game.done).flatMap(v => v.bets).filter(x => x.tier !== 'check');
+  const graded = vs.filter(v => v.game.done).flatMap(v => v.bets).filter(x => !NOSTAKE(x.tier));
+  const reads = vs.filter(v => v.game.done).flatMap(v => v.bets).filter(x => x.tier === 'read' && x.hit != null);
+  const pks = parlays(openAll.filter(x => x.tier !== 'check'), payout);
   const w_ = graded.filter(x => x.hit === true).length, l_ = graded.filter(x => x.hit === false).length, pl = graded.reduce((a, x) => a + (x.pl || 0), 0);
   const pending = allGames.filter(g => g.week === w && !g.done && !value[g.game_id]).length;
   return `<section class="board"><h3>Bet board <span>Hard Rock · best first</span></h3>
   ${open.length ? `<ul>${open.map(x => betRow(x, true)).join('')}</ul>` : `<p class="vnote">${vs.some(v => !started(v.game)) ? 'No open line clears the price.' : 'No open games with lines yet.'}${live ? ` ${live} game${live > 1 ? 's' : ''} already kicked off, graded once the box score is in.` : ''}</p>`}
+  ${pks.length ? `<div class="parlays"><h4>Parlay picker</h4>${pks.map(p => `<div class="pk"><p class="pkh"><b>${p.legs.length}-leg</b> · pays ${fmtPrice(p.price)} · chance ${Math.round(p.chance * 100)}% · need ${Math.round(p.need * 100)}% · <span class="${p.ev >= 0 ? 'up' : 'down'}">exp. return ${p.ev >= 0 ? '+' : '−'}${Math.abs(Math.round(p.ev * 100))}%</span></p><ul>${p.legs.map(l => { const g = value[l.gid]?.game; return `<li>${esc(l.name)} ${l.over ? 'Over' : 'Under'} ${l.line} ${STATS[l.stat]?.label || l.stat} <span class="px">${fmtPrice(l.price)}</span> <span class="muted">${g ? `${g.away}@${g.home}` : ''} · ${Math.round(l.chance * 100)}%</span></li>`; }).join('')}</ul></div>`).join('')}<p class="vnote">The most likely 2- and 3-leg combos from the board, one leg per game (legs from one game rise and fall together). Chance multiplies the legs' chances. A parlay multiplies Hard Rock's edge too: when "exp. return" is negative, the price doesn't cover the risk.</p></div>` : ''}
   ${checks.length ? `<details class="more"><summary>Check news first (${checks.length})</summary><ul>${checks.map(x => betRow(x, true)).join('')}</ul></details>` : ''}
   ${graded.length ? `<p class="wkres">This week so far (bets + leans): ${w_}–${l_} · <span class="${pl >= 0 ? 'up' : 'down'}">${fmtU(pl)}</span></p>` : ''}
-  <p class="vnote">${PICKS_PER_GAME} picks per game, up to ${MAX_PICKS} when the extras are Bets with a ${Math.round(EXTRA_CHANCE * 100)}%+ chance; one per player, best chance first. No cap on how many of one kind of prop, if they are all good. The header panel shows how each kind of prop has done. "Chance" is the model's chance blended with Hard Rock's own odds (vig removed), at the weight that has scored best on graded lines (now ${Math.round(learned.lines.w * 100)}% model). <b>Bet</b> = ${Math.round(BET_MIN_EV * 100)}%+ expected return at Hard Rock's price (1 unit); <b>Lean</b> = positive but smaller (½ unit). <b>Top play</b> = chance ${Math.round(TOP_CHANCE * 100)}%+. Minus-money prices only; yardage props need the projection ${Math.round(YARD_GAP * 100)}%+ from the line; no rushing unders on the lead back of a team favored by 3+. Player projections use Vegas team totals. Picks are locked when posted and graded as posted. "Need" is the break-even win rate at that price.${pending ? ` ${pending} more game${pending > 1 ? 's' : ''} get lines about 3 hours before kickoff.` : ''}</p></section>`;
+  ${reads.length ? `<p class="wkres">Reads (no stake): ${reads.filter(x => x.hit).length}–${reads.filter(x => !x.hit).length}</p>` : ''}
+  <p class="vnote">${PICKS_PER_GAME} picks per game, best chance first, up to ${MAX_PICKS} when the extras are Bets with a ${Math.round(EXTRA_CHANCE * 100)}%+ chance. A player can have more than one pick. "Chance" blends the model's chance with Hard Rock's own odds (vig removed), at the weight that has scored best on graded lines: now ${Math.round(learned.lines.w * 100)}% model, refit every update. <b>Bet</b> = ${Math.round(BET_MIN_EV * 100)}%+ expected return at Hard Rock's price (1 unit); <b>Lean</b> = positive but smaller (½ unit); <b>Read</b> = the model's lean that doesn't clear the price: no stake, graded as if 1u. <b>Top play</b> = a Bet with a ${Math.round(TOP_CHANCE * 100)}%+ chance. Prices from −101 to ${MIN_PRICE}; yardage props need the projection ${Math.round(YARD_GAP * 100)}%+ from the line; no rushing unders on the lead back of a team favored by 3+. Player projections use Vegas team totals. Picks are locked when posted and graded as posted. "Need" is the break-even win rate at that price.${pending ? ` ${pending} more game${pending > 1 ? 's' : ''} get lines about 3 hours before kickoff.` : ''}</p></section>`;
 }
 
 // Best TD chances: the week's 10 players most likely to score a rushing or receiving TD in Sunday and Monday games.
@@ -382,6 +387,13 @@ footer { font-size: 12px; color: var(--muted); }
 .vsub { margin: 8px 0 4px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--warn); }
 .vnote { margin: 6px 0 0; font-size: 11px; color: var(--muted); }
 .record { font-size: 12px; color: var(--fg2); }
+.parlays { margin-top: 12px; border-top: 1px dashed var(--line); padding-top: 10px; display: grid; gap: 8px; }
+.parlays h4 { margin: 0; font: 700 12px/1 var(--body); text-transform: uppercase; letter-spacing: .08em; color: var(--warn); }
+.parlays .pk { background: var(--bg); border-radius: 8px; padding: 8px 10px; }
+.parlays .pkh { margin: 0 0 4px; font-size: 12px; color: var(--fg2); }
+.parlays ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; font-size: 13px; }
+.parlays .muted { color: var(--muted); font-size: 11px; }
+li.bet.read .tier { border: 1px solid var(--line); color: var(--muted); }
 .splits { margin-top: 8px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 0 12px; }
 .splits summary { padding: 9px 0; font-size: 12px; font-weight: 600; color: var(--turf); cursor: pointer; }
 .splits .sg { display: grid; gap: 2px; padding-bottom: 8px; }
@@ -438,7 +450,7 @@ li.bet .evl { font: 500 10px var(--body); color: var(--muted); }
 <header>
   <h1>Gridiron <span>Lab</span></h1>
   <p>${season} season · updated ${esc(stamp)} ET · tap a game for player projections</p>
-  ${['bet', 'lean', 'check'].some(k => record[k].w + record[k].l) ? `<p class="record">Season vs Hard Rock: Bets ${record.bet.w}–${record.bet.l} <span class="${record.bet.pl >= 0 ? 'up' : 'down'}">${fmtU(record.bet.pl)}</span> · Leans ${record.lean.w}–${record.lean.l} <span class="${record.lean.pl >= 0 ? 'up' : 'down'}">${fmtU(record.lean.pl)}</span> · Checks ${record.check.w}–${record.check.l} <span class="${record.check.pl >= 0 ? 'up' : 'down'}">${fmtU(record.check.pl)}</span></p>` : ''}
+  ${['bet', 'lean', 'check'].some(k => record[k].w + record[k].l) ? `<p class="record">Season vs Hard Rock: Bets ${record.bet.w}–${record.bet.l} <span class="${record.bet.pl >= 0 ? 'up' : 'down'}">${fmtU(record.bet.pl)}</span> · Leans ${record.lean.w}–${record.lean.l} <span class="${record.lean.pl >= 0 ? 'up' : 'down'}">${fmtU(record.lean.pl)}</span> · Checks ${record.check.w}–${record.check.l} <span class="${record.check.pl >= 0 ? 'up' : 'down'}">${fmtU(record.check.pl)}</span>${record.read.w + record.read.l ? ` · Reads ${record.read.w}–${record.read.l} <span class="${record.read.pl >= 0 ? 'up' : 'down'}">${fmtU(record.read.pl)}</span> if bet` : ''}</p>` : ''}
   ${posted.length ? `<details class="splits"><summary>Where it wins and misses (${posted.filter(x => x.hit != null).length} graded picks)</summary>${Object.entries(split).map(([name, rows]) => `<div class="sg"><h4>${name}</h4>${rows.map(([k, r]) => `<p><span>${esc(k)}</span><span>${r.w}–${r.l}</span><span>${Math.round((100 * r.w) / (r.w + r.l || 1))}%</span><span class="${r.pl >= 0 ? 'up' : 'down'}">${fmtU(r.pl)}</span></p>`).join('')}</div>`).join('')}<p class="vnote">Every pick as posted, Checks counted as if bet. Small groups swing a lot: read a split only once it has 30+ picks.</p></details>` : ''}
 </header>
 <nav class="weeks" aria-label="Choose week">${weeks.map(w => `<a href="#w${w}" data-w="${w}" class="${w === currentWeek ? 'cur' : ''}">${w}</a>`).join('')}</nav>

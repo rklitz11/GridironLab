@@ -145,7 +145,7 @@ export function valueLines(props, sheet, calib, eligible = () => true) {
 //   check — a gap above MAX_EDGE: often news the model has not seen (injury, new role); confirm before betting
 //   pass  — everything else
 export const BET_EV = 0.10, LEAN_EV = 0.04;
-export const UNITS = { bet: 1, lean: 0.5, check: 1 };
+export const UNITS = { bet: 1, lean: 0.5, check: 1, read: 1 };
 export const payout = price => (price > 0 ? price / 100 : 100 / -price);
 export function betInfo(v) {
   const win = payout(v.price), ev = v.model * win - (1 - v.model), breakeven = 1 / (1 + win);
