@@ -1,0 +1,426 @@
+{
+ "game_id": "2026_15_CLE_NYG",
+ "event_id": "1cb23c83ae4af84cffcdae6b31d06e83",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-20T17:11:48.474Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "J.J. McCarthy",
+   "line": 29.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Shedeur Sanders",
+   "line": 31.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "J.J. McCarthy",
+   "line": 16.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Shedeur Sanders",
+   "line": 19.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "J.J. McCarthy",
+   "line": 213.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Shedeur Sanders",
+   "line": 219.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Malik Nabers",
+   "line": 64.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "KC Concepcion",
+   "line": 50.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Cam Skattebo",
+   "line": 6.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tyrone Tracy Jr.",
+   "line": 8.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Malachi Fields",
+   "line": 29.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Isaiah Likely",
+   "line": 50.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Harold Fannin Jr.",
+   "line": 49.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Denzel Boston",
+   "line": 31.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Dylan Sampson",
+   "line": 26.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Xavier Gipson",
+   "line": 3.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jerry Jeudy",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Theo Johnson",
+   "line": 3.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "KC Concepcion",
+   "line": 4.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Cam Skattebo",
+   "line": 1.5,
+   "over": 160,
+   "under": -225
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Isaiah Likely",
+   "line": 4.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tyrone Tracy Jr.",
+   "line": 1.5,
+   "over": 130,
+   "under": -170
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Malachi Fields",
+   "line": 2.5,
+   "over": 115,
+   "under": -150
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Harold Fannin Jr.",
+   "line": 4.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Malik Nabers",
+   "line": 5.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Denzel Boston",
+   "line": 2.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Dylan Sampson",
+   "line": 3.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Xavier Gipson",
+   "line": 0.5,
+   "over": -150,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jerry Jeudy",
+   "line": 1.5,
+   "over": -155,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Theo Johnson",
+   "line": 0.5,
+   "over": -145,
+   "under": 110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Cam Skattebo",
+   "line": 13.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Raheim Sanders",
+   "line": 13.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Dylan Sampson",
+   "line": 6.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Tyrone Tracy Jr.",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Cam Skattebo",
+   "line": 51.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Shedeur Sanders",
+   "line": 28.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "J.J. McCarthy",
+   "line": 12.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Dylan Sampson",
+   "line": 24.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Raheim Sanders",
+   "line": 48.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Cam Skattebo",
+   "price": 140
+  },
+  {
+   "player": "Malik Nabers",
+   "price": 195
+  },
+  {
+   "player": "Thomas Fidone",
+   "price": 1750
+  },
+  {
+   "player": "Jerry Jeudy",
+   "price": 600
+  },
+  {
+   "player": "Zaire Mitchell-Paden",
+   "price": 4000
+  },
+  {
+   "player": "Dylan Sampson",
+   "price": 300
+  },
+  {
+   "player": "Malachi Corley",
+   "price": 1750
+  },
+  {
+   "player": "Carsen Ryan",
+   "price": 4000
+  },
+  {
+   "player": "Shedeur Sanders",
+   "price": 375
+  },
+  {
+   "player": "Malachi Fields",
+   "price": 425
+  },
+  {
+   "player": "Blake Whiteheart",
+   "price": 2250
+  },
+  {
+   "player": "J.J. McCarthy",
+   "price": 650
+  },
+  {
+   "player": "Xavier Gipson",
+   "price": 800
+  },
+  {
+   "player": "Harold Fannin Jr.",
+   "price": 250
+  },
+  {
+   "player": "Jalin Hyatt",
+   "price": 1750
+  },
+  {
+   "player": "Devin Singletary",
+   "price": 1750
+  },
+  {
+   "player": "Theo Johnson",
+   "price": 1200
+  },
+  {
+   "player": "Tylan Wallace",
+   "price": 1400
+  },
+  {
+   "player": "KC Concepcion",
+   "price": 275
+  },
+  {
+   "player": "Tyrone Tracy Jr.",
+   "price": 400
+  },
+  {
+   "player": "Isaiah Likely",
+   "price": 185
+  },
+  {
+   "player": "Chris Manhertz",
+   "price": 4000
+  },
+  {
+   "player": "Denzel Boston",
+   "price": 275
+  },
+  {
+   "player": "Raheim Sanders",
+   "price": 180
+  },
+  {
+   "player": "Patrick Ricard",
+   "price": 4000
+  },
+  {
+   "player": "Jameis Winston",
+   "price": 260
+  }
+ ]
+}

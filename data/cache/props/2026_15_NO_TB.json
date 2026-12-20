@@ -1,0 +1,446 @@
+{
+ "game_id": "2026_15_NO_TB",
+ "event_id": "e15a91cebf3480ff0b93b4fbacb09797",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-20T17:11:49.063Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Baker Mayfield",
+   "line": 30.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Spencer Rattler",
+   "line": 32.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Spencer Rattler",
+   "line": 19.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Baker Mayfield",
+   "line": 19.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Spencer Rattler",
+   "line": 208.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Baker Mayfield",
+   "line": 231.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Emeka Egbuka",
+   "line": 43.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ted Hurst III",
+   "line": 42.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Travis Etienne Jr.",
+   "line": 9.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chris Olave",
+   "line": 71.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chris Godwin",
+   "line": 23.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jordyn Tyson",
+   "line": 35.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Devaughn Vele",
+   "line": 28.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jalen McMillan",
+   "line": 14.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Cade Otton",
+   "line": 31.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Noah Fant",
+   "line": 6.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Juwan Johnson",
+   "line": 26.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Audric Estime",
+   "line": 0.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Josh Williams",
+   "line": 14.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Sean Tucker",
+   "line": 6.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Emeka Egbuka",
+   "line": 4.5,
+   "over": 125,
+   "under": -165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Travis Etienne Jr.",
+   "line": 1.5,
+   "over": -165,
+   "under": 125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chris Godwin",
+   "line": 2.5,
+   "over": -165,
+   "under": 125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Noah Fant",
+   "line": 1.5,
+   "over": 145,
+   "under": -200
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jalen McMillan",
+   "line": 1.5,
+   "over": 105,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jordyn Tyson",
+   "line": 3.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chris Olave",
+   "line": 5.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Cade Otton",
+   "line": 3.5,
+   "over": 110,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ted Hurst III",
+   "line": 3.5,
+   "over": 130,
+   "under": -175
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Juwan Johnson",
+   "line": 2.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Devaughn Vele",
+   "line": 3.5,
+   "over": 125,
+   "under": -165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Audric Estime",
+   "line": 0.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Josh Williams",
+   "line": 1.5,
+   "over": -150,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Sean Tucker",
+   "line": 1.5,
+   "over": 140,
+   "under": -190
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Sean Tucker",
+   "line": 16.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Travis Etienne Jr.",
+   "line": 12.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Sean Tucker",
+   "line": 69.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Travis Etienne Jr.",
+   "line": 45.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Spencer Rattler",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Baker Mayfield",
+   "line": 14.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Audric Estime",
+   "line": 22.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Josh Williams",
+   "line": 21.5,
+   "over": -120,
+   "under": -110
+  }
+ ],
+ "td": [
+  {
+   "player": "Oscar Delp",
+   "price": 2250
+  },
+  {
+   "player": "Audric Estime",
+   "price": 375
+  },
+  {
+   "player": "Cedric Tillman",
+   "price": 2250
+  },
+  {
+   "player": "Ko Kieft",
+   "price": 4000
+  },
+  {
+   "player": "Kameron Johnson",
+   "price": 4000
+  },
+  {
+   "player": "Sean Tucker",
+   "price": -135
+  },
+  {
+   "player": "Chris Godwin",
+   "price": 350
+  },
+  {
+   "player": "Tez Johnson",
+   "price": 800
+  },
+  {
+   "player": "Ted Hurst III",
+   "price": 230
+  },
+  {
+   "player": "Travis Etienne Jr.",
+   "price": 180
+  },
+  {
+   "player": "Juwan Johnson",
+   "price": 525
+  },
+  {
+   "player": "Josh Williams",
+   "price": 275
+  },
+  {
+   "player": "Noah Fant",
+   "price": 700
+  },
+  {
+   "player": "Baker Mayfield",
+   "price": 475
+  },
+  {
+   "player": "Cade Otton",
+   "price": 300
+  },
+  {
+   "player": "Jordyn Tyson",
+   "price": 400
+  },
+  {
+   "player": "Payne Durham",
+   "price": 3000
+  },
+  {
+   "player": "Alvin Kamara",
+   "price": 1100
+  },
+  {
+   "player": "Chris Olave",
+   "price": 195
+  },
+  {
+   "player": "Jalen McMillan",
+   "price": 425
+  },
+  {
+   "player": "Emeka Egbuka",
+   "price": 165
+  },
+  {
+   "player": "Spencer Rattler",
+   "price": 475
+  },
+  {
+   "player": "Devaughn Vele",
+   "price": 375
+  },
+  {
+   "player": "Bauer Sharp",
+   "price": 1400
+  },
+  {
+   "player": "Zamir White",
+   "price": 4000
+  }
+ ]
+}

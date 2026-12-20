@@ -1,0 +1,466 @@
+{
+ "game_id": "2026_15_BAL_PIT",
+ "event_id": "2f4b1899c1c278947920e0254b682d90",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-20T17:11:48.159Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Jacoby Brissett",
+   "line": 32.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Mason Rudolph",
+   "line": 29.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Mason Rudolph",
+   "line": 18.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Jacoby Brissett",
+   "line": 21.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Mason Rudolph",
+   "line": 202.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Jacoby Brissett",
+   "line": 234.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Rico Dowdle",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Darnell Washington",
+   "line": 14.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Zay Flowers",
+   "line": 80.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Mark Andrews",
+   "line": 19.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Derrick Henry",
+   "line": 7.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jaylen Warren",
+   "line": 16.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Michael Pittman Jr.",
+   "line": 10.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Matthew Hibner",
+   "line": 10.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Rashod Bateman",
+   "line": 22.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ja'Kobi Lane",
+   "line": 19.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Josh Cuevas",
+   "line": 12.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Germie Bernard",
+   "line": 19.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Justice Hill",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Pat Freiermuth",
+   "line": 28.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "DK Metcalf",
+   "line": 49.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jaylen Warren",
+   "line": 2.5,
+   "over": -155,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Derrick Henry",
+   "line": 1.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Matthew Hibner",
+   "line": 1.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Rico Dowdle",
+   "line": 1.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "DK Metcalf",
+   "line": 3.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Justice Hill",
+   "line": 2.5,
+   "over": -140,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Michael Pittman Jr.",
+   "line": 1.5,
+   "over": 135,
+   "under": -175
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Pat Freiermuth",
+   "line": 2.5,
+   "over": -170,
+   "under": 130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ja'Kobi Lane",
+   "line": 1.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Mark Andrews",
+   "line": 2.5,
+   "over": 100,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Germie Bernard",
+   "line": 2.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Rashod Bateman",
+   "line": 1.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Zay Flowers",
+   "line": 5.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Josh Cuevas",
+   "line": 1.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Darnell Washington",
+   "line": 1.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Derrick Henry",
+   "line": 16.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jaylen Warren",
+   "line": 14.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Rico Dowdle",
+   "line": 7.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Mason Rudolph",
+   "line": 6.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Rico Dowdle",
+   "line": 28.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jacoby Brissett",
+   "line": 3.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jaylen Warren",
+   "line": 58.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Derrick Henry",
+   "line": 58.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Justice Hill",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "DK Metcalf",
+   "price": 260
+  },
+  {
+   "player": "Mark Andrews",
+   "price": 475
+  },
+  {
+   "player": "Rashod Bateman",
+   "price": 500
+  },
+  {
+   "player": "Mason Rudolph",
+   "price": 1000
+  },
+  {
+   "player": "Zay Flowers",
+   "price": 195
+  },
+  {
+   "player": "Michael Pittman Jr.",
+   "price": 600
+  },
+  {
+   "player": "Jaylen Warren",
+   "price": 100
+  },
+  {
+   "player": "Rico Dowdle",
+   "price": 300
+  },
+  {
+   "player": "Matthew Hibner",
+   "price": 900
+  },
+  {
+   "player": "Justice Hill",
+   "price": 375
+  },
+  {
+   "player": "Pat Freiermuth",
+   "price": 300
+  },
+  {
+   "player": "Darnell Washington",
+   "price": 475
+  },
+  {
+   "player": "Elijah Sarratt",
+   "price": 2250
+  },
+  {
+   "player": "Rasheen Ali",
+   "price": 4000
+  },
+  {
+   "player": "Josh Cuevas",
+   "price": 1100
+  },
+  {
+   "player": "Max Hurleman",
+   "price": 800
+  },
+  {
+   "player": "Lew Nichols",
+   "price": 4000
+  },
+  {
+   "player": "Robert Tonyan",
+   "price": 4000
+  },
+  {
+   "player": "Ja'Kobi Lane",
+   "price": 550
+  },
+  {
+   "player": "Derrick Henry",
+   "price": -115
+  },
+  {
+   "player": "Roman Wilson",
+   "price": 900
+  },
+  {
+   "player": "Jacoby Brissett",
+   "price": 800
+  },
+  {
+   "player": "Germie Bernard",
+   "price": 450
+  },
+  {
+   "player": "Nick Vannett",
+   "price": 7500
+  }
+ ]
+}

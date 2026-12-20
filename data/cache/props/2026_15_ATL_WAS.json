@@ -1,0 +1,414 @@
+{
+ "game_id": "2026_15_ATL_WAS",
+ "event_id": "5931eee49f5f2656a5344e1388a68816",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-20T17:11:47.991Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Andy Dalton",
+   "line": 32.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Jayden Daniels",
+   "line": 28.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Andy Dalton",
+   "line": 20.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Jayden Daniels",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Andy Dalton",
+   "line": 207.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Jayden Daniels",
+   "line": 215.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Austin Ekeler",
+   "line": 10.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kyle Pitts",
+   "line": 34.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chig Okonkwo",
+   "line": 35.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jahan Dotson",
+   "line": 25.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Bijan Robinson",
+   "line": 27.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Drake London",
+   "line": 79.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Stefon Diggs",
+   "line": 48.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jacory Croskey-Merritt",
+   "line": 2.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Zachariah Branch",
+   "line": 22.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Antonio Williams",
+   "line": 31.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Treylon Burks",
+   "line": 25.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chig Okonkwo",
+   "line": 3.5,
+   "over": -150,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Drake London",
+   "line": 6.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Stefon Diggs",
+   "line": 4.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Bijan Robinson",
+   "line": 3.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kyle Pitts",
+   "line": 3.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jahan Dotson",
+   "line": 1.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Austin Ekeler",
+   "line": 2.5,
+   "over": 140,
+   "under": -190
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jacory Croskey-Merritt",
+   "line": 0.5,
+   "over": -220,
+   "under": 160
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Antonio Williams",
+   "line": 2.5,
+   "over": -160,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Zachariah Branch",
+   "line": 2.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Treylon Burks",
+   "line": 1.5,
+   "over": -140,
+   "under": 110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jacory Croskey-Merritt",
+   "line": 15.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Bijan Robinson",
+   "line": 17.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jayden Daniels",
+   "line": 5.5,
+   "over": 105,
+   "under": -130
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jacory Croskey-Merritt",
+   "line": 62.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Austin Ekeler",
+   "line": 17.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jayden Daniels",
+   "line": 28.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Bijan Robinson",
+   "line": 75.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Andy Dalton",
+   "line": 1.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Rachaad White",
+   "line": 9.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Brian Robinson Jr.",
+   "line": 16.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Andy Dalton",
+   "price": 2000
+  },
+  {
+   "player": "Stefon Diggs",
+   "price": 170
+  },
+  {
+   "player": "Rachaad White",
+   "price": 550
+  },
+  {
+   "player": "Van Jefferson",
+   "price": 550
+  },
+  {
+   "player": "Zachariah Branch",
+   "price": 700
+  },
+  {
+   "player": "Colson Yankoff",
+   "price": 2250
+  },
+  {
+   "player": "Austin Ekeler",
+   "price": 450
+  },
+  {
+   "player": "Bijan Robinson",
+   "price": -150
+  },
+  {
+   "player": "Treylon Burks",
+   "price": 400
+  },
+  {
+   "player": "Charlie Woerner",
+   "price": 1100
+  },
+  {
+   "player": "Drake London",
+   "price": 180
+  },
+  {
+   "player": "Jayden Daniels",
+   "price": 250
+  },
+  {
+   "player": "Austin Hooper",
+   "price": 2250
+  },
+  {
+   "player": "Antonio Williams",
+   "price": 250
+  },
+  {
+   "player": "Jacory Croskey-Merritt",
+   "price": -145
+  },
+  {
+   "player": "Ben Sinnott",
+   "price": 1750
+  },
+  {
+   "player": "Khalil Herbert",
+   "price": 2250
+  },
+  {
+   "player": "Chris Blair",
+   "price": 3000
+  },
+  {
+   "player": "Kyle Pitts",
+   "price": 350
+  },
+  {
+   "player": "Jahan Dotson",
+   "price": 650
+  },
+  {
+   "player": "Nick Muse",
+   "price": 4000
+  },
+  {
+   "player": "Chig Okonkwo",
+   "price": 240
+  },
+  {
+   "player": "John Bates",
+   "price": 3000
+  },
+  {
+   "player": "Jaden Bradley",
+   "price": 4000
+  },
+  {
+   "player": "Brian Robinson Jr.",
+   "price": 475
+  }
+ ]
+}

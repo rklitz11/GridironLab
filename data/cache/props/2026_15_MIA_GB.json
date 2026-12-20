@@ -1,0 +1,414 @@
+{
+ "game_id": "2026_15_MIA_GB",
+ "event_id": "99719df35bc2efdcc72096f865ed8841",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-20T17:11:48.967Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Malik Willis",
+   "line": 27.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Jordan Love",
+   "line": 31.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Malik Willis",
+   "line": 16.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Jordan Love",
+   "line": 22.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Jordan Love",
+   "line": 281.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Malik Willis",
+   "line": 181.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Savion Williams",
+   "line": 24.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Matthew Golden",
+   "line": 84.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Christian Watson",
+   "line": 82.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Josh Jacobs",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jonnu Smith",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chris Bell",
+   "line": 24.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Greg Dulcich",
+   "line": 21.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Caleb Douglas",
+   "line": 45.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kevin Coleman Jr.",
+   "line": 16.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jalen Tolbert",
+   "line": 6.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jaylen Wright",
+   "line": 4.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Matthew Golden",
+   "line": 5.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Savion Williams",
+   "line": 2.5,
+   "over": 110,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Josh Jacobs",
+   "line": 3.5,
+   "over": 130,
+   "under": -175
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jonnu Smith",
+   "line": 1.5,
+   "over": -140,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Christian Watson",
+   "line": 4.5,
+   "over": -150,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chris Bell",
+   "line": 2.5,
+   "over": 125,
+   "under": -160
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Greg Dulcich",
+   "line": 2.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Caleb Douglas",
+   "line": 3.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kevin Coleman Jr.",
+   "line": 1.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jalen Tolbert",
+   "line": 0.5,
+   "over": -185,
+   "under": 140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jaylen Wright",
+   "line": 1.5,
+   "over": 135,
+   "under": -185
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Malik Willis",
+   "line": 4.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Josh Jacobs",
+   "line": 18.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Kaytron Allen",
+   "line": 11.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Malik Willis",
+   "line": 27.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Josh Jacobs",
+   "line": 67.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jordan Love",
+   "line": 1.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Savion Williams",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jaylen Wright",
+   "line": 22.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Kaytron Allen",
+   "line": 44.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Chris Brooks",
+   "line": 3.5,
+   "over": -120,
+   "under": -110
+  }
+ ],
+ "td": [
+  {
+   "player": "J. Michael Sturdivant",
+   "price": 2250
+  },
+  {
+   "player": "Greg Dulcich",
+   "price": 450
+  },
+  {
+   "player": "Chris Bell",
+   "price": 500
+  },
+  {
+   "player": "Skyy Moore",
+   "price": 800
+  },
+  {
+   "player": "Jonnu Smith",
+   "price": 325
+  },
+  {
+   "player": "Mark Redman",
+   "price": 800
+  },
+  {
+   "player": "Kaleb Johnson",
+   "price": 1400
+  },
+  {
+   "player": "Jordan Love",
+   "price": 600
+  },
+  {
+   "player": "Justin Joly",
+   "price": 5000
+  },
+  {
+   "player": "Matthew Golden",
+   "price": -140
+  },
+  {
+   "player": "Kevin Coleman Jr.",
+   "price": 750
+  },
+  {
+   "player": "Savion Williams",
+   "price": 300
+  },
+  {
+   "player": "Christian Watson",
+   "price": -140
+  },
+  {
+   "player": "Jalen Reagor",
+   "price": 3000
+  },
+  {
+   "player": "Will Kacmarek",
+   "price": 1750
+  },
+  {
+   "player": "Malik Willis",
+   "price": 350
+  },
+  {
+   "player": "Bo Melton",
+   "price": 1100
+  },
+  {
+   "player": "Chris Brooks",
+   "price": 650
+  },
+  {
+   "player": "Jalen Tolbert",
+   "price": 1600
+  },
+  {
+   "player": "Josh Jacobs",
+   "price": -200
+  },
+  {
+   "player": "Caleb Douglas",
+   "price": 300
+  },
+  {
+   "player": "Jaylen Wright",
+   "price": 350
+  },
+  {
+   "player": "Kaytron Allen",
+   "price": 240
+  },
+  {
+   "player": "Carlos Washington Jr.",
+   "price": 2250
+  },
+  {
+   "player": "Drake Dabney",
+   "price": 2250
+  }
+ ]
+}

@@ -1,0 +1,446 @@
+{
+ "game_id": "2026_15_JAX_HOU",
+ "event_id": "29211b6e78461220a2833184233f70e5",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-20T17:11:48.798Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "C.J. Stroud",
+   "line": 35.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Quinn Ewers",
+   "line": 28.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "C.J. Stroud",
+   "line": 22.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Quinn Ewers",
+   "line": 16.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "C.J. Stroud",
+   "line": 254.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Quinn Ewers",
+   "line": 179.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Marvin Harrison Jr.",
+   "line": 31.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Nico Collins",
+   "line": 67.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Dalton Schultz",
+   "line": 22.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Xavier Hutchinson",
+   "line": 35.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tank Dell",
+   "line": 33.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Woody Marks",
+   "line": 13.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Parker Washington",
+   "line": 50.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jakobi Meyers",
+   "line": 30.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Bhayshul Tuten",
+   "line": 10.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Brenton Strange",
+   "line": 22.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Josh Cameron",
+   "line": 12.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Brian Thomas Jr",
+   "line": 7.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Travis Hunter",
+   "line": 4.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Dalton Schultz",
+   "line": 2.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Nico Collins",
+   "line": 4.5,
+   "over": -150,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tank Dell",
+   "line": 2.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Woody Marks",
+   "line": 2.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Marvin Harrison Jr.",
+   "line": 2.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Xavier Hutchinson",
+   "line": 2.5,
+   "over": -175,
+   "under": 130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Parker Washington",
+   "line": 3.5,
+   "over": -150,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Brenton Strange",
+   "line": 2.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jakobi Meyers",
+   "line": 3.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Bhayshul Tuten",
+   "line": 1.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Josh Cameron",
+   "line": 1.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Brian Thomas Jr",
+   "line": 1.5,
+   "over": 145,
+   "under": -195
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Travis Hunter",
+   "line": 0.5,
+   "over": -210,
+   "under": 150
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Bhayshul Tuten",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Woody Marks",
+   "line": 11.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jawhar Jordan",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "C.J. Stroud",
+   "line": 11.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Woody Marks",
+   "line": 37.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "J.K. Dobbins",
+   "line": 21.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Bhayshul Tuten",
+   "line": 58.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Quinn Ewers",
+   "line": 6.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jawhar Jordan",
+   "line": 29.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "C.J. Stroud",
+   "price": 700
+  },
+  {
+   "player": "Tank Dell",
+   "price": 425
+  },
+  {
+   "player": "Nikko Remigio",
+   "price": 4000
+  },
+  {
+   "player": "Dalton Schultz",
+   "price": 350
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "price": 275
+  },
+  {
+   "player": "Ameer Abdullah",
+   "price": 2000
+  },
+  {
+   "player": "Josh Cameron",
+   "price": 600
+  },
+  {
+   "player": "Woody Marks",
+   "price": 160
+  },
+  {
+   "player": "Brenton Strange",
+   "price": 550
+  },
+  {
+   "player": "J.K. Dobbins",
+   "price": 450
+  },
+  {
+   "player": "Tanner Koziol",
+   "price": 3000
+  },
+  {
+   "player": "Emari Demercado",
+   "price": 2000
+  },
+  {
+   "player": "LeQuint Allen Jr.",
+   "price": 2250
+  },
+  {
+   "player": "Quintin Morris",
+   "price": 4000
+  },
+  {
+   "player": "Brian Thomas Jr",
+   "price": 900
+  },
+  {
+   "player": "Bhayshul Tuten",
+   "price": 130
+  },
+  {
+   "player": "Foster Moreau",
+   "price": 800
+  },
+  {
+   "player": "Travis Hunter",
+   "price": 1100
+  },
+  {
+   "player": "Nico Collins",
+   "price": 145
+  },
+  {
+   "player": "Cade Stover",
+   "price": 900
+  },
+  {
+   "player": "Jakobi Meyers",
+   "price": 400
+  },
+  {
+   "player": "Nate Boerkircher",
+   "price": 900
+  },
+  {
+   "player": "Parker Washington",
+   "price": 275
+  },
+  {
+   "player": "Xavier Hutchinson",
+   "price": 300
+  },
+  {
+   "player": "Quinn Ewers",
+   "price": 1500
+  },
+  {
+   "player": "Brevin Jordan",
+   "price": 800
+  },
+  {
+   "player": "Jawhar Jordan",
+   "price": 400
+  }
+ ]
+}
