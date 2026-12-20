@@ -1,0 +1,418 @@
+{
+ "game_id": "2026_15_DEN_LV",
+ "event_id": "9f507007b9c0a7082c1471a5fa841336",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-20T20:18:15.167Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Fernando Mendoza",
+   "line": 30.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Bo Nix",
+   "line": 33.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Bo Nix",
+   "line": 21.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Fernando Mendoza",
+   "line": 17.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Bo Nix",
+   "line": 234.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Fernando Mendoza",
+   "line": 194.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Brock Bowers",
+   "line": 63.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jaylen Waddle",
+   "line": 44.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "RJ Harvey",
+   "line": 27.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tre Tucker",
+   "line": 29.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Adam Trautman",
+   "line": 7.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jonah Coleman",
+   "line": 8.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Courtland Sutton",
+   "line": 22.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Evan Engram",
+   "line": 19.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ashton Jeanty",
+   "line": 29.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Michael Mayer",
+   "line": 22.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Pat Bryant",
+   "line": 45.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "RJ Harvey",
+   "line": 3.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Pat Bryant",
+   "line": 3.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Michael Mayer",
+   "line": 2.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Courtland Sutton",
+   "line": 2.5,
+   "over": 125,
+   "under": -160
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jonah Coleman",
+   "line": 1.5,
+   "over": 115,
+   "under": -150
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tre Tucker",
+   "line": 2.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ashton Jeanty",
+   "line": 3.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jaylen Waddle",
+   "line": 3.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Adam Trautman",
+   "line": 1.5,
+   "over": 150,
+   "under": -210
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Evan Engram",
+   "line": 2.5,
+   "over": 130,
+   "under": -175
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Brock Bowers",
+   "line": 5.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Fernando Mendoza",
+   "line": 4.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Mike Washington Jr.",
+   "line": 7.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Ashton Jeanty",
+   "line": 12.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jonah Coleman",
+   "line": 17.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Mike Washington Jr.",
+   "line": 26.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "RJ Harvey",
+   "line": 15.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Ashton Jeanty",
+   "line": 43.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Bo Nix",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jonah Coleman",
+   "line": 72.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Fernando Mendoza",
+   "line": 17.5,
+   "over": -120,
+   "under": -110
+  }
+ ],
+ "td": [
+  {
+   "player": "Mike Washington Jr.",
+   "price": 475
+  },
+  {
+   "player": "Troy Franklin",
+   "price": 900
+  },
+  {
+   "player": "Marvin Mims Jr.",
+   "price": 900
+  },
+  {
+   "player": "Pat Bryant",
+   "price": 230
+  },
+  {
+   "player": "Jalen Nailor",
+   "price": 525
+  },
+  {
+   "player": "Adam Prentice",
+   "price": 2250
+  },
+  {
+   "player": "Ashton Jeanty",
+   "price": 135
+  },
+  {
+   "player": "Dylan Laube",
+   "price": 3000
+  },
+  {
+   "player": "Bo Nix",
+   "price": 400
+  },
+  {
+   "player": "Brock Bowers",
+   "price": 130
+  },
+  {
+   "player": "Malik Benson",
+   "price": 2250
+  },
+  {
+   "player": "Nate Adkins",
+   "price": 600
+  },
+  {
+   "player": "Courtland Sutton",
+   "price": 275
+  },
+  {
+   "player": "RJ Harvey",
+   "price": 220
+  },
+  {
+   "player": "Evan Engram",
+   "price": 350
+  },
+  {
+   "player": "Connor Heyward",
+   "price": 2250
+  },
+  {
+   "player": "Ian Thomas",
+   "price": 2250
+  },
+  {
+   "player": "Tre Tucker",
+   "price": 350
+  },
+  {
+   "player": "Jaylen Waddle",
+   "price": 220
+  },
+  {
+   "player": "Fernando Mendoza",
+   "price": 550
+  },
+  {
+   "player": "Dareke Young",
+   "price": 2250
+  },
+  {
+   "player": "Adam Trautman",
+   "price": 700
+  },
+  {
+   "player": "Michael Mayer",
+   "price": 350
+  },
+  {
+   "player": "Jonah Coleman",
+   "price": -145
+  },
+  {
+   "player": "Tyler Badie",
+   "price": 1100
+  },
+  {
+   "player": "Deven Thompkins",
+   "price": 2250
+  }
+ ]
+}

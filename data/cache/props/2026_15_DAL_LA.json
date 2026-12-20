@@ -1,0 +1,434 @@
+{
+ "game_id": "2026_15_DAL_LA",
+ "event_id": "77396e9d565860fbfd05779028223a8a",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-20T20:18:14.996Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Matthew Stafford",
+   "line": 28.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Dak Prescott",
+   "line": 35.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Matthew Stafford",
+   "line": 19.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Dak Prescott",
+   "line": 23.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Matthew Stafford",
+   "line": 228.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Dak Prescott",
+   "line": 260.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "George Pickens",
+   "line": 60.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Colby Parkinson",
+   "line": 26.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Blake Corum",
+   "line": 11.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Javonte Williams",
+   "line": 10.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ryan Flournoy",
+   "line": 30.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kyren Williams",
+   "line": 16.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tutu Atwell",
+   "line": 18.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Konata Mumpfield",
+   "line": 51.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "CeeDee Lamb",
+   "line": 93.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tyler Higbee",
+   "line": 36.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Max Klare",
+   "line": 7.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "CJ Daniels",
+   "line": 11.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Brevyn Spann-Ford",
+   "line": 17.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kyren Williams",
+   "line": 2.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "George Pickens",
+   "line": 4.5,
+   "over": -145,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Blake Corum",
+   "line": 1.5,
+   "over": -145,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tyler Higbee",
+   "line": 3.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ryan Flournoy",
+   "line": 2.5,
+   "over": -160,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Konata Mumpfield",
+   "line": 3.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Javonte Williams",
+   "line": 2.5,
+   "over": 105,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Colby Parkinson",
+   "line": 3.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tutu Atwell",
+   "line": 1.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "CeeDee Lamb",
+   "line": 7.5,
+   "over": 110,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Max Klare",
+   "line": 0.5,
+   "over": -200,
+   "under": 150
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "CJ Daniels",
+   "line": 1.5,
+   "over": 170,
+   "under": -240
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Brevyn Spann-Ford",
+   "line": 2.5,
+   "over": 110,
+   "under": -145
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Kyren Williams",
+   "line": 8.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Blake Corum",
+   "line": 19.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Javonte Williams",
+   "line": 16.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Matthew Stafford",
+   "line": 0.5,
+   "over": 110,
+   "under": -145
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Blake Corum",
+   "line": 94.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Dak Prescott",
+   "line": 10.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Javonte Williams",
+   "line": 59.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Kyren Williams",
+   "line": 36.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jashaun Corbin",
+   "line": 10.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Jack Stoll",
+   "price": 4000
+  },
+  {
+   "player": "Javonte Williams",
+   "price": -170
+  },
+  {
+   "player": "George Pickens",
+   "price": 125
+  },
+  {
+   "player": "KaVontae Turpin",
+   "price": 800
+  },
+  {
+   "player": "Ronnie Rivers",
+   "price": 2250
+  },
+  {
+   "player": "Ryan Flournoy",
+   "price": 375
+  },
+  {
+   "player": "Matthew Stafford",
+   "price": 1100
+  },
+  {
+   "player": "James Mitchell",
+   "price": 4000
+  },
+  {
+   "player": "Jonathan Mingo",
+   "price": 1750
+  },
+  {
+   "player": "Brevyn Spann-Ford",
+   "price": 450
+  },
+  {
+   "player": "Colby Parkinson",
+   "price": 260
+  },
+  {
+   "player": "Max Klare",
+   "price": 500
+  },
+  {
+   "player": "Hunter Luepke",
+   "price": 2250
+  },
+  {
+   "player": "Konata Mumpfield",
+   "price": 200
+  },
+  {
+   "player": "CeeDee Lamb",
+   "price": -110
+  },
+  {
+   "player": "Tutu Atwell",
+   "price": 500
+  },
+  {
+   "player": "Blake Corum",
+   "price": -275
+  },
+  {
+   "player": "CJ Daniels",
+   "price": 525
+  },
+  {
+   "player": "Dak Prescott",
+   "price": 650
+  },
+  {
+   "player": "Kyren Williams",
+   "price": 100
+  },
+  {
+   "player": "Luke Schoonmaker",
+   "price": 1750
+  },
+  {
+   "player": "Xavier Smith",
+   "price": 600
+  },
+  {
+   "player": "Tyler Higbee",
+   "price": 220
+  },
+  {
+   "player": "Jashaun Corbin",
+   "price": 900
+  }
+ ]
+}
