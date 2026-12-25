@@ -1,0 +1,329 @@
+{
+ "game_id": "2026_16_HOU_PHI",
+ "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-25T00:27:41.869Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "C.J. Stroud",
+   "line": 32.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Tanner McKee",
+   "line": 30.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Tanner McKee",
+   "line": 17.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "C.J. Stroud",
+   "line": 20.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "C.J. Stroud",
+   "line": 215.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Tanner McKee",
+   "line": 169.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Woody Marks",
+   "line": 11.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Nico Collins",
+   "line": 53.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Dalton Schultz",
+   "line": 23.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "DeVonta Smith",
+   "line": 56.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Marvin Harrison Jr.",
+   "line": 34.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Xavier Hutchinson",
+   "line": 35.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Makai Lemon",
+   "line": 28.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Dallas Goedert",
+   "line": 26.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Eli Stowers",
+   "line": 10.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Elijah Moore",
+   "line": 7.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tank Bigsby",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Foster Moreau",
+   "line": 1.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kayshon Boutte",
+   "line": 14.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "DeVonta Smith",
+   "line": 4.5,
+   "over": -155,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Xavier Hutchinson",
+   "line": 3.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Woody Marks",
+   "line": 2.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Dalton Schultz",
+   "line": 2.5,
+   "over": -140,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Nico Collins",
+   "line": 4.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Marvin Harrison Jr.",
+   "line": 2.5,
+   "over": -170,
+   "under": 130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Dallas Goedert",
+   "line": 3.5,
+   "over": 130,
+   "under": -175
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Makai Lemon",
+   "line": 3.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Eli Stowers",
+   "line": 1.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Elijah Moore",
+   "line": 1.5,
+   "over": 170,
+   "under": -240
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tank Bigsby",
+   "line": 2.5,
+   "over": 140,
+   "under": -195
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Foster Moreau",
+   "line": 0.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kayshon Boutte",
+   "line": 1.5,
+   "over": 125,
+   "under": -165
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Woody Marks",
+   "line": 15.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "C.J. Stroud",
+   "line": 3.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Tank Bigsby",
+   "line": 16.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "C.J. Stroud",
+   "line": 13.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Woody Marks",
+   "line": 53.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Tanner McKee",
+   "line": 7.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Tank Bigsby",
+   "line": 57.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "AJ Dillon",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": []
+}
