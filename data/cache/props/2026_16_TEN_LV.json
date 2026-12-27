@@ -1,0 +1,410 @@
+{
+ "game_id": "2026_16_TEN_LV",
+ "event_id": "29425f5c68826d615277cf9be2b82e00",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-27T20:16:39.707Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Fernando Mendoza",
+   "line": 31.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Cam Ward",
+   "line": 33.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Cam Ward",
+   "line": 22.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Fernando Mendoza",
+   "line": 21.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Cam Ward",
+   "line": 237.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Fernando Mendoza",
+   "line": 232.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ashton Jeanty",
+   "line": 34.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tre Tucker",
+   "line": 37.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tony Pollard",
+   "line": 15.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Brock Bowers",
+   "line": 82.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Xavier Restrepo",
+   "line": 49.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Elic Ayomanor",
+   "line": 54.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Gunnar Helm",
+   "line": 36.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Calvin Ridley",
+   "line": 27.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Daniel Bellinger",
+   "line": 9.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jalen Nailor",
+   "line": 14.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jack Bech",
+   "line": 22.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ian Thomas",
+   "line": 6.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Brock Bowers",
+   "line": 6.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tre Tucker",
+   "line": 2.5,
+   "over": -145,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ashton Jeanty",
+   "line": 3.5,
+   "over": -165,
+   "under": 125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tony Pollard",
+   "line": 2.5,
+   "over": -170,
+   "under": 130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Elic Ayomanor",
+   "line": 4.5,
+   "over": 110,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Xavier Restrepo",
+   "line": 5.5,
+   "over": 105,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Gunnar Helm",
+   "line": 4.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Daniel Bellinger",
+   "line": 1.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Calvin Ridley",
+   "line": 2.5,
+   "over": 135,
+   "under": -180
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jack Bech",
+   "line": 2.5,
+   "over": 115,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jalen Nailor",
+   "line": 1.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ian Thomas",
+   "line": 0.5,
+   "over": -230,
+   "under": 165
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Ashton Jeanty",
+   "line": 12.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Tony Pollard",
+   "line": 20.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Ashton Jeanty",
+   "line": 48.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Fernando Mendoza",
+   "line": 20.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Cam Ward",
+   "line": 15.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Mike Washington Jr.",
+   "line": 37.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Tony Pollard",
+   "line": 92.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Xavier Restrepo",
+   "price": 170
+  },
+  {
+   "player": "Ian Thomas",
+   "price": 700
+  },
+  {
+   "player": "David Martin-Robinson",
+   "price": 4000
+  },
+  {
+   "player": "Cam Ward",
+   "price": 260
+  },
+  {
+   "player": "Tony Pollard",
+   "price": -220
+  },
+  {
+   "player": "Calvin Ridley",
+   "price": 450
+  },
+  {
+   "player": "Jack Bech",
+   "price": 375
+  },
+  {
+   "player": "Tre Tucker",
+   "price": 250
+  },
+  {
+   "player": "Dareke Young",
+   "price": 1750
+  },
+  {
+   "player": "Brock Bowers",
+   "price": -130
+  },
+  {
+   "player": "K.J. Osborn",
+   "price": 2250
+  },
+  {
+   "player": "Dylan Laube",
+   "price": 2250
+  },
+  {
+   "player": "Connor Heyward",
+   "price": 1400
+  },
+  {
+   "player": "Malik Benson",
+   "price": 2500
+  },
+  {
+   "player": "Julius Chestnut",
+   "price": 4000
+  },
+  {
+   "player": "Ashton Jeanty",
+   "price": -180
+  },
+  {
+   "player": "Gunnar Helm",
+   "price": 185
+  },
+  {
+   "player": "Nicholas Singleton",
+   "price": 1600
+  },
+  {
+   "player": "Elic Ayomanor",
+   "price": 210
+  },
+  {
+   "player": "Daniel Bellinger",
+   "price": 550
+  },
+  {
+   "player": "Mike Washington Jr.",
+   "price": 220
+  },
+  {
+   "player": "Jalen Nailor",
+   "price": 425
+  },
+  {
+   "player": "Kylen Granson",
+   "price": 4000
+  },
+  {
+   "player": "Fernando Mendoza",
+   "price": 250
+  },
+  {
+   "player": "Carter Runyon",
+   "price": 900
+  },
+  {
+   "player": "Kalel Mullings",
+   "price": 4000
+  }
+ ]
+}

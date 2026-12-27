@@ -1,0 +1,474 @@
+{
+ "game_id": "2026_16_SF_KC",
+ "event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-27T20:16:39.861Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Patrick Mahomes",
+   "line": 34.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Brock Purdy",
+   "line": 31.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Patrick Mahomes",
+   "line": 23.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Brock Purdy",
+   "line": 21.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Brock Purdy",
+   "line": 254.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Patrick Mahomes",
+   "line": 243.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Cyrus Allen",
+   "line": 17.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "George Kittle",
+   "line": 69.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Rashee Rice",
+   "line": 38.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Christian McCaffrey",
+   "line": 43.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kenneth Walker III",
+   "line": 16.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Josh Downs",
+   "line": 37.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Travis Kelce",
+   "line": 58.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Noah Gray",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Emmett Johnson",
+   "line": 9.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Xavier Worthy",
+   "line": 12.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Keenan Allen",
+   "line": 44.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jordan Watkins",
+   "line": 32.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Demarcus Robinson",
+   "line": 17.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Brandin Cooks",
+   "line": 3.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kyle Juszczyk",
+   "line": 7.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Josh Downs",
+   "line": 3.5,
+   "over": 115,
+   "under": -150
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Christian McCaffrey",
+   "line": 4.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Noah Gray",
+   "line": 1.5,
+   "over": -160,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Travis Kelce",
+   "line": 4.5,
+   "over": -150,
+   "under": 115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "George Kittle",
+   "line": 5.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kenneth Walker III",
+   "line": 2.5,
+   "over": -145,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Cyrus Allen",
+   "line": 1.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Rashee Rice",
+   "line": 3.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Emmett Johnson",
+   "line": 1.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Xavier Worthy",
+   "line": 1.5,
+   "over": 130,
+   "under": -165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Keenan Allen",
+   "line": 4.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Demarcus Robinson",
+   "line": 1.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jordan Watkins",
+   "line": 2.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Brandin Cooks",
+   "line": 0.5,
+   "over": -135,
+   "under": 105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kyle Juszczyk",
+   "line": 1.5,
+   "over": 150,
+   "under": -210
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Kaelon Black",
+   "line": 7.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Christian McCaffrey",
+   "line": 14.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Kenneth Walker III",
+   "line": 18.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Brock Purdy",
+   "line": 3.5,
+   "over": -140,
+   "under": 110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Kenneth Walker III",
+   "line": 76.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Emmett Johnson",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Patrick Mahomes",
+   "line": 12.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Kaelon Black",
+   "line": 28.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Christian McCaffrey",
+   "line": 58.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Brock Purdy",
+   "line": 17.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "George Kittle",
+   "price": 115
+  },
+  {
+   "player": "Travis Kelce",
+   "price": 160
+  },
+  {
+   "player": "Josh Downs",
+   "price": 300
+  },
+  {
+   "player": "Rashee Rice",
+   "price": 300
+  },
+  {
+   "player": "Jaydn Ott",
+   "price": 7500
+  },
+  {
+   "player": "Noah Gray",
+   "price": 525
+  },
+  {
+   "player": "Kyle Juszczyk",
+   "price": 650
+  },
+  {
+   "player": "Kaelon Black",
+   "price": 300
+  },
+  {
+   "player": "Cyrus Allen",
+   "price": 500
+  },
+  {
+   "player": "James Jordan",
+   "price": 4000
+  },
+  {
+   "player": "Luke Farrell",
+   "price": 1400
+  },
+  {
+   "player": "Xavier Worthy",
+   "price": 700
+  },
+  {
+   "player": "Brock Purdy",
+   "price": 525
+  },
+  {
+   "player": "Jake Briningstool",
+   "price": 3000
+  },
+  {
+   "player": "Christian McCaffrey",
+   "price": -175
+  },
+  {
+   "player": "Patrick Mahomes",
+   "price": 700
+  },
+  {
+   "player": "Emmett Johnson",
+   "price": 600
+  },
+  {
+   "player": "Brayden Willis",
+   "price": 4000
+  },
+  {
+   "player": "Kenneth Walker III",
+   "price": -180
+  },
+  {
+   "player": "Brandin Cooks",
+   "price": 1400
+  },
+  {
+   "player": "Andrew Armstrong",
+   "price": 3000
+  },
+  {
+   "player": "Jordan Watkins",
+   "price": 400
+  },
+  {
+   "player": "Demarcus Robinson",
+   "price": 525
+  },
+  {
+   "player": "Keenan Allen",
+   "price": 220
+  }
+ ]
+}
