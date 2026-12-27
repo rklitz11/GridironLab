@@ -1,0 +1,418 @@
+{
+ "game_id": "2026_16_CAR_PIT",
+ "event_id": "74cb0e112d069cdbda1671ae85531f43",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-27T17:11:56.324Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Will Howard",
+   "line": 28.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Bryce Young",
+   "line": 32.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Bryce Young",
+   "line": 21.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Will Howard",
+   "line": 17.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Bryce Young",
+   "line": 233.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Will Howard",
+   "line": 176.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jaylen Warren",
+   "line": 17.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chuba Hubbard",
+   "line": 19.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Germie Bernard",
+   "line": 26.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Michael Pittman Jr.",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Roman Wilson",
+   "line": 5.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tetairoa McMillan",
+   "line": 68.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Rico Dowdle",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Jalen Coker",
+   "line": 40.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "DK Metcalf",
+   "line": 44.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Darnell Washington",
+   "line": 21.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Tommy Tremble",
+   "line": 36.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Mitchell Evans",
+   "line": 14.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tetairoa McMillan",
+   "line": 5.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Michael Pittman Jr.",
+   "line": 1.5,
+   "over": 150,
+   "under": -210
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Darnell Washington",
+   "line": 2.5,
+   "over": 115,
+   "under": -150
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Roman Wilson",
+   "line": 0.5,
+   "over": -155,
+   "under": 120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "DK Metcalf",
+   "line": 3.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jaylen Warren",
+   "line": 2.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Rico Dowdle",
+   "line": 1.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Jalen Coker",
+   "line": 3.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chuba Hubbard",
+   "line": 3.5,
+   "over": 130,
+   "under": -175
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Germie Bernard",
+   "line": 3.5,
+   "over": 130,
+   "under": -170
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Tommy Tremble",
+   "line": 3.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Mitchell Evans",
+   "line": 1.5,
+   "over": -155,
+   "under": 115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Jaylen Warren",
+   "line": 12.5,
+   "over": -130,
+   "under": 100
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Rico Dowdle",
+   "line": 9.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Chuba Hubbard",
+   "line": 18.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Will Howard",
+   "line": 18.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Rico Dowdle",
+   "line": 37.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Bryce Young",
+   "line": 2.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jonathon Brooks",
+   "line": 19.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Jaylen Warren",
+   "line": 54.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Chuba Hubbard",
+   "line": 80.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Darnell Washington",
+   "price": 350
+  },
+  {
+   "player": "Jaylen Warren",
+   "price": 115
+  },
+  {
+   "player": "DK Metcalf",
+   "price": 250
+  },
+  {
+   "player": "Bryce Young",
+   "price": 1100
+  },
+  {
+   "player": "Michael Pittman Jr.",
+   "price": 750
+  },
+  {
+   "player": "David Moore",
+   "price": 4000
+  },
+  {
+   "player": "Jonathon Brooks",
+   "price": 525
+  },
+  {
+   "player": "Brycen Tremayne",
+   "price": 900
+  },
+  {
+   "player": "Chuba Hubbard",
+   "price": -200
+  },
+  {
+   "player": "Robert Tonyan",
+   "price": 1100
+  },
+  {
+   "player": "Tetairoa McMillan",
+   "price": 145
+  },
+  {
+   "player": "Will Howard",
+   "price": 300
+  },
+  {
+   "player": "Ja'Tavion Sanders",
+   "price": 1100
+  },
+  {
+   "player": "Tommy Tremble",
+   "price": 275
+  },
+  {
+   "player": "Mitchell Evans",
+   "price": 575
+  },
+  {
+   "player": "Jalen Coker",
+   "price": 250
+  },
+  {
+   "player": "Lew Nichols",
+   "price": 4000
+  },
+  {
+   "player": "Germie Bernard",
+   "price": 425
+  },
+  {
+   "player": "Anthony Tyus III",
+   "price": 4000
+  },
+  {
+   "player": "John Metchie III",
+   "price": 1100
+  },
+  {
+   "player": "Rico Dowdle",
+   "price": 250
+  },
+  {
+   "player": "Trevor Etienne",
+   "price": 4000
+  },
+  {
+   "player": "Roman Wilson",
+   "price": 1000
+  },
+  {
+   "player": "Max Hurleman",
+   "price": 900
+  }
+ ]
+}

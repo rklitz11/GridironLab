@@ -1,0 +1,442 @@
+{
+ "game_id": "2026_16_NE_NYJ",
+ "event_id": "669a7b568c2a64f9a136dadb0eda1da8",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-27T17:11:56.496Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Tommy DeVito",
+   "line": 29.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Geno Smith",
+   "line": 30.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Tommy DeVito",
+   "line": 18.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Geno Smith",
+   "line": 19.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Geno Smith",
+   "line": 212.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Tommy DeVito",
+   "line": 191.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Garrett Wilson",
+   "line": 53.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Braelon Allen",
+   "line": 8.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kenyon Sadiq",
+   "line": 21.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Adonai Mitchell",
+   "line": 30.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Breece Hall",
+   "line": 16.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Eli Raridon",
+   "line": 22.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Mack Hollins",
+   "line": 33.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Omar Cooper Jr.",
+   "line": 27.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Hunter Henry",
+   "line": 33.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "DeMario Douglas",
+   "line": 25.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Mason Taylor",
+   "line": 23.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Romeo Doubs",
+   "line": 28.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Rhamondre Stevenson",
+   "line": 19.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Hunter Henry",
+   "line": 3.5,
+   "over": 120,
+   "under": -160
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Garrett Wilson",
+   "line": 4.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Eli Raridon",
+   "line": 2.5,
+   "over": 110,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Mason Taylor",
+   "line": 2.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kenyon Sadiq",
+   "line": 2.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Braelon Allen",
+   "line": 1.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Romeo Doubs",
+   "line": 2.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Adonai Mitchell",
+   "line": 2.5,
+   "over": 120,
+   "under": -155
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "DeMario Douglas",
+   "line": 2.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Mack Hollins",
+   "line": 3.5,
+   "over": 105,
+   "under": -135
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Breece Hall",
+   "line": 2.5,
+   "over": 110,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Omar Cooper Jr.",
+   "line": 2.5,
+   "over": 110,
+   "under": -145
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Rhamondre Stevenson",
+   "line": 3.5,
+   "over": 125,
+   "under": -165
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Braelon Allen",
+   "line": 13.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Breece Hall",
+   "line": 11.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Rhamondre Stevenson",
+   "line": 16.5,
+   "over": -125,
+   "under": -105
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Tommy DeVito",
+   "line": 11.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Braelon Allen",
+   "line": 58.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Breece Hall",
+   "line": 41.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Geno Smith",
+   "line": 4.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Rhamondre Stevenson",
+   "line": 65.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Corey Kiner",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "DeMario Douglas",
+   "price": 550
+  },
+  {
+   "player": "Geno Smith",
+   "price": 1100
+  },
+  {
+   "player": "Eli Raridon",
+   "price": 375
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "price": -130
+  },
+  {
+   "player": "Kene Nwangwu",
+   "price": 4000
+  },
+  {
+   "player": "Kyle Williams",
+   "price": 1400
+  },
+  {
+   "player": "Hunter Henry",
+   "price": 325
+  },
+  {
+   "player": "Mason Taylor",
+   "price": 400
+  },
+  {
+   "player": "Breece Hall",
+   "price": 155
+  },
+  {
+   "player": "Kenyon Sadiq",
+   "price": 425
+  },
+  {
+   "player": "Efton Chism III",
+   "price": 2250
+  },
+  {
+   "player": "Romeo Doubs",
+   "price": 475
+  },
+  {
+   "player": "Omar Cooper Jr.",
+   "price": 400
+  },
+  {
+   "player": "Adonai Mitchell",
+   "price": 350
+  },
+  {
+   "player": "Isaiah Williams",
+   "price": 2250
+  },
+  {
+   "player": "Cameron Latu",
+   "price": 4000
+  },
+  {
+   "player": "Garrett Wilson",
+   "price": 195
+  },
+  {
+   "player": "Isaiah Davis",
+   "price": 4000
+  },
+  {
+   "player": "Braelon Allen",
+   "price": 160
+  },
+  {
+   "player": "Tommy DeVito",
+   "price": 650
+  },
+  {
+   "player": "Andrew Beck",
+   "price": 1100
+  },
+  {
+   "player": "Jeremy Ruckert",
+   "price": 1750
+  },
+  {
+   "player": "Malik McClain",
+   "price": 4000
+  },
+  {
+   "player": "Mack Hollins",
+   "price": 350
+  },
+  {
+   "player": "Corey Kiner",
+   "price": 600
+  },
+  {
+   "player": "Lan Larison",
+   "price": 1750
+  }
+ ]
+}

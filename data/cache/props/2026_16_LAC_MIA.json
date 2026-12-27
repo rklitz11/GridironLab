@@ -1,0 +1,358 @@
+{
+ "game_id": "2026_16_LAC_MIA",
+ "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+ "book": "hardrockbet",
+ "fetched_at": "2026-12-27T17:11:56.435Z",
+ "lines": [
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Justin Herbert",
+   "line": 30.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_attempts",
+   "stat": "attempts",
+   "player": "Malik Willis",
+   "line": 26.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Malik Willis",
+   "line": 17.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_pass_completions",
+   "stat": "completions",
+   "player": "Justin Herbert",
+   "line": 20.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Malik Willis",
+   "line": 190.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_pass_yds",
+   "stat": "passing_yards",
+   "player": "Justin Herbert",
+   "line": 225.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Chris Bell",
+   "line": 30.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ladd McConkey",
+   "line": 61.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Greg Dulcich",
+   "line": 29.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Caleb Douglas",
+   "line": 45.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Omarion Hampton",
+   "line": 8.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Kevin Coleman Jr.",
+   "line": 13.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Ollie Gordon II",
+   "line": 10.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Quentin Johnston",
+   "line": 45.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "Charlie Kolar",
+   "line": 15.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_reception_yds",
+   "stat": "receiving_yards",
+   "player": "David Njoku",
+   "line": 22.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Caleb Douglas",
+   "line": 3.5,
+   "over": 110,
+   "under": -140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Chris Bell",
+   "line": 2.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ladd McConkey",
+   "line": 4.5,
+   "over": -140,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Greg Dulcich",
+   "line": 2.5,
+   "over": -140,
+   "under": 110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Omarion Hampton",
+   "line": 1.5,
+   "over": -185,
+   "under": 140
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Kevin Coleman Jr.",
+   "line": 1.5,
+   "over": 100,
+   "under": -130
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Ollie Gordon II",
+   "line": 2.5,
+   "over": 140,
+   "under": -185
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Quentin Johnston",
+   "line": 3.5,
+   "over": 120,
+   "under": -165
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "Charlie Kolar",
+   "line": 1.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_receptions",
+   "stat": "receptions",
+   "player": "David Njoku",
+   "line": 2.5,
+   "over": -170,
+   "under": 130
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Omarion Hampton",
+   "line": 18.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_attempts",
+   "stat": "carries",
+   "player": "Ollie Gordon II",
+   "line": 15.5,
+   "over": -105,
+   "under": -125
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Justin Herbert",
+   "line": 20.5,
+   "over": -120,
+   "under": -110
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Omarion Hampton",
+   "line": 75.5,
+   "over": -115,
+   "under": -115
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Malik Willis",
+   "line": 26.5,
+   "over": -110,
+   "under": -120
+  },
+  {
+   "market": "player_rush_yds",
+   "stat": "rushing_yards",
+   "player": "Ollie Gordon II",
+   "line": 57.5,
+   "over": -115,
+   "under": -115
+  }
+ ],
+ "td": [
+  {
+   "player": "Keaton Mitchell",
+   "price": 1100
+  },
+  {
+   "player": "Oronde Gadsden II",
+   "price": 700
+  },
+  {
+   "player": "Kaytron Allen",
+   "price": 1400
+  },
+  {
+   "player": "Ladd McConkey",
+   "price": 145
+  },
+  {
+   "player": "Quentin Johnston",
+   "price": 260
+  },
+  {
+   "player": "Derius Davis",
+   "price": 575
+  },
+  {
+   "player": "David Njoku",
+   "price": 325
+  },
+  {
+   "player": "Kevin Coleman Jr.",
+   "price": 550
+  },
+  {
+   "player": "Caleb Douglas",
+   "price": 230
+  },
+  {
+   "player": "Ollie Gordon II",
+   "price": 110
+  },
+  {
+   "player": "Justin Herbert",
+   "price": 375
+  },
+  {
+   "player": "Jaylen Wright",
+   "price": 650
+  },
+  {
+   "player": "Omarion Hampton",
+   "price": -130
+  },
+  {
+   "player": "Kimani Vidal",
+   "price": 900
+  },
+  {
+   "player": "Justin Joly",
+   "price": 4000
+  },
+  {
+   "player": "Charlie Kolar",
+   "price": 475
+  },
+  {
+   "player": "Chris Bell",
+   "price": 375
+  },
+  {
+   "player": "Will Kacmarek",
+   "price": 1400
+  },
+  {
+   "player": "Greg Dulcich",
+   "price": 400
+  },
+  {
+   "player": "Jalen Tolbert",
+   "price": 1400
+  },
+  {
+   "player": "Malik Willis",
+   "price": 325
+  },
+  {
+   "player": "KeAndre Lambert-Smith",
+   "price": 1400
+  },
+  {
+   "player": "Luke Grimm",
+   "price": 4000
+  }
+ ]
+}
